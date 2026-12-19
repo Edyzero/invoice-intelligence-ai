@@ -1,6 +1,7 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { NavLink, Outlet } from "react-router-dom";
 import clsx from "clsx";
+import { api, type PilotSession } from "../api/client";
 import {
   AlertTriangle,
   BarChart3,
@@ -24,6 +25,12 @@ const NAV_ITEMS = [
 
 export function Layout() {
   const [mobileOpen, setMobileOpen] = useState(false);
+
+  const [session, setSession] = useState<PilotSession | null>(null);
+  const [failure, setFailure] = useState("");
+  useEffect(() => {
+    api.getSession().then(setSession).catch((err) => setFailure(err.message));
+  }, []);
 
   const sidebarContent = (
     <div className="flex h-full flex-col bg-navy-900 text-slate-200">
@@ -123,7 +130,15 @@ export function Layout() {
         </header>
 
         <main className="flex-1 px-4 py-6 sm:px-6 lg:px-8">
-          <Outlet />
+          {session?.actor && (
+            <div className="mb-3 text-xs font-medium text-slate-600">{session.actor} · {session.role}</div>
+          )}
+          {session ? <Outlet context={session} /> : (
+            <div role="status" className="text-sm text-slate-700">
+              {failure || "Opening workspace…"}
+              {failure && <button className="ml-3 underline" onClick={() => location.reload()}>Retry connection</button>}
+            </div>
+          )}
         </main>
       </div>
     </div>

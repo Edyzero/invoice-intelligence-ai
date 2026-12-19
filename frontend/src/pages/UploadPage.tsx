@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { Link, useNavigate, useOutletContext } from "react-router-dom";
 import clsx from "clsx";
 import {
   CheckCircle2,
@@ -10,12 +10,14 @@ import {
   Trash2,
   UploadCloud,
 } from "lucide-react";
-import { api } from "../api/client";
+import { api, type PilotSession } from "../api/client";
 import { StatusBadge } from "../components/StatusBadge";
 import type { DocumentDetail, ProviderStatus, SampleDocument } from "../types/api";
 
 export function UploadPage() {
   const navigate = useNavigate();
+  const { role } = useOutletContext<PilotSession>();
+  const canProcess = ["admin", "operator"].includes(role);
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const [providers, setProviders] = useState<ProviderStatus[]>([]);
@@ -97,13 +99,14 @@ export function UploadPage() {
         </p>
       </div>
 
+      {!canProcess && <p className="text-sm text-amber-800">You have read access to uploads. An operator can process invoices.</p>}
       {/* Provider Selector */}
       <section className="rounded-lg border border-slate-200 bg-white p-5">
         <h2 className="text-sm font-semibold text-slate-900">1. Select Extraction Provider</h2>
         <p className="mt-0.5 text-xs text-slate-500">
           Cloud inference is never invoked silently. Choose an available local or explicitly configured provider.
         </p>
-        <div className="mt-3 grid gap-3 md:grid-cols-3">
+        <div className="mt-3 grid gap-3 md:grid-cols-2">
           {providers.map((p) => {
             const selected = selectedProvider === p.name;
             return (
@@ -113,7 +116,7 @@ export function UploadPage() {
                 disabled={!p.available}
                 onClick={() => setSelectedProvider(p.name)}
                 className={clsx(
-                  "flex flex-col items-start rounded-lg border p-3.5 text-left transition-all",
+                  "flex min-w-0 flex-col items-start rounded-lg border p-3.5 text-left transition-all",
                   selected
                     ? "border-blue-600 bg-blue-50/50 ring-1 ring-blue-600"
                     : "border-slate-200 bg-white hover:border-slate-300",
@@ -131,7 +134,7 @@ export function UploadPage() {
                     {p.available ? "Ready" : "Offline"}
                   </span>
                 </div>
-                <span className="mt-1 font-mono text-xs text-slate-600">{p.model_identifier}</span>
+                <span className="mt-1 break-all font-mono text-xs text-slate-600">{p.model_identifier}</span>
                 <p className="mt-1.5 text-xs leading-relaxed text-slate-600">{p.privacy_note}</p>
                 {!p.available && (
                   <p className="mt-1 text-[11px] font-medium text-amber-700">{p.reason}</p>
@@ -197,7 +200,7 @@ export function UploadPage() {
               </span>
               <button
                 type="button"
-                disabled={processing}
+                disabled={!canProcess || processing}
                 onClick={handleBatchUpload}
                 className="inline-flex items-center gap-2 rounded-md bg-blue-700 px-4 py-2 text-sm font-medium text-white hover:bg-blue-800 disabled:opacity-50"
               >
@@ -343,7 +346,7 @@ export function UploadPage() {
                 <div className="mt-3 flex items-center gap-2 pt-2 border-t border-slate-200/70">
                   <button
                     type="button"
-                    disabled={busy || processing}
+                    disabled={!canProcess || busy || processing}
                     onClick={() => handleRunSample(s, true)}
                     className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-md bg-blue-700 px-2.5 py-1.5 text-xs font-medium text-white hover:bg-blue-800 disabled:opacity-50"
                   >
@@ -356,7 +359,7 @@ export function UploadPage() {
                   </button>
                   <button
                     type="button"
-                    disabled={busy || processing}
+                    disabled={!canProcess || busy || processing}
                     onClick={() => handleRunSample(s, false)}
                     className="rounded-md border border-slate-300 bg-white px-2.5 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50 disabled:opacity-50"
                   >

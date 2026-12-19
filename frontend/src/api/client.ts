@@ -9,6 +9,8 @@ import type {
   SampleDocument,
 } from "../types/api";
 
+export type PilotSession = { actor: string | null; role: "viewer" | "reviewer" | "operator" | "admin" };
+
 const API_BASE = (import.meta.env.VITE_API_BASE_URL || "").replace(/\/$/, "");
 
 export function apiUrl(path: string): string {
@@ -34,6 +36,11 @@ async function requestJson<T>(path: string, init?: RequestInit): Promise<T> {
 }
 
 export const api = {
+  getSession: () => requestJson<PilotSession>("/api/v1/session"),
+  stageErp: (doc: DocumentDetail) =>
+    requestJson<{ receipt: string }>(`/api/v1/documents/${encodeURIComponent(doc.id)}/stage-erp?revision=${doc.revision}`, {
+      method: "POST",
+    }),
   getHealth: () => requestJson<any>("/api/v1/health"),
   getProviders: () => requestJson<ProviderStatus[]>("/api/v1/providers"),
   getDashboard: () => requestJson<DashboardMetrics>("/api/v1/dashboard"),
@@ -46,18 +53,33 @@ export const api = {
     ),
 
   uploadDocuments: async (files: File[], provider: string) => {
-    const form = new FormData();
-    files.forEach((f) => form.append("files", f));
-    form.append("provider", provider);
-    return requestJson<{
-      processed_count: number;
-      error_count: number;
-      documents: DocumentDetail[];
-      errors: Array<{ filename: string; error: string }>;
-    }>("/api/v1/documents/upload", {
-      method: "POST",
-      body: form,
-    });
+    const documents: DocumentDetail[] = [];
+    const errors: Array<{ filename: string; error: string }> = [];
+    if (files.length > 20) throw new Error("Select up to 20 files per batch.");
+    for (const file of files) {
+      const body = new FormData();
+      body.append("file", file);
+      body.append("provider", provider);
+      try {
+        const job = await requestJson<{ id: string }>("/api/v1/jobs", { method: "POST", body });
+        const until = Date.now() + 10 * 60 * 1000;
+        for (;;) {
+          await new Promise((resolve) => setTimeout(resolve, 1200));
+          const state = await requestJson<{ status: string; document_id: string | null; error: string | null }>(
+            `/api/v1/jobs/${job.id}`
+          );
+          if (state.status === "FAILED") throw new Error(state.error || "Invoice processing failed.");
+          if (state.status === "DONE" && state.document_id) {
+            documents.push(await requestJson<DocumentDetail>(`/api/v1/documents/${state.document_id}`));
+            break;
+          }
+          if (Date.now() > until) throw new Error(`Job ${job.id} is still processing. Check the queue before retrying.`);
+        }
+      } catch (err) {
+        errors.push({ filename: file.name, error: err instanceof Error ? err.message : "Upload failed." });
+      }
+    }
+    return { documents, errors, processed_count: documents.length, error_count: errors.length };
   },
 
   listDocuments: (params: Record<string, string | number | boolean | undefined>) => {

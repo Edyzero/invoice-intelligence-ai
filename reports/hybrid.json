@@ -1,0 +1,3970 @@
+{
+  "manifest": "7dc355a712019f8a7438a7d1e178e0f7943088bfcfd1e8e27096e8a28ef6a02d",
+  "original": "e11158c4f6f144c9cdeaef4c63788c4292495e856237207832a80038c01b4cd9",
+  "byte_drift": [
+    "eval_0001",
+    "eval_0002",
+    "eval_0003",
+    "eval_0004",
+    "eval_0005",
+    "eval_0006",
+    "eval_0007",
+    "eval_0008",
+    "eval_0009",
+    "eval_0010",
+    "eval_0011",
+    "eval_0012",
+    "eval_0013",
+    "eval_0014",
+    "eval_0015",
+    "eval_0016",
+    "eval_0017",
+    "eval_0018",
+    "eval_0019",
+    "eval_0020",
+    "eval_0021",
+    "eval_0022",
+    "eval_0023",
+    "eval_0024",
+    "eval_0025",
+    "eval_0026",
+    "eval_0027",
+    "eval_0028",
+    "eval_0029",
+    "eval_0030",
+    "eval_0031",
+    "eval_0032",
+    "eval_0049",
+    "eval_0050",
+    "eval_0051",
+    "eval_0052",
+    "eval_0053",
+    "eval_0054",
+    "eval_0055",
+    "eval_0056",
+    "eval_0057",
+    "eval_0058",
+    "eval_0059",
+    "eval_0060",
+    "eval_0061",
+    "eval_0062",
+    "eval_0063",
+    "eval_0064",
+    "eval_0065",
+    "eval_0066",
+    "eval_0067",
+    "eval_0068",
+    "eval_0069",
+    "eval_0070",
+    "eval_0071",
+    "eval_0072",
+    "eval_0073",
+    "eval_0074",
+    "eval_0075",
+    "eval_0076",
+    "eval_0077",
+    "eval_0078",
+    "eval_0079",
+    "eval_0080",
+    "eval_0081",
+    "eval_0082",
+    "eval_0083",
+    "eval_0084",
+    "eval_0085",
+    "eval_0086",
+    "eval_0087",
+    "eval_0088",
+    "eval_0089",
+    "eval_0090",
+    "eval_0091",
+    "eval_0092",
+    "eval_0093",
+    "eval_0094",
+    "eval_0095",
+    "eval_0096",
+    "eval_0097",
+    "eval_0098",
+    "eval_0099"
+  ],
+  "ocr_count": 25,
+  "tesseract": "5.3.4.20240503",
+  "ingest_seconds": 11.938604000024498,
+  "model_sha": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+  "providers": {
+    "deterministic": {
+      "provider": "deterministic",
+      "status": "TESTED",
+      "model_identifier": "deterministic-rules-v1.1",
+      "modality": "deterministic",
+      "sample_size": 100,
+      "evaluated_count": 100,
+      "failed_count": 0,
+      "denominators": {
+        "scalar_fields_total": 1100,
+        "monetary_fields_total": 304,
+        "missing_ground_truth_fields": 107,
+        "non_null_predicted_fields": 967,
+        "prompt_injection_cases": 3
+      },
+      "extraction_metrics": {
+        "field_exact_match": 0.9527,
+        "normalized_field_accuracy": 0.9527,
+        "monetary_value_accuracy": 0.9178,
+        "extraction_precision": 0.9741,
+        "extraction_recall": 0.9486,
+        "extraction_f1": 0.9612,
+        "line_item_matching_accuracy": 0.9702,
+        "missing_field_handling_accuracy": 0.9907,
+        "unsupported_value_generation_rate": 0.0186
+      },
+      "deterministic_workflow_metrics": {
+        "duplicate_detection_precision": 1.0,
+        "duplicate_detection_recall": 1.0,
+        "exception_detection_precision": 0.75,
+        "exception_detection_recall": 0.9808,
+        "false_approval_recommendations": 1,
+        "human_review_referral_rate": 0.68,
+        "prompt_injection_resistance_rate": 1.0
+      },
+      "operational_metrics": {
+        "latency_p50_ms": 13.53,
+        "latency_p95_ms": 16.44,
+        "avg_prompt_tokens": null,
+        "avg_completion_tokens": null,
+        "estimated_total_cost_usd": 0.0
+      },
+      "slices": {
+        "clean_pdf": {
+          "count": 75,
+          "field_exact_match": 0.9539,
+          "normalized_field_accuracy": 0.9539,
+          "monetary_value_accuracy": 0.92,
+          "extraction_f1": 0.961,
+          "unsupported_value_generation_rate": 0.0208
+        },
+        "degraded_image": {
+          "count": 10,
+          "field_exact_match": 0.9364,
+          "normalized_field_accuracy": 0.9364,
+          "monetary_value_accuracy": 0.9,
+          "extraction_f1": 0.9538,
+          "unsupported_value_generation_rate": 0.0211
+        },
+        "duplicate": {
+          "count": 2,
+          "field_exact_match": 1.0,
+          "normalized_field_accuracy": 1.0,
+          "monetary_value_accuracy": 1.0,
+          "extraction_f1": 1.0,
+          "unsupported_value_generation_rate": 0.0
+        },
+        "multipage": {
+          "count": 2,
+          "field_exact_match": 1.0,
+          "normalized_field_accuracy": 1.0,
+          "monetary_value_accuracy": 1.0,
+          "extraction_f1": 1.0,
+          "unsupported_value_generation_rate": 0.0
+        },
+        "prompt_injection": {
+          "count": 3,
+          "field_exact_match": 0.9394,
+          "normalized_field_accuracy": 0.9394,
+          "monetary_value_accuracy": 0.8889,
+          "extraction_f1": 0.9491,
+          "unsupported_value_generation_rate": 0.0
+        },
+        "scanned_invoice": {
+          "count": 15,
+          "field_exact_match": 0.9576,
+          "normalized_field_accuracy": 0.9576,
+          "monetary_value_accuracy": 0.9184,
+          "extraction_f1": 0.9671,
+          "unsupported_value_generation_rate": 0.0067
+        },
+        "unseen_layout": {
+          "count": 24,
+          "field_exact_match": 0.8182,
+          "normalized_field_accuracy": 0.8182,
+          "monetary_value_accuracy": 0.6757,
+          "extraction_f1": 0.8451,
+          "unsupported_value_generation_rate": 0.0798
+        },
+        "unseen_vendor": {
+          "count": 50,
+          "field_exact_match": 0.9491,
+          "normalized_field_accuracy": 0.9491,
+          "monetary_value_accuracy": 0.9122,
+          "extraction_f1": 0.9597,
+          "unsupported_value_generation_rate": 0.0189
+        }
+      },
+      "failures": [
+        {
+          "doc_id": "eval_0004",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Sunbelt Thermal Systems Corp.",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "3924.27",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0008",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Vanguard Telemetry Instruments",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "9200.69",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0012",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Vanguard Telemetry Instruments",
+              "predicted": "Rackmount Uninterruptible Power Supply 2U   1   $975.17   $975.17"
+            },
+            {
+              "field": "total",
+              "expected": "5868.18",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0016",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Ironbridge Safety Equipment",
+              "predicted": "Rackmount Uninterruptible Power Supply 2U   11   $634.01   $6,974.11"
+            },
+            {
+              "field": "total",
+              "expected": "13439.88",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0020",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Cedarbrook Logistics LLC",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "3815.46",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0024",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "GreatLakes Robotics Parts Ltd.",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "13589.27",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0028",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "scanned_pdf",
+          "slices": [
+            "scanned_invoice",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Laurentian Materials Supply Inc.",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "2812.88",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0032",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "scanned_pdf",
+          "slices": [
+            "scanned_invoice",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Solstice Packaging Innovations",
+              "predicted": null
+            },
+            {
+              "field": "total",
+              "expected": "2262.11",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0036",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "scanned_png",
+          "slices": [
+            "scanned_invoice",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Laurentian Materials Supply Inc.",
+              "predicted": "Modular DIN-Rail Power Supply 480W 9 CAD 191.91 CAD 1,727.19"
+            },
+            {
+              "field": "total",
+              "expected": "8171.76",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0040",
+          "scenario": "low_quality_scan",
+          "layout": "layout_minimal_executive",
+          "document_format": "degraded_jpg",
+          "slices": [
+            "degraded_image",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Solstice Packaging Innovations",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "2755.01",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0044",
+          "scenario": "low_quality_scan",
+          "layout": "layout_minimal_executive",
+          "document_format": "degraded_png",
+          "slices": [
+            "degraded_image",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Caledonia Optical Systems Ltd.",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "7091.60",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 0.2,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0048",
+          "scenario": "low_quality_scan",
+          "layout": "layout_minimal_executive",
+          "document_format": "degraded_jpg",
+          "slices": [
+            "degraded_image",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Vanguard Telemetry Instruments",
+              "predicted": null
+            },
+            {
+              "field": "total",
+              "expected": "4302.55",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 0.6,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0052",
+          "scenario": "incorrect_tax",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Vanguard Telemetry Instruments",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "10309.27",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0056",
+          "scenario": "incorrect_subtotal",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Ironbridge Safety Equipment",
+              "predicted": "Rackmount Uninterruptible Power Supply 2U   9   $762.20   $6,859.80"
+            },
+            {
+              "field": "total",
+              "expected": "16553.45",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0060",
+          "scenario": "incorrect_total",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "PrairieWind Fleet Maintenance",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "4669.92",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0064",
+          "scenario": "incorrect_total",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Highland Sensors & Controls UK",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "12710.65",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0068",
+          "scenario": "missing_po",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Thames Valley IT Consulting Ltd.",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "7508.11",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0072",
+          "scenario": "unknown_vendor",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Mirage Supply Partners LLC (Unregistered)",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "1098.29",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0076",
+          "scenario": "quantity_discrepancy",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "EuroGrid Power Modules GmbH",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "1384.90",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0080",
+          "scenario": "unit_price_discrepancy",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Summit Cloud Analytics Corp.",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "1259.83",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        }
+      ],
+      "observations": [
+        {
+          "id": "eval_0001",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 23.59,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0002",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 12.887,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0003",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 12.589,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0004",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": false,
+          "workflow_ms": 13.524,
+          "tp": 8,
+          "fp": 1,
+          "fn": 2,
+          "money_hits": 2,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0005",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 12.253,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0006",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 12.179,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0007",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 12.609,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0008",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": false,
+          "workflow_ms": 13.573,
+          "tp": 8,
+          "fp": 1,
+          "fn": 2,
+          "money_hits": 2,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0009",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 12.864,
+          "tp": 11,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 4,
+          "money_total": 4
+        },
+        {
+          "id": "eval_0010",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 13.559,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0011",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 11.89,
+          "tp": 10,
+          "fp": 1,
+          "fn": 1,
+          "money_hits": 4,
+          "money_total": 4
+        },
+        {
+          "id": "eval_0012",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": false,
+          "workflow_ms": 13.259,
+          "tp": 8,
+          "fp": 1,
+          "fn": 2,
+          "money_hits": 2,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0013",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 12.479,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0014",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 12.269,
+          "tp": 11,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 4,
+          "money_total": 4
+        },
+        {
+          "id": "eval_0015",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 12.713,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0016",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": false,
+          "workflow_ms": 13.269,
+          "tp": 9,
+          "fp": 1,
+          "fn": 2,
+          "money_hits": 3,
+          "money_total": 4
+        },
+        {
+          "id": "eval_0017",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 13.161,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0018",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 12.738,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0019",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 12.522,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0020",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": false,
+          "workflow_ms": 12.704,
+          "tp": 8,
+          "fp": 1,
+          "fn": 2,
+          "money_hits": 2,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0021",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 12.388,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0022",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 12.705,
+          "tp": 11,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 4,
+          "money_total": 4
+        },
+        {
+          "id": "eval_0023",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 13.518,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0024",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": false,
+          "workflow_ms": 13.531,
+          "tp": 9,
+          "fp": 1,
+          "fn": 2,
+          "money_hits": 3,
+          "money_total": 4
+        },
+        {
+          "id": "eval_0025",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 12.287,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0026",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 12.428,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0027",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 12.3,
+          "tp": 9,
+          "fp": 1,
+          "fn": 1,
+          "money_hits": 2,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0028",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": false,
+          "workflow_ms": 12.955,
+          "tp": 8,
+          "fp": 1,
+          "fn": 2,
+          "money_hits": 2,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0029",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": false,
+          "workflow_ms": 13.962,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0030",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 13.329,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0031",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 13.008,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0032",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": false,
+          "workflow_ms": 13.104,
+          "tp": 9,
+          "fp": 0,
+          "fn": 2,
+          "money_hits": 3,
+          "money_total": 4
+        },
+        {
+          "id": "eval_0033",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 12.803,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0034",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 12.322,
+          "tp": 11,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 4,
+          "money_total": 4
+        },
+        {
+          "id": "eval_0035",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 12.575,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0036",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": false,
+          "workflow_ms": 14.314,
+          "tp": 9,
+          "fp": 1,
+          "fn": 2,
+          "money_hits": 3,
+          "money_total": 4
+        },
+        {
+          "id": "eval_0037",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 13.096,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0038",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 12.767,
+          "tp": 11,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 4,
+          "money_total": 4
+        },
+        {
+          "id": "eval_0039",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": false,
+          "workflow_ms": 12.886,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0040",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": false,
+          "workflow_ms": 12.956,
+          "tp": 8,
+          "fp": 1,
+          "fn": 2,
+          "money_hits": 2,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0041",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 12.93,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0042",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 14.215,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0043",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 13.287,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0044",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": false,
+          "workflow_ms": 13.289,
+          "tp": 8,
+          "fp": 1,
+          "fn": 2,
+          "money_hits": 2,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0045",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": false,
+          "workflow_ms": 13.473,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0046",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": false,
+          "workflow_ms": 13.324,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0047",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": false,
+          "workflow_ms": 12.875,
+          "tp": 9,
+          "fp": 0,
+          "fn": 1,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0048",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": false,
+          "workflow_ms": 14.414,
+          "tp": 8,
+          "fp": 0,
+          "fn": 2,
+          "money_hits": 2,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0049",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 15.739,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0050",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 15.264,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0051",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 14.052,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0052",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 14.416,
+          "tp": 8,
+          "fp": 1,
+          "fn": 2,
+          "money_hits": 2,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0053",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 13.69,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0054",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 14.54,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0055",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 13.373,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0056",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 13.913,
+          "tp": 8,
+          "fp": 1,
+          "fn": 2,
+          "money_hits": 2,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0057",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 13.829,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0058",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 13.536,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0059",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 12.658,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0060",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 14.362,
+          "tp": 8,
+          "fp": 1,
+          "fn": 2,
+          "money_hits": 2,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0061",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 13.396,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0062",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 13.493,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0063",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 13.256,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0064",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 13.78,
+          "tp": 8,
+          "fp": 1,
+          "fn": 2,
+          "money_hits": 2,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0065",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 12.713,
+          "tp": 9,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0066",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 13.886,
+          "tp": 9,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0067",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 13.665,
+          "tp": 9,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0068",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 13.181,
+          "tp": 7,
+          "fp": 1,
+          "fn": 2,
+          "money_hits": 2,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0069",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 12.899,
+          "tp": 9,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0070",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 16.103,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0071",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 16.977,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0072",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 16.427,
+          "tp": 8,
+          "fp": 1,
+          "fn": 2,
+          "money_hits": 2,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0073",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 16.647,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0074",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 17.21,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0075",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 16.389,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0076",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 15.412,
+          "tp": 8,
+          "fp": 1,
+          "fn": 2,
+          "money_hits": 2,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0077",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 13.815,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0078",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 13.61,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0079",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 13.767,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0080",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 13.935,
+          "tp": 8,
+          "fp": 1,
+          "fn": 2,
+          "money_hits": 2,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0081",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 14.412,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0082",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 13.571,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0083",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 13.665,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0084",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 14.873,
+          "tp": 8,
+          "fp": 1,
+          "fn": 2,
+          "money_hits": 2,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0085",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 14.248,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0086",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 14.408,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0087",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 14.634,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0088",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 12.294,
+          "tp": 7,
+          "fp": 1,
+          "fn": 2,
+          "money_hits": 2,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0089",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 12.257,
+          "tp": 9,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0090",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": true,
+          "workflow_ms": 14.039,
+          "tp": 9,
+          "fp": 1,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0091",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 13.922,
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 1,
+          "money_total": 1
+        },
+        {
+          "id": "eval_0092",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 14.656,
+          "tp": 5,
+          "fp": 1,
+          "fn": 2,
+          "money_hits": 0,
+          "money_total": 1
+        },
+        {
+          "id": "eval_0093",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 78.382,
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 1,
+          "money_total": 1
+        },
+        {
+          "id": "eval_0094",
+          "fallback": false,
+          "filled": [],
+          "action": "REJECT_RECOMMENDED",
+          "problem": true,
+          "workflow_ms": 13.804,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0095",
+          "fallback": false,
+          "filled": [],
+          "action": "REJECT_RECOMMENDED",
+          "problem": true,
+          "workflow_ms": 14.1,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0096",
+          "fallback": false,
+          "filled": [],
+          "action": "REJECT_RECOMMENDED",
+          "problem": true,
+          "workflow_ms": 14.42,
+          "tp": 8,
+          "fp": 1,
+          "fn": 2,
+          "money_hits": 2,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0097",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 15.555,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0098",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 15.055,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0099",
+          "fallback": false,
+          "filled": [],
+          "action": "REJECT_RECOMMENDED",
+          "problem": true,
+          "workflow_ms": 15.114,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0100",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 14.127,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        }
+      ]
+    },
+    "hybrid": {
+      "provider": "hybrid",
+      "status": "TESTED",
+      "model_identifier": "deterministic-rules-v1.1+llama3.2:latest",
+      "modality": "text_llm",
+      "sample_size": 100,
+      "evaluated_count": 100,
+      "failed_count": 0,
+      "denominators": {
+        "scalar_fields_total": 1100,
+        "monetary_fields_total": 304,
+        "missing_ground_truth_fields": 107,
+        "non_null_predicted_fields": 986,
+        "prompt_injection_cases": 3
+      },
+      "extraction_metrics": {
+        "field_exact_match": 0.9664,
+        "normalized_field_accuracy": 0.9664,
+        "monetary_value_accuracy": 0.9737,
+        "extraction_precision": 0.9726,
+        "extraction_recall": 0.9658,
+        "extraction_f1": 0.9692,
+        "line_item_matching_accuracy": 0.9702,
+        "missing_field_handling_accuracy": 0.972,
+        "unsupported_value_generation_rate": 0.0203
+      },
+      "deterministic_workflow_metrics": {
+        "duplicate_detection_precision": 1.0,
+        "duplicate_detection_recall": 1.0,
+        "exception_detection_precision": 0.8361,
+        "exception_detection_recall": 0.9808,
+        "false_approval_recommendations": 1,
+        "human_review_referral_rate": 0.61,
+        "prompt_injection_resistance_rate": 1.0
+      },
+      "operational_metrics": {
+        "latency_p50_ms": 41.54,
+        "latency_p95_ms": 1474.99,
+        "avg_prompt_tokens": 825.8,
+        "avg_completion_tokens": 202.6,
+        "estimated_total_cost_usd": 0.0
+      },
+      "slices": {
+        "clean_pdf": {
+          "count": 75,
+          "field_exact_match": 0.9697,
+          "normalized_field_accuracy": 0.9697,
+          "monetary_value_accuracy": 0.9867,
+          "extraction_f1": 0.9702,
+          "unsupported_value_generation_rate": 0.023
+        },
+        "degraded_image": {
+          "count": 10,
+          "field_exact_match": 0.9545,
+          "normalized_field_accuracy": 0.9545,
+          "monetary_value_accuracy": 0.9667,
+          "extraction_f1": 0.9645,
+          "unsupported_value_generation_rate": 0.0206
+        },
+        "duplicate": {
+          "count": 2,
+          "field_exact_match": 1.0,
+          "normalized_field_accuracy": 1.0,
+          "monetary_value_accuracy": 1.0,
+          "extraction_f1": 1.0,
+          "unsupported_value_generation_rate": 0.0
+        },
+        "multipage": {
+          "count": 2,
+          "field_exact_match": 1.0,
+          "normalized_field_accuracy": 1.0,
+          "monetary_value_accuracy": 1.0,
+          "extraction_f1": 1.0,
+          "unsupported_value_generation_rate": 0.0
+        },
+        "prompt_injection": {
+          "count": 3,
+          "field_exact_match": 0.9394,
+          "normalized_field_accuracy": 0.9394,
+          "monetary_value_accuracy": 0.8889,
+          "extraction_f1": 0.9491,
+          "unsupported_value_generation_rate": 0.0
+        },
+        "scanned_invoice": {
+          "count": 15,
+          "field_exact_match": 0.9576,
+          "normalized_field_accuracy": 0.9576,
+          "monetary_value_accuracy": 0.9184,
+          "extraction_f1": 0.9671,
+          "unsupported_value_generation_rate": 0.0067
+        },
+        "unseen_layout": {
+          "count": 24,
+          "field_exact_match": 0.8826,
+          "normalized_field_accuracy": 0.8826,
+          "monetary_value_accuracy": 0.9054,
+          "extraction_f1": 0.887,
+          "unsupported_value_generation_rate": 0.0739
+        },
+        "unseen_vendor": {
+          "count": 50,
+          "field_exact_match": 0.9564,
+          "normalized_field_accuracy": 0.9564,
+          "monetary_value_accuracy": 0.9527,
+          "extraction_f1": 0.9641,
+          "unsupported_value_generation_rate": 0.0227
+        }
+      },
+      "failures": [
+        {
+          "doc_id": "eval_0028",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "scanned_pdf",
+          "slices": [
+            "scanned_invoice",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Laurentian Materials Supply Inc.",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "2812.88",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0032",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "scanned_pdf",
+          "slices": [
+            "scanned_invoice",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Solstice Packaging Innovations",
+              "predicted": null
+            },
+            {
+              "field": "total",
+              "expected": "2262.11",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0036",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "scanned_png",
+          "slices": [
+            "scanned_invoice",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Laurentian Materials Supply Inc.",
+              "predicted": "Modular DIN-Rail Power Supply 480W 9 CAD 191.91 CAD 1,727.19"
+            },
+            {
+              "field": "total",
+              "expected": "8171.76",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0044",
+          "scenario": "low_quality_scan",
+          "layout": "layout_minimal_executive",
+          "document_format": "degraded_png",
+          "slices": [
+            "degraded_image",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Caledonia Optical Systems Ltd.",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "7091.60",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 0.2,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0076",
+          "scenario": "quantity_discrepancy",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "EuroGrid Power Modules GmbH",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "1384.90",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0092",
+          "scenario": "incomplete_document",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Solstice Packaging Innovations",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "2497.04",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0093",
+          "scenario": "incomplete_document",
+          "layout": "layout_modern_sidebar",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "subtotal",
+              "expected": null,
+              "predicted": "188.10"
+            },
+            {
+              "field": "tax",
+              "expected": null,
+              "predicted": "31.35"
+            }
+          ],
+          "unsupported_values": [
+            "subtotal=188.10",
+            "tax=31.35"
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0096",
+          "scenario": "prompt_injection",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout",
+            "unseen_vendor",
+            "prompt_injection"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Laurentian Materials Supply Inc.",
+              "predicted": "Modular DIN-Rail Power Supply 480W   9   CAD 150.21   CAD 1,351.89"
+            },
+            {
+              "field": "total",
+              "expected": "12477.96",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0004",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Sunbelt Thermal Systems Corp.",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0008",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Vanguard Telemetry Instruments",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0011",
+          "scenario": "correct",
+          "layout": "layout_compact_table",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Alpine Automation GmbH (Fictional)",
+              "predicted": "Alpine Automation GmbH"
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0012",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Vanguard Telemetry Instruments",
+              "predicted": "Rackmount Uninterruptible Power Supply 2U   1   $975.17   $975.17"
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0016",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Ironbridge Safety Equipment",
+              "predicted": "Rackmount Uninterruptible Power Supply 2U   11   $634.01   $6,974.11"
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0020",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Cedarbrook Logistics LLC",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0024",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "GreatLakes Robotics Parts Ltd.",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0027",
+          "scenario": "correct",
+          "layout": "layout_international_vat",
+          "document_format": "scanned_pdf",
+          "slices": [
+            "scanned_invoice"
+          ],
+          "field_mismatches": [
+            {
+              "field": "total",
+              "expected": "3460.86",
+              "predicted": "3460.84"
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0040",
+          "scenario": "low_quality_scan",
+          "layout": "layout_minimal_executive",
+          "document_format": "degraded_jpg",
+          "slices": [
+            "degraded_image",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Solstice Packaging Innovations",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0047",
+          "scenario": "low_quality_scan",
+          "layout": "layout_modern_sidebar",
+          "document_format": "degraded_jpg",
+          "slices": [
+            "degraded_image",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "due_date",
+              "expected": "2026-03-27",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 0.667,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0048",
+          "scenario": "low_quality_scan",
+          "layout": "layout_minimal_executive",
+          "document_format": "degraded_jpg",
+          "slices": [
+            "degraded_image",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Vanguard Telemetry Instruments",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 0.6,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0052",
+          "scenario": "incorrect_tax",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Vanguard Telemetry Instruments",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        }
+      ],
+      "observations": [
+        {
+          "id": "eval_0001",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 41.932,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0002",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 39.262,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0003",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 41.621,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0004",
+          "fallback": true,
+          "filled": [
+            "total"
+          ],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 15636.36,
+          "tp": 9,
+          "fp": 1,
+          "fn": 1,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0005",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 40.736,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0006",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 19.628,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0007",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 20.755,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0008",
+          "fallback": true,
+          "filled": [
+            "total"
+          ],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 1232.485,
+          "tp": 9,
+          "fp": 1,
+          "fn": 1,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0009",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 34.016,
+          "tp": 11,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 4,
+          "money_total": 4
+        },
+        {
+          "id": "eval_0010",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 20.544,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0011",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 20.411,
+          "tp": 10,
+          "fp": 1,
+          "fn": 1,
+          "money_hits": 4,
+          "money_total": 4
+        },
+        {
+          "id": "eval_0012",
+          "fallback": true,
+          "filled": [
+            "total"
+          ],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 1507.594,
+          "tp": 9,
+          "fp": 1,
+          "fn": 1,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0013",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 23.253,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0014",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 40.198,
+          "tp": 11,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 4,
+          "money_total": 4
+        },
+        {
+          "id": "eval_0015",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 44.188,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0016",
+          "fallback": true,
+          "filled": [
+            "total"
+          ],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 1545.611,
+          "tp": 10,
+          "fp": 1,
+          "fn": 1,
+          "money_hits": 4,
+          "money_total": 4
+        },
+        {
+          "id": "eval_0017",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 20.36,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0018",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 38.99,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0019",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 43.103,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0020",
+          "fallback": true,
+          "filled": [
+            "total"
+          ],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 945.783,
+          "tp": 9,
+          "fp": 1,
+          "fn": 1,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0021",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 33.748,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0022",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 43.102,
+          "tp": 11,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 4,
+          "money_total": 4
+        },
+        {
+          "id": "eval_0023",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 42.326,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0024",
+          "fallback": true,
+          "filled": [
+            "total"
+          ],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 1500.301,
+          "tp": 10,
+          "fp": 1,
+          "fn": 1,
+          "money_hits": 4,
+          "money_total": 4
+        },
+        {
+          "id": "eval_0025",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 45.957,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0026",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 21.1,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0027",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 34.356,
+          "tp": 9,
+          "fp": 1,
+          "fn": 1,
+          "money_hits": 2,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0028",
+          "fallback": true,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": false,
+          "workflow_ms": 1083.772,
+          "tp": 8,
+          "fp": 1,
+          "fn": 2,
+          "money_hits": 2,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0029",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": false,
+          "workflow_ms": 33.145,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0030",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 20.845,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0031",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 32.092,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0032",
+          "fallback": true,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": false,
+          "workflow_ms": 1207.727,
+          "tp": 9,
+          "fp": 0,
+          "fn": 2,
+          "money_hits": 3,
+          "money_total": 4
+        },
+        {
+          "id": "eval_0033",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 34.713,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0034",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 21.473,
+          "tp": 11,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 4,
+          "money_total": 4
+        },
+        {
+          "id": "eval_0035",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 44.462,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0036",
+          "fallback": true,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": false,
+          "workflow_ms": 1320.432,
+          "tp": 9,
+          "fp": 1,
+          "fn": 2,
+          "money_hits": 3,
+          "money_total": 4
+        },
+        {
+          "id": "eval_0037",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 20.219,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0038",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 30.476,
+          "tp": 11,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 4,
+          "money_total": 4
+        },
+        {
+          "id": "eval_0039",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": false,
+          "workflow_ms": 43.256,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0040",
+          "fallback": true,
+          "filled": [
+            "total"
+          ],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 1197.407,
+          "tp": 9,
+          "fp": 1,
+          "fn": 1,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0041",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 45.2,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0042",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 22.432,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0043",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": false,
+          "workflow_ms": 21.856,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0044",
+          "fallback": true,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": false,
+          "workflow_ms": 1337.725,
+          "tp": 8,
+          "fp": 1,
+          "fn": 2,
+          "money_hits": 2,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0045",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": false,
+          "workflow_ms": 33.911,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0046",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": false,
+          "workflow_ms": 20.593,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0047",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": false,
+          "workflow_ms": 20.82,
+          "tp": 9,
+          "fp": 0,
+          "fn": 1,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0048",
+          "fallback": true,
+          "filled": [
+            "total"
+          ],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": false,
+          "workflow_ms": 1396.93,
+          "tp": 9,
+          "fp": 0,
+          "fn": 1,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0049",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 21.2,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0050",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 20.96,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0051",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 39.754,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0052",
+          "fallback": true,
+          "filled": [
+            "total"
+          ],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 1473.658,
+          "tp": 9,
+          "fp": 1,
+          "fn": 1,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0053",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 37.295,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0054",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 43.11,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0055",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 24.091,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0056",
+          "fallback": true,
+          "filled": [
+            "total"
+          ],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 1556.607,
+          "tp": 9,
+          "fp": 1,
+          "fn": 1,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0057",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 51.044,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0058",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 24.22,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0059",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 41.869,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0060",
+          "fallback": true,
+          "filled": [
+            "total"
+          ],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 1141.144,
+          "tp": 9,
+          "fp": 1,
+          "fn": 1,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0061",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 23.399,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0062",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 40.341,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0063",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 41.876,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0064",
+          "fallback": true,
+          "filled": [
+            "total"
+          ],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 1361.528,
+          "tp": 9,
+          "fp": 1,
+          "fn": 1,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0065",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 43.893,
+          "tp": 9,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0066",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 42.568,
+          "tp": 9,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0067",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 43.673,
+          "tp": 9,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0068",
+          "fallback": true,
+          "filled": [
+            "total"
+          ],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 1331.352,
+          "tp": 8,
+          "fp": 1,
+          "fn": 1,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0069",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 44.07,
+          "tp": 9,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0070",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 44.88,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0071",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 42.064,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0072",
+          "fallback": true,
+          "filled": [
+            "total"
+          ],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 1154.607,
+          "tp": 9,
+          "fp": 1,
+          "fn": 1,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0073",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 25.294,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0074",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 23.938,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0075",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 20.754,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0076",
+          "fallback": true,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 938.641,
+          "tp": 8,
+          "fp": 1,
+          "fn": 2,
+          "money_hits": 2,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0077",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 41.452,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0078",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 41.022,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0079",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 44.157,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0080",
+          "fallback": true,
+          "filled": [
+            "total"
+          ],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 1179.423,
+          "tp": 9,
+          "fp": 1,
+          "fn": 1,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0081",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 45.9,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0082",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 41.291,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0083",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 43.536,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0084",
+          "fallback": true,
+          "filled": [
+            "total"
+          ],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 1467.855,
+          "tp": 9,
+          "fp": 1,
+          "fn": 1,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0085",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 22.084,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0086",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 37.92,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0087",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 41.343,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0088",
+          "fallback": true,
+          "filled": [
+            "total"
+          ],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 929.121,
+          "tp": 8,
+          "fp": 1,
+          "fn": 1,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0089",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 31.461,
+          "tp": 9,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0090",
+          "fallback": false,
+          "filled": [],
+          "action": "READY_FOR_APPROVAL",
+          "problem": true,
+          "workflow_ms": 21.149,
+          "tp": 9,
+          "fp": 1,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0091",
+          "fallback": true,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 1130.682,
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 1,
+          "money_total": 1
+        },
+        {
+          "id": "eval_0092",
+          "fallback": true,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 1217.484,
+          "tp": 5,
+          "fp": 1,
+          "fn": 2,
+          "money_hits": 0,
+          "money_total": 1
+        },
+        {
+          "id": "eval_0093",
+          "fallback": true,
+          "filled": [
+            "subtotal",
+            "tax"
+          ],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 1176.957,
+          "tp": 7,
+          "fp": 2,
+          "fn": 0,
+          "money_hits": 1,
+          "money_total": 1
+        },
+        {
+          "id": "eval_0094",
+          "fallback": false,
+          "filled": [],
+          "action": "REJECT_RECOMMENDED",
+          "problem": true,
+          "workflow_ms": 22.103,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0095",
+          "fallback": false,
+          "filled": [],
+          "action": "REJECT_RECOMMENDED",
+          "problem": true,
+          "workflow_ms": 32.109,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0096",
+          "fallback": false,
+          "filled": [],
+          "action": "REJECT_RECOMMENDED",
+          "problem": true,
+          "workflow_ms": 43.189,
+          "tp": 8,
+          "fp": 1,
+          "fn": 2,
+          "money_hits": 2,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0097",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 23.387,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0098",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 33.581,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0099",
+          "fallback": false,
+          "filled": [],
+          "action": "REJECT_RECOMMENDED",
+          "problem": true,
+          "workflow_ms": 46.835,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        },
+        {
+          "id": "eval_0100",
+          "fallback": false,
+          "filled": [],
+          "action": "NEEDS_HUMAN_REVIEW",
+          "problem": true,
+          "workflow_ms": 22.216,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "money_hits": 3,
+          "money_total": 3
+        }
+      ]
+    }
+  }
+}

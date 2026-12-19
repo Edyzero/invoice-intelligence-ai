@@ -45,7 +45,7 @@ See [reports/evaluation.md](../reports/evaluation.md), [reports/model-comparison
 ### Key Findings
 - **Deterministic Business Rules (Ground Truth, `n=100`):** `100.0%` exception precision, `100.0%` exception recall, `100.0%` duplicate precision/recall, `0` false approval recommendations.
 - **Deterministic Extraction Baseline (`deterministic-rules-v1`):** `94.0%` overall F1, `91.8%` monetary accuracy, `16.0 ms` p50 latency—**but falls to `84.5%` F1 / `67.6%` monetary accuracy on the unseen `layout_minimal_executive` slice** because unseen headings (`Balance Payable`) break rigid label rules.
-- **Local Ollama (`llama3.2:latest`, text-only on RTX 3090):** `88.9%` overall F1, `83.9%` monetary accuracy, `1,212.9 ms` p50 latency, `3.0%` unsupported-value rate—**outperforming deterministic rules on the unseen layout at `89.9%` F1 / `83.8%` monetary accuracy (+16.2 pts monetary)** and achieving `100.0%` prompt-injection resistance.
+- **Local Ollama (`llama3.2:latest`, text-only on RTX 3090):** `88.9%` overall F1, `83.9%` monetary accuracy, `1,212.9 ms` p50 latency, `3.0%` unsupported-value rate—**outperforming deterministic rules on the unseen layout at `89.9%` F1 / `83.8%` monetary accuracy (+16.2 pts monetary)** and flagging all three planted instruction cases. Three examples cannot establish general robustness.
 - **Google Gemini (`gemini-2.5-flash`):** `NOT_TESTED` (explicit cloud opt-in disabled and `GEMINI_API_KEY` unset).
 
 ---
@@ -72,6 +72,14 @@ Measured on the 75 digital PDFs in the eval split with `scripts/evaluate_digital
 | False approval recommendations | 1 | 1 |
 | Unseen layout F1 (18 digital PDFs) | 83.9% | 83.9% |
 
-The v1 column was re-measured on macOS and matches the `clean_pdf` slice in the published report. The 25 scanned and degraded invoices need Tesseract and have not been re-run with v1.1.
+The v1 column was re-measured on macOS and matches the `clean_pdf` slice in the published report. The follow-up below includes the 25 OCR inputs.
 
 Regenerated PDFs are not byte-identical across operating systems, so `generate_dataset.py` writes a manifest with a different digest on macOS than on Windows. The scenarios, layouts and field values are the same.
+
+## 6. Local fallback
+
+From the repository root with the backend environment installed, Tesseract on PATH and Ollama running with `llama3.2:latest`, run `backend/.venv/bin/python scripts/evaluate_hybrid.py` (Windows uses `backend\.venv\Scripts\python.exe`). This replaces only [hybrid.json](../reports/hybrid.json). Compare the model digest and OCR version before interpreting differences.
+
+The script re-renders in temporary storage, checks all frozen document metadata except byte hashes and verifies each new file against its own digest. In this run 83 hashes differed. Both methods shared the same ingested text. Timings exclude that shared step. This is a paired follow-up on inspected cases. Model output, OCR and timing can vary.
+
+Money accuracy rose from 91.78% to 97.37%, while the unsupported-value rate rose from 1.86% to 2.03%. Matching a printed number cannot establish its meaning. The fallback only fills missing amounts, so it leaves the incorrect invoice ID in `eval_0090` unresolved. Keep a human on every approval.

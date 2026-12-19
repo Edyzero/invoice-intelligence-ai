@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 test.describe("Invoice Intelligence AI End-to-End Workflows", () => {
-  test("processes sample invoices, corrects fields, approves/rejects, and inspects evaluation & audit", async ({
+  test("queues an invoice, approves it and stages a simulated ERP receipt", async ({
     page,
   }) => {
     const consoleErrors: string[] = [];
@@ -13,18 +13,21 @@ test.describe("Invoice Intelligence AI End-to-End Workflows", () => {
     await expect(page.getByRole("heading", { name: "Operations Dashboard" })).toBeVisible();
 
     // Navigate to Document Upload and process Clean Matching Invoice sample
-    await page.getByRole("link", { name: "Document Upload" }).click();
-    await expect(page.getByRole("heading", { name: "Document Upload" })).toBeVisible();
+    await page.getByRole("link", { name: "Document Upload", exact: true }).click();
+    await expect(page.getByRole("heading", { name: "Document Upload", exact: true })).toBeVisible();
 
-    const cleanCard = page.locator("div", { hasText: "Clean Matching Invoice (PDF)" }).first();
-    await cleanCard.getByRole("button", { name: "Process & Review" }).click();
-
+    await page.locator("input[type=file]").setInputFiles("../data/samples/invoices/sample_01_correct_digital.pdf");
+    await page.getByRole("button", { name: /Process Batch/ }).click();
+    await page.getByRole("link", { name: "Inspect & Review" }).click();
     await expect(page).toHaveURL(/\/review\//);
     await expect(page.locator("#field-invoice_number")).toHaveValue("INV-SMP-0001");
 
     // Approve simulated processing
     await page.getByRole("button", { name: "Approve (Simulated)" }).click();
     await expect(page.getByText(/Simulated invoice processing approved/)).toBeVisible();
+
+    await page.getByRole("button", { name: /Stage approved revision/ }).click();
+    await expect(page.getByText(/Staged in simulated ERP/)).toBeVisible();
 
     // Verify Exceptions Queue + Export links
     await page.getByRole("link", { name: "Exceptions Queue" }).click();
@@ -41,6 +44,7 @@ test.describe("Invoice Intelligence AI End-to-End Workflows", () => {
     await expect(page.getByRole("heading", { name: "Audit History" })).toBeVisible();
     await expect(page.getByText("REVIEW_APPROVED").first()).toBeVisible();
 
+    await expect(page.getByText("ERP_STAGED_SIMULATED").first()).toBeVisible();
     expect(consoleErrors).toEqual([]);
   });
 });

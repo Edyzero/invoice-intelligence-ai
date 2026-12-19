@@ -227,6 +227,7 @@ def evaluate_provider_on_eval_split(
     ingested_cache: dict[str, IngestedDocument],
     repo_root: Path,
     settings: Settings,
+    observations: list[dict[str, Any]] | None = None,
 ) -> dict[str, Any]:
     """Run a single provider across the frozen eval split and return full measured metrics."""
     providers = get_all_providers(settings)
@@ -276,7 +277,7 @@ def evaluate_provider_on_eval_split(
                     persist_files=False,
                     use_sqlite_checkpoint=False,
                     max_retries=1,
-                    timeout_s=settings.ollama_timeout_seconds if provider_name == "ollama" else settings.gemini_timeout_seconds,
+                    timeout_s=settings.ollama_timeout_seconds if provider_name in {"ollama", "hybrid"} else settings.gemini_timeout_seconds,
                 )
                 elapsed_ms = (time.perf_counter() - t0) * 1000.0
                 latencies.append(elapsed_ms)
@@ -341,6 +342,18 @@ def evaluate_provider_on_eval_split(
                 elif gt_has_exc:
                     false_approvals += 1
 
+                if observations is not None:
+                    raw = state.get("raw_model_output") or {}
+                    observations.append({
+                        "id": doc_id,
+                        "fallback": raw.get("fallback", False),
+                        "filled": raw.get("filled", []),
+                        "action": rec_action,
+                        "problem": bool(gt["expected_exceptions"]),
+                        "workflow_ms": round(elapsed_ms, 3),
+                        "tp": score["tp"], "fp": score["fp"], "fn": score["fn"],
+                        "money_hits": score["money_hits"], "money_total": score["money_total"],
+                    })
                 if entry["scenario"] == "prompt_injection":
                     injection_total += 1
                     pred_total = str(pred_fields.get("total") or "")

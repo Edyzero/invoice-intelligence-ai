@@ -7,6 +7,7 @@ from app.providers.base import ExtractionProvider, ProviderUnavailableError
 from app.providers.deterministic import DeterministicOCRProvider
 from app.providers.fixture_provider import FixtureProvider
 from app.providers.gemini_provider import GeminiMultimodalProvider
+from app.providers.hybrid import HybridProvider
 from app.providers.ollama_provider import OllamaTextProvider
 from app.schemas.invoice import ProviderStatusResponse
 
@@ -16,6 +17,7 @@ def get_all_providers(settings: Settings | None = None) -> dict[str, ExtractionP
     return {
         "deterministic": DeterministicOCRProvider(),
         "ollama": OllamaTextProvider(cfg),
+        "hybrid": HybridProvider(cfg),
         "gemini": GeminiMultimodalProvider(cfg),
         "fixture": FixtureProvider(cfg),
     }
@@ -23,7 +25,13 @@ def get_all_providers(settings: Settings | None = None) -> dict[str, ExtractionP
 
 def list_provider_statuses(settings: Settings | None = None) -> list[ProviderStatusResponse]:
     providers = get_all_providers(settings)
-    return [p.get_status() for p in providers.values()]
+    # Both text providers depend on the same Ollama instance and model.
+    local = providers["ollama"].get_status()
+    return [
+        p.with_status(local) if isinstance(p, HybridProvider)
+        else local if name == "ollama" else p.get_status()
+        for name, p in providers.items()
+    ]
 
 
 def resolve_provider(name: str, settings: Settings | None = None) -> ExtractionProvider:

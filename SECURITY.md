@@ -23,13 +23,19 @@
    - Safe CSV exports neutralizing spreadsheet formula injection (`=`, `+`, `-`, `@`, `\t`, `\r` prefixed with `'`).
    - Idempotent document processing support via `X-Idempotency-Key` and transactional SQLAlchemy persistence.
 
+## Local access boundary
+
+Development, testing and Docker demos grant administrator access when `INVOICE_USERS` is absent. Use only synthetic data on loopback. For the [simulated pilot](docs/customer-delivery.md) set `APP_ENV=pilot` and supply the account map. HTTP Basic accounts share read access to every invoice and export. Operators handle intake, reviewers correct, approve and stage, viewers only read and administrators have all privileges. The startup probe at `/api/v1/ready` is public. Basic credentials need TLS beyond loopback.
+
+Queued file bytes remain in the database until a job finishes. Processed files and audit entries persist separately. Run one API worker per workspace. Restart recovery requeues running jobs and reuses their document idempotency keys.
+
 ## Known Limitations & Production Requirements
 
 If evolving this prototype into a production service, additional controls would be required:
-- OAuth2/OIDC authentication and role-based access control (RBAC) for reviewers and administrators.
+- Managed identity, session revocation and least-privilege access to individual records.
 - Multi-tenant database isolation, encryption at rest (KMS), and TLS termination.
 - External malware/AV scanning of uploaded PDFs and sandboxed PDF/OCR worker containers.
-- Distributed rate limiting (Redis) and asynchronous job queues (Celery/Temporal/Cloud Tasks) instead of in-process execution.
+- Distributed rate limiting and isolated workers with leases, bounded queue capacity and monitoring.
 - Immutable append-only audit log storage (WORM / S3 Object Lock).
 
 ## Reporting Issues

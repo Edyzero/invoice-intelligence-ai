@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import secrets
 import sys
 import tempfile
 from pathlib import Path
@@ -19,8 +20,10 @@ def main() -> None:
     with tempfile.TemporaryDirectory(prefix="invoice_smoke_") as tmp:
         storage = Path(tmp) / "storage"
         storage.mkdir(parents=True, exist_ok=True)
+        password = secrets.token_hex(16)
         cfg = Settings(
             app_env="smoke",
+            invoice_users={"intake": {"role": "operator", "password": password}},
             database_url=f"sqlite:///{(storage / 'smoke.db').as_posix()}",
             checkpoint_db_path=str(storage / "checkpoints.db"),
             storage_dir=str(storage),
@@ -31,6 +34,8 @@ def main() -> None:
             app = create_app(settings_override=cfg)
             app.dependency_overrides[get_settings] = lambda: cfg
             with TestClient(app) as client:
+                assert client.get("/api/v1/health").status_code == 401
+                client.auth = ("intake", password)
                 health = client.get("/api/v1/health")
                 assert health.status_code == 200, f"Health failed: {health.text}"
                 body = health.json()

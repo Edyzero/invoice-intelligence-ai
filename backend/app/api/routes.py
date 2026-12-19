@@ -8,14 +8,19 @@ import json
 from pathlib import Path
 from typing import Any
 
-from fastapi import APIRouter, Depends, File, Form, Header, HTTPException, Query, UploadFile
+from fastapi import APIRouter, Depends, File, Form, Header, HTTPException, Query, Request, UploadFile
 from fastapi.responses import FileResponse, JSONResponse, StreamingResponse
 from sqlalchemy import asc, desc, func, or_, select
 from sqlalchemy.orm import Session
 
 from app.core.config import Settings, get_settings
-from app.core.security import safe_resolve_under, sanitize_csv_cell
-from app.db.models import AuditEvent, Document, DocumentPage, PurchaseOrder, Vendor
+from app.core.security import (
+    detect_verified_mime_type,
+    safe_resolve_under,
+    sanitize_csv_cell,
+    sanitize_filename,
+)
+from app.db.models import AuditEvent, Document, DocumentPage, PurchaseOrder, UploadJob, Vendor
 from app.db.session import get_db
 from app.providers.base import ProviderUnavailableError
 from app.providers.registry import list_provider_statuses
@@ -36,6 +41,7 @@ from app.services.document_service import (
     record_review_decision,
     reprocess_document,
 )
+from app.services.erp import stage
 
 router = APIRouter(prefix="/api/v1", tags=["invoice-intelligence"])
 
@@ -81,6 +87,7 @@ def list_samples(settings: Settings = Depends(get_settings)) -> dict[str, Any]:
 
 @router.post("/samples/{sample_id}/process", response_model=DocumentDetailResponse)
 def process_sample(
+    request: Request,
     sample_id: str,
     provider: str = Query(default="deterministic"),
     db: Session = Depends(get_db),
@@ -103,6 +110,7 @@ def process_sample(
         return process_uploaded_document(
             db=db,
             content=file_path.read_bytes(),
+            actor=request.state.actor or "system",
             filename=match["filename"],
             provider_name=provider,
             settings=settings,
@@ -115,6 +123,7 @@ def process_sample(
 
 @router.post("/documents/upload")
 async def upload_documents(
+    request: Request,
     files: list[UploadFile] = File(...),
     provider: str = Form(default="deterministic"),
     x_idempotency_key: str | None = Header(default=None),
@@ -137,6 +146,7 @@ async def upload_documents(
             detail = process_uploaded_document(
                 db=db,
                 content=raw_bytes,
+                actor=request.state.actor or "system",
                 filename=fname,
                 provider_name=provider,
                 idempotency_key=idem_key,
@@ -270,24 +280,32 @@ def get_document_page_image(
 
 @router.patch("/documents/{document_id}/fields", response_model=DocumentDetailResponse)
 def update_document_fields(
+    request: Request,
     document_id: str,
     payload: FieldCorrectionRequest,
     db: Session = Depends(get_db),
     settings: Settings = Depends(get_settings),
 ) -> DocumentDetailResponse:
     try:
-        return apply_field_corrections(db=db, document_id=document_id, req=payload, settings=settings)
+        if request.state.actor:
+            payload.reviewer_name = request.state.actor
+        return apply_field_corrections(
+            db=db, document_id=document_id, req=payload, settings=settings
+        )
     except LookupError as exc:
         raise HTTPException(status_code=404, detail=str(exc)) from exc
 
 
 @router.post("/documents/{document_id}/review", response_model=DocumentDetailResponse)
 def submit_review_decision(
+    request: Request,
     document_id: str,
     payload: ReviewDecisionRequest,
     db: Session = Depends(get_db),
 ) -> DocumentDetailResponse:
     try:
+        if request.state.actor:
+            payload.reviewer_name = request.state.actor
         return record_review_decision(db=db, document_id=document_id, req=payload)
     except LookupError as exc:
         raise HTTPException(status_code=404, detail=str(exc)) from exc
@@ -295,13 +313,20 @@ def submit_review_decision(
 
 @router.post("/documents/{document_id}/reprocess", response_model=DocumentDetailResponse)
 def reprocess_existing_document(
+    request: Request,
     document_id: str,
     payload: ReprocessRequest,
     db: Session = Depends(get_db),
     settings: Settings = Depends(get_settings),
 ) -> DocumentDetailResponse:
     try:
-        return reprocess_document(db=db, document_id=document_id, provider_name=payload.provider, settings=settings)
+        return reprocess_document(
+            db=db,
+            document_id=document_id,
+            provider_name=payload.provider,
+            settings=settings,
+            actor=request.state.actor or "user",
+        )
     except LookupError as exc:
         raise HTTPException(status_code=404, detail=str(exc)) from exc
     except ProviderUnavailableError as exc:
@@ -485,7 +510,12 @@ def export_json(
 ) -> JSONResponse:
     rows = _collect_export_rows(db, status)
     return JSONResponse(
-        content={"count": len(rows), "filter": status or "ALL", "simulated_data_only": True, "records": rows},
+        content={
+            "count": len(rows),
+            "filter": status or "ALL",
+            "simulated_data_only": True,
+            "records": rows,
+        },
         headers={"Content-Disposition": 'attachment; filename="invoice_intelligence_export.json"'},
     )
 
@@ -500,3 +530,49 @@ def get_evaluation_report(settings: Settings = Depends(get_settings)) -> dict[st
         }
     data = json.loads(eval_file.read_text(encoding="utf-8"))
     return {"available": True, **data}
+
+
+@router.get("/session")
+def session_info(request: Request) -> dict[str, Any]:
+    return {"actor": request.state.actor, "role": request.state.role}
+
+
+@router.post("/jobs", status_code=202)
+async def submit_job(
+    request: Request,
+    file: UploadFile = File(...),
+    provider: str = Form("deterministic", pattern="^(deterministic|ollama|hybrid|gemini)$"),
+    db: Session = Depends(get_db),
+    settings: Settings = Depends(get_settings),
+) -> dict[str, str]:
+    limit = settings.max_file_size_mb * 1024 * 1024
+    data = await file.read(limit + 1)
+    if len(data) > limit:
+        raise HTTPException(413, "Invoice exceeds configured upload limit")
+    if not detect_verified_mime_type(data):
+        raise HTTPException(422, "Expected PDF, JPEG or PNG")
+    job = UploadJob(
+        actor=request.state.actor or "demo",
+        filename=sanitize_filename(file.filename or "invoice"),
+        provider=provider,
+        payload=data,
+    )
+    db.add(job)
+    db.commit()
+    request.app.state.inbox.pending.set()
+    return {"id": job.id, "status": "QUEUED"}
+
+
+@router.get("/jobs/{job_id}")
+def get_job(job_id: str, db: Session = Depends(get_db)) -> dict[str, Any]:
+    job = db.get(UploadJob, job_id)
+    if not job:
+        raise HTTPException(404, "Unknown job")
+    return {"id": job.id, "status": job.status, "document_id": job.document_id, "error": job.error}
+
+
+@router.post("/documents/{document_id}/stage-erp")
+def stage_erp(
+    request: Request, document_id: str, revision: int = Query(ge=1), db: Session = Depends(get_db)
+) -> dict[str, Any]:
+    return stage(db, document_id, revision, request.state.actor or "demo")

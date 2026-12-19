@@ -12,7 +12,23 @@ Reads an invoice, checks it against its purchase order, and shows a reviewer whe
 
 > All vendors, purchase orders and invoices are synthetic. Nothing here connects to a bank, an ERP or a payment system.
 
-## What the benchmark found
+[Simulated customer engagement](docs/customer-delivery.md) · [Test the approval boundary](tests/test_delivery.py) · [Reproduce the hybrid run](scripts/evaluate_hybrid.py)
+
+## Does a local model help after the rules run?
+
+**17 more monetary values were correct, but both policies missed the same unsafe recommendation.** I kept rules as the default and a person responsible for every approval. The hybrid calls Llama 3.2 only when an amount is missing and the instruction scanner is clear. It accepts a proposed amount only if it occurs in the text.
+
+| Same 100 synthetic invoices, including 25 requiring OCR | Rules v1.1 | Rules + local fallback |
+|---|---:|---:|
+| Extraction F1 | 96.12% | 96.92% |
+| Correct monetary fields | 279 / 304 | 296 / 304 |
+| Review / reject recommendations | 64 / 4 | 57 / 4 |
+| Incorrect ready recommendations | 1 | 1 |
+| Processing p50 / p95, excluding ingestion | 13.53 / 16.44 ms | 41.54 / 1,474.99 ms |
+
+The fallback ran on 25 invoices. The [paired results](reports/hybrid.json) include per-document outcomes. This follow-up reuses known cases. [Reproduction notes](docs/model-evaluation.md#6-local-fallback) explain the re-rendered files and the remaining error.
+
+## Original comparison on rules v1
 
 I compared two extractors on 100 frozen invoices that were kept apart from development. One uses OCR and rules. The other is Llama 3.2 running locally on the extracted text.
 
@@ -33,7 +49,7 @@ The checks themselves were tested separately. Given correct fields, they found e
 
 **Read these numbers with care**
 
-- The table was measured with rules v1. [Rules v1.1](docs/model-evaluation.md#5-rules-v11) fixes two header bugs and a line-item bug found on the sample pack. On the 75 digital PDFs, extraction F1 rises from 93.9% to 96.1%. The unseen layout does not improve, so the finding stands. The 25 scanned invoices have not been re-run.
+- [Rules v1.1](docs/model-evaluation.md#5-rules-v11) fixes two header bugs and a line-item bug found on the sample pack. On the 75 digital PDFs, extraction F1 rises from 93.9% to 96.1%. The unseen layout does not improve on this slice.
 - All three prompt-injection invoices were caught. Three is too few to claim a rate.
 - Gemini support is implemented but has not been benchmarked. The reports mark it `NOT_TESTED`.
 - Synthetic invoices are cleaner than real ones.
@@ -49,7 +65,8 @@ flowchart LR
     C --> C1[OCR + rules]
     C --> C2[Llama 3.2, local]
     C --> C3[Gemini, opt-in]
-    C1 & C2 & C3 --> D[Check in Python Decimal:<br/>math, tax, dates, PO, duplicates]
+    C --> C4[Rules + local fallback]
+    C1 & C2 & C3 & C4 --> D[Check in Python Decimal:<br/>math, tax, dates, PO, duplicates]
     D -->|Problem found| E[Needs human review]
     D -->|No problem found| F[Ready for approval]
     E & F --> G[A person approves or rejects]
@@ -132,7 +149,7 @@ backend/.venv/bin/python scripts/run_evaluation.py           # all 100, rewrites
 
 ## Limits
 
-This is a local, single-user demonstration. It has no sign-in, processes documents inside the request and keeps its audit log in an ordinary database table. A production version would need authentication, a job queue, malware scanning and a trial on real invoices. [SECURITY.md](SECURITY.md) lists the gaps.
+The local demo runs with unrestricted access by default. The [simulated pilot](docs/customer-delivery.md) enables named roles. Uploads use one SQL inbox worker, while sample processing remains synchronous. Audit events and simulated receipts live in ordinary database tables. [SECURITY.md](SECURITY.md) lists the gaps.
 
 I built this with AI coding assistance. Benchmark figures come from the committed evaluation scripts and reports.
 

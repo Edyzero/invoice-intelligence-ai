@@ -8,6 +8,8 @@ from pathlib import Path
 from pydantic import Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
+from app.core.access import Account
+
 REPO_ROOT = Path(__file__).resolve().parents[3]
 
 
@@ -18,6 +20,7 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
+    invoice_users: dict[str,Account] | None = None
     app_name: str = "Invoice Intelligence AI"
     app_env: str = "development"
     app_host: str = "127.0.0.1"

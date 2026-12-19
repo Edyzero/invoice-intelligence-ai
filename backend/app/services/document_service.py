@@ -166,6 +166,7 @@ def process_uploaded_document(
     settings: Settings | None = None,
     provider_override: ExtractionProvider | None = None,
     use_sqlite_checkpoint: bool = True,
+    actor: str = "system",
 ) -> DocumentDetailResponse:
     """Ingest, extract, validate, reconcile, and persist a newly uploaded invoice document."""
     cfg = settings or get_settings()
@@ -200,7 +201,7 @@ def process_uploaded_document(
         provider_override=provider_override,
         persist_files=True,
         use_sqlite_checkpoint=use_sqlite_checkpoint,
-        timeout_s=cfg.ollama_timeout_seconds if provider_name == "ollama" else cfg.gemini_timeout_seconds,
+        timeout_s=cfg.ollama_timeout_seconds if provider_name in {"ollama", "hybrid"} else cfg.gemini_timeout_seconds,
     )
     total_ms = int((time.perf_counter() - t0) * 1000)
 
@@ -304,7 +305,7 @@ def process_uploaded_document(
             document_id=doc_id,
             filename=doc.filename,
             event_type="DOCUMENT_PROCESSED",
-            actor="system",
+            actor=actor,
             provider_name=provider_name,
             model_identifier=doc.model_identifier,
             duration_ms=total_ms,
@@ -528,6 +529,7 @@ def reprocess_document(
     document_id: str,
     provider_name: str,
     settings: Settings | None = None,
+    actor: str = "user",
 ) -> DocumentDetailResponse:
     """Re-run extraction and validation on an existing stored document using a chosen provider."""
     cfg = settings or get_settings()
@@ -576,7 +578,7 @@ def reprocess_document(
         settings=cfg,
         pre_ingested=pre_ingested,
         persist_files=False,
-        timeout_s=cfg.ollama_timeout_seconds if provider_name == "ollama" else cfg.gemini_timeout_seconds,
+        timeout_s=cfg.ollama_timeout_seconds if provider_name in {"ollama", "hybrid"} else cfg.gemini_timeout_seconds,
     )
     elapsed_ms = int((time.perf_counter() - t0) * 1000)
 
@@ -644,7 +646,7 @@ def reprocess_document(
             document_id=doc.id,
             filename=doc.filename,
             event_type="DOCUMENT_REPROCESSED",
-            actor="user",
+            actor=actor,
             provider_name=provider_name,
             model_identifier=doc.model_identifier,
             duration_ms=elapsed_ms,

@@ -4,9 +4,10 @@ services:
       context: .
       dockerfile: backend/Dockerfile
     ports:
-      - "8000:8000"
+      - "127.0.0.1:8000:8000"
     environment:
-      APP_ENV: docker
+      APP_ENV: ${APP_ENV:-docker}
+      INVOICE_USERS:
       DATABASE_URL: sqlite:////app/storage/invoice_intelligence.db
       CHECKPOINT_DB_PATH: /app/storage/langgraph_checkpoints.db
       STORAGE_DIR: /app/storage
@@ -19,7 +20,7 @@ services:
     volumes:
       - invoice_storage:/app/storage
     healthcheck:
-      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8000/api/v1/health"]
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8000/api/v1/ready"]
       interval: 15s
       timeout: 5s
       retries: 5
@@ -29,7 +30,7 @@ services:
       context: .
       dockerfile: frontend/Dockerfile
     ports:
-      - "3000:80"
+      - "127.0.0.1:3000:80"
     depends_on:
       backend:
         condition: service_healthy

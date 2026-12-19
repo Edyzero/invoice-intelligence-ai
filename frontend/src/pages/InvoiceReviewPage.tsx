@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
-import { Link, useNavigate, useParams } from "react-router-dom";
+import { Link, useNavigate, useOutletContext, useParams } from "react-router-dom";
 import * as Tabs from "@radix-ui/react-tabs";
 import clsx from "clsx";
 import {
@@ -14,7 +14,7 @@ import {
   ShieldAlert,
   XCircle,
 } from "lucide-react";
-import { api } from "../api/client";
+import { api, type PilotSession } from "../api/client";
 import { DocumentViewer } from "../components/DocumentViewer";
 import { formatMoney, SeverityBadge, StatusBadge } from "../components/StatusBadge";
 import type {
@@ -41,6 +41,9 @@ const SCALAR_FIELDS: Array<{ key: keyof Omit<ExtractedInvoiceData, "line_items">
 export function InvoiceReviewPage() {
   const { id } = useParams<{ id: string }>();
   const navigate = useNavigate();
+  const { actor, role } = useOutletContext<PilotSession>();
+  const canReview = ["admin", "reviewer"].includes(role);
+  const canProcess = ["admin", "operator"].includes(role);
 
   const [doc, setDoc] = useState<DocumentDetail | null>(null);
   const [recentDocs, setRecentDocs] = useState<DocumentListItem[]>([]);
@@ -163,6 +166,19 @@ export function InvoiceReviewPage() {
     }
   };
 
+  const handleStage = async () => {
+    if (!doc) return;
+    setDeciding(true);
+    try {
+      const { receipt } = await api.stageErp(doc);
+      setFeedback({ type: "ok", text: `Staged in simulated ERP. Receipt ${receipt}` });
+    } catch (err) {
+      setFeedback({ type: "error", text: err instanceof Error ? err.message : "Staging failed." });
+    } finally {
+      setDeciding(false);
+    }
+  };
+
   const handleReprocess = async () => {
     if (!doc) return;
     setReprocessing(true);
@@ -267,7 +283,7 @@ export function InvoiceReviewPage() {
             <button
               type="button"
               onClick={handleReprocess}
-              disabled={reprocessing}
+              disabled={!canProcess || reprocessing}
               className="inline-flex items-center gap-1.5 rounded-md border border-slate-300 bg-white px-2.5 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50 disabled:opacity-50"
             >
               <RefreshCw className={clsx("h-3.5 w-3.5", reprocessing && "animate-spin")} />
@@ -361,7 +377,7 @@ export function InvoiceReviewPage() {
                 </p>
                 <button
                   type="button"
-                  disabled={saving}
+                  disabled={!canReview || saving}
                   onClick={handleSaveCorrections}
                   className="inline-flex items-center gap-1.5 rounded-md bg-blue-700 px-3 py-1.5 text-xs font-medium text-white hover:bg-blue-800 disabled:opacity-50"
                 >
@@ -701,7 +717,8 @@ export function InvoiceReviewPage() {
                 <input
                   id="reviewer-name"
                   type="text"
-                  value={reviewerName}
+                  value={actor || reviewerName}
+                  readOnly={!!actor}
                   onChange={(e) => setReviewerName(e.target.value)}
                   className="mt-0.5 w-full rounded border border-slate-300 bg-white px-2.5 py-1.5 text-xs text-slate-900"
                 />
@@ -721,6 +738,12 @@ export function InvoiceReviewPage() {
               </div>
             </div>
 
+            {doc.status === "APPROVED" && canReview && (
+              <button type="button" onClick={handleStage} disabled={deciding || saving || reprocessing}
+                className="rounded border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-800 disabled:opacity-50">
+                Stage approved revision in simulated ERP
+              </button>
+            )}
             <div className="flex flex-wrap items-center justify-between gap-2">
               <span className="text-[11px] text-slate-500">
                 Simulated human decision only — never initiates real payments.
@@ -728,7 +751,7 @@ export function InvoiceReviewPage() {
               <div className="flex items-center gap-2">
                 <button
                   type="button"
-                  disabled={deciding}
+                  disabled={!canReview || deciding}
                   onClick={() => handleDecision("REJECTED")}
                   className="inline-flex items-center gap-1.5 rounded-md border border-rose-300 bg-white px-3.5 py-1.5 text-xs font-semibold text-rose-700 hover:bg-rose-50 disabled:opacity-50"
                 >
@@ -737,7 +760,7 @@ export function InvoiceReviewPage() {
                 </button>
                 <button
                   type="button"
-                  disabled={deciding}
+                  disabled={!canReview || deciding}
                   onClick={() => handleDecision("APPROVED")}
                   className="inline-flex items-center gap-1.5 rounded-md bg-teal-700 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-teal-800 disabled:opacity-50"
                 >

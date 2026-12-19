@@ -268,7 +268,7 @@ class ReviewDecisionRequest(BaseModel):
 
 
 class ReprocessRequest(BaseModel):
-    provider: Literal["deterministic", "ollama", "gemini", "fixture"] = "deterministic"
+    provider: Literal["deterministic", "ollama", "hybrid", "gemini", "fixture"] = "deterministic"
 
 
 class AuditEventResponse(BaseModel):
