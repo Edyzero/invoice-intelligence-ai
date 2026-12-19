@@ -37,7 +37,7 @@ export function AuditHistoryPage() {
       <div>
         <h1 className="text-2xl font-semibold tracking-tight text-slate-900">Audit History</h1>
         <p className="mt-1 text-sm text-slate-600">
-          Immutable operational log of document processing runs, models used, human corrections, revisions, and approval/rejection decisions.
+          Chronological log of document processing runs, models used, human corrections, revisions, and approval/rejection decisions.
         </p>
       </div>
 

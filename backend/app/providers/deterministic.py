@@ -21,6 +21,26 @@ VENDOR_ID_RE = re.compile(r"\b(VND-\d{4,})\b", re.IGNORECASE)
 PO_TOKEN_RE = re.compile(r"\b(PO-\d{4}-\d{4,})\b", re.IGNORECASE)
 INV_TOKEN_RE = re.compile(r"\b(INV-[A-Z0-9]+-\d{3,})\b", re.IGNORECASE)
 
+# A label must end before the next letter. Without this, "INVOICE   Nordic Fiber" parses as
+# the label "Invoice No" followed by the value "rdic".
+INVOICE_LABEL_RE = re.compile(
+    r"Invoice\s*(?:(?:Number|No\.?|Reference)(?![A-Z])|#)\s*[:#]?\s*([A-Z0-9][A-Z0-9\-/]{3,28})",
+    re.IGNORECASE,
+)
+
+# Title banners that share a row with the supplier name, e.g. "TAX / VAT INVOICE   Acme Ltd."
+TITLE_BANNER_RE = re.compile(r"^(?:TAX\s*/\s*VAT\s+)?INVOICE\b", re.IGNORECASE)
+
+# Sidebar layouts put a header value on the same row as a table line, separated by a column gap:
+# "2026-03-11   Rackmount Power Supply   3   EUR 674.00   EUR 2,022.00".
+SIDEBAR_VALUE_RE = re.compile(
+    r"^(?:INV-[A-Z0-9]+-\d{3,}|PO-\d{4}-\d{4,}|VND-\d{4,}|\d{4}-\d{2}-\d{2}|USD|EUR|GBP|CAD)\s{2,}(?=[A-Z])",
+    re.IGNORECASE,
+)
+
+# v1 produced the published benchmark. v1.1 adds the three patterns above.
+MODEL_IDENTIFIER = "deterministic-rules-v1.1"
+
 # Line item row pattern: description ... qty ... unit_price ... line_total
 LINE_ITEM_RE = re.compile(
     r"^(?P<desc>[A-Za-z][A-Za-z0-9\s\-\(\)/,&.+]{4,60}?)\s+"
@@ -83,7 +103,7 @@ class DeterministicOCRProvider(ExtractionProvider):
             name=self.name,
             display_name=self.display_name,
             mode=self.mode,
-            model_identifier="deterministic-rules-v1",
+            model_identifier=MODEL_IDENTIFIER,
             available=True,
             cloud_service=False,
             reason=reason,
@@ -102,13 +122,7 @@ class DeterministicOCRProvider(ExtractionProvider):
         full_text = "\n".join(all_lines)
 
         # 1. Invoice number
-        inv_num = _search_labeled_line(
-            all_lines,
-            [
-                re.compile(r"Invoice\s*(?:Number|No\.?|#|Reference)\s*[:#]?\s*([A-Z0-9][A-Z0-9\-/]{3,28})", re.IGNORECASE),
-                re.compile(r"^INVOICE\s+NO\s*[:#]?\s*([A-Z0-9][A-Z0-9\-/]{3,28})", re.IGNORECASE),
-            ],
-        )
+        inv_num = _search_labeled_line(all_lines, [INVOICE_LABEL_RE])
         if inv_num and inv_num.lower() in {"date", "due", "po", "currency", "number", "page"}:
             inv_num = None
         if not inv_num:
@@ -159,13 +173,15 @@ class DeterministicOCRProvider(ExtractionProvider):
                 "DUE DATE",
                 "CURRENCY",
                 "STATEMENT",
+                "GOODS / SERVICES",
             )
             for ln in all_lines[:15]:
                 upper = ln.upper()
                 if any(upper.startswith(sk) for sk in skip_tokens):
                     # Handle banner lines where "INVOICE" shares a row with the vendor name
-                    if upper.startswith("INVOICE") and not upper.startswith("INVOICE NO") and len(ln) > 14:
-                        candidate = re.sub(r"^INVOICE\b", "", ln, flags=re.IGNORECASE).strip(" |-:")
+                    banner = TITLE_BANNER_RE.match(ln)
+                    if banner and not re.match(r"INVOICE NO\b", upper) and len(ln) > 14:
+                        candidate = ln[banner.end() :].strip(" |-:")
                         if len(candidate) >= 5 and not candidate.upper().startswith(("NUMBER", "DATE", "REF", "#")):
                             vendor_name = candidate
                             break
@@ -238,7 +254,8 @@ class DeterministicOCRProvider(ExtractionProvider):
 
         # 8. Line items
         line_items: list[LineItemExtracted] = []
-        for ln in all_lines:
+        for raw_line in all_lines:
+            ln = SIDEBAR_VALUE_RE.sub("", raw_line)
             # Skip summary/header rows
             if re.match(r"^(Description|Item Description|LINE ITEM|Goods|Service|Subtotal|Sub-Total|Tax|Total|Amount Due|Grand Total|Invoice Total|Discount)", ln, re.IGNORECASE):
                 continue
@@ -272,7 +289,7 @@ class DeterministicOCRProvider(ExtractionProvider):
 
         latency_ms = int((time.perf_counter() - t0) * 1000)
         raw_output: dict[str, Any] = {
-            "engine": "deterministic-rules-v1",
+            "engine": MODEL_IDENTIFIER,
             "line_count_scanned": len(all_lines),
             "ocr_used": ingested.ocr_used,
             "extracted_raw": extracted.model_dump(),
@@ -281,7 +298,7 @@ class DeterministicOCRProvider(ExtractionProvider):
             extracted=extracted,
             raw_output=raw_output,
             provider_name=self.name,
-            model_identifier="deterministic-rules-v1",
+            model_identifier=MODEL_IDENTIFIER,
             latency_ms=latency_ms,
             prompt_tokens=None,
             completion_tokens=None,

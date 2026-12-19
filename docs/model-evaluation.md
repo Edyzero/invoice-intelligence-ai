@@ -47,3 +47,31 @@ See [reports/evaluation.md](../reports/evaluation.md), [reports/model-comparison
 - **Deterministic Extraction Baseline (`deterministic-rules-v1`):** `94.0%` overall F1, `91.8%` monetary accuracy, `16.0 ms` p50 latency—**but falls to `84.5%` F1 / `67.6%` monetary accuracy on the unseen `layout_minimal_executive` slice** because unseen headings (`Balance Payable`) break rigid label rules.
 - **Local Ollama (`llama3.2:latest`, text-only on RTX 3090):** `88.9%` overall F1, `83.9%` monetary accuracy, `1,212.9 ms` p50 latency, `3.0%` unsupported-value rate—**outperforming deterministic rules on the unseen layout at `89.9%` F1 / `83.8%` monetary accuracy (+16.2 pts monetary)** and achieving `100.0%` prompt-injection resistance.
 - **Google Gemini (`gemini-2.5-flash`):** `NOT_TESTED` (explicit cloud opt-in disabled and `GEMINI_API_KEY` unset).
+
+---
+
+## 5. Rules v1.1
+
+The published benchmark uses `deterministic-rules-v1`. The current code reports itself as `deterministic-rules-v1.1` and fixes three bugs. All three were found on the committed sample pack, not on evaluation documents, and each has a regression test in `tests/test_deterministic_rules.py`.
+
+| Bug | Example | Cause |
+|---|---|---|
+| Wrong invoice number | `INVOICE   Nordic Fiber Optics` was read as invoice number `rdic` | The label pattern `Invoice No` matched the first two letters of "Nordic" |
+| Wrong vendor name | `Goods / Services Description` was read as the supplier | The table header matched a vendor keyword, and the `TAX / VAT INVOICE` banner that held the real name was skipped |
+| Lost line item | `2026-03-11   Rackmount Uninterruptible Power Supply 2U` was dropped, which then caused a false subtotal error | A sidebar value shared a row with the table |
+
+Measured on the 75 digital PDFs in the eval split with `scripts/evaluate_digital_slice.py`:
+
+| Metric | v1 | v1.1 |
+|---|---:|---:|
+| Extraction F1 | 93.9% | 96.1% |
+| Field exact match | 93.5% | 95.4% |
+| Monetary-value accuracy | 92.0% | 92.0% |
+| Line-item matching accuracy | 98.6% | 100.0% |
+| Exception precision / recall | 86.2% / 98.0% | 89.3% / 98.0% |
+| False approval recommendations | 1 | 1 |
+| Unseen layout F1 (18 digital PDFs) | 83.9% | 83.9% |
+
+The v1 column was re-measured on macOS and matches the `clean_pdf` slice in the published report. The 25 scanned and degraded invoices need Tesseract and have not been re-run with v1.1.
+
+Regenerated PDFs are not byte-identical across operating systems, so `generate_dataset.py` writes a manifest with a different digest on macOS than on Windows. The scenarios, layouts and field values are the same.

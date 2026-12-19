@@ -8,9 +8,14 @@ import pymupdf
 import pytest
 from app.core.config import Settings
 from app.core.security import detect_verified_mime_type, safe_resolve_under, sanitize_filename
-from app.pipeline.ingestion import IngestionError, ingest_document_bytes
+from app.pipeline.ingestion import IngestionError, ingest_document_bytes, is_tesseract_available
 
 SAMPLES_DIR = Path(__file__).resolve().parent.parent / "data" / "samples" / "invoices"
+
+requires_tesseract = pytest.mark.skipif(
+    not is_tesseract_available(),
+    reason="Tesseract is not on PATH. CI installs it and runs these tests.",
+)
 
 
 def test_magic_byte_validation_rejects_spoofed_extension(test_settings: Settings) -> None:
@@ -52,6 +57,7 @@ def test_digital_pdf_ingestion_extracts_embedded_text_and_boxes(test_settings: S
     assert ing.pages[0].image_path is not None and ing.pages[0].image_path.exists()
 
 
+@requires_tesseract
 def test_scanned_png_runs_tesseract_ocr(test_settings: Settings) -> None:
     sample = SAMPLES_DIR / "sample_05_scanned_png.png"
     ing = ingest_document_bytes(sample.read_bytes(), sample.name, settings=test_settings, persist_files=False)
@@ -61,6 +67,7 @@ def test_scanned_png_runs_tesseract_ocr(test_settings: Settings) -> None:
     assert "PO-2026-0004" in ing.full_text
 
 
+@requires_tesseract
 def test_rotated_degraded_jpg_normalizes_orientation(test_settings: Settings) -> None:
     sample = SAMPLES_DIR / "sample_06_rotated_degraded_jpg.jpg"
     ing = ingest_document_bytes(sample.read_bytes(), sample.name, settings=test_settings, persist_files=False)
