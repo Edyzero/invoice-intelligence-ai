@@ -1,0 +1,2012 @@
+{
+  "dataset_name": "invoice-intelligence-ai-synthetic-v1",
+  "split": "eval",
+  "frozen": true,
+  "seed": 20260422,
+  "count": 100,
+  "held_out_layouts": [
+    "layout_minimal_executive"
+  ],
+  "held_out_vendors": [
+    "VND-1025",
+    "VND-1026",
+    "VND-1027",
+    "VND-1028",
+    "VND-1029",
+    "VND-1030"
+  ],
+  "manifest_sha256": "e11158c4f6f144c9cdeaef4c63788c4292495e856237207832a80038c01b4cd9",
+  "leakage_check": {
+    "passed": true,
+    "hash_overlap_count": 0,
+    "invoice_number_overlap_count": 0,
+    "po_number_overlap_count": 0,
+    "eval_only_vendor_in_dev_count": 0,
+    "eval_only_layout_in_dev_count": 0,
+    "sample_eval_hash_overlap_count": 0,
+    "near_duplicate_signature_overlap_count": 0
+  },
+  "documents": [
+    {
+      "doc_id": "eval_0001",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0001.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0001.json",
+      "sha256": "2cd7567c70b2ec0854eb40e64db8ffa5c85924f27d709b4356190f15117f84c8",
+      "scenario": "correct",
+      "layout": "layout_classic_corporate",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1011",
+      "po_number": "PO-2026-0096",
+      "invoice_number": "INV-EVAL-20260001",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0002",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0002.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0002.json",
+      "sha256": "825971b16f2e07868c4d246119cec916a974aec30d1dc913d06fa50b8ad66127",
+      "scenario": "correct",
+      "layout": "layout_compact_table",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1020",
+      "po_number": "PO-2026-0097",
+      "invoice_number": "INV-EVAL-20260002",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0003",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0003.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0003.json",
+      "sha256": "6903be4d3cc3fb5725142b4305bb91e23f6b7f9bc83a36683031c9e333c80b10",
+      "scenario": "correct",
+      "layout": "layout_international_vat",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "EUR",
+      "vendor_id": "VND-1013",
+      "po_number": "PO-2026-0098",
+      "invoice_number": "INV-EVAL-20260003",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0004",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0004.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0004.json",
+      "sha256": "d72fc341940c2265f8215002aabd593aa694d2e875d198cf669a62cdfc4f7874",
+      "scenario": "correct",
+      "layout": "layout_minimal_executive",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1020",
+      "po_number": "PO-2026-0099",
+      "invoice_number": "INV-EVAL-20260004",
+      "slices": [
+        "clean_pdf",
+        "unseen_layout"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0005",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0005.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0005.json",
+      "sha256": "1e5d1519f277a2b17e6518ab2c2470781b13f2106c07511246a7854f3886ce43",
+      "scenario": "correct",
+      "layout": "layout_modern_sidebar",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1022",
+      "po_number": "PO-2026-0100",
+      "invoice_number": "INV-EVAL-20260005",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0006",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0006.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0006.json",
+      "sha256": "e4ec2ae7e3ef33c4bcceffafc8093cac4d052c365d1b00f36d8d3e6570a848db",
+      "scenario": "correct",
+      "layout": "layout_international_vat",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "CAD",
+      "vendor_id": "VND-1029",
+      "po_number": "PO-2026-0101",
+      "invoice_number": "INV-EVAL-20260006",
+      "slices": [
+        "clean_pdf",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0007",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0007.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0007.json",
+      "sha256": "fe8e522a4469933e096f75657d6ad23a70169f0cbfff7045e066ed5c2709b19d",
+      "scenario": "correct",
+      "layout": "layout_modern_sidebar",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1020",
+      "po_number": "PO-2026-0102",
+      "invoice_number": "INV-EVAL-20260007",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0008",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0008.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0008.json",
+      "sha256": "4b5dfee553be4a036b95257aaae222def2dc5721578ff017573b757c91479cf3",
+      "scenario": "correct",
+      "layout": "layout_minimal_executive",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1025",
+      "po_number": "PO-2026-0103",
+      "invoice_number": "INV-EVAL-20260008",
+      "slices": [
+        "clean_pdf",
+        "unseen_layout",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0009",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0009.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0009.json",
+      "sha256": "a04ef146e0ecf127de0fa4a23e5ea23682acd688061f93cfcca8c09e149c3eca",
+      "scenario": "correct",
+      "layout": "layout_international_vat",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "GBP",
+      "vendor_id": "VND-1017",
+      "po_number": "PO-2026-0104",
+      "invoice_number": "INV-EVAL-20260009",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0010",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0010.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0010.json",
+      "sha256": "aa3bcc313d788223b0ddb651397b1d365016b379edc54830742723de9dcab2a6",
+      "scenario": "correct",
+      "layout": "layout_international_vat",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1022",
+      "po_number": "PO-2026-0105",
+      "invoice_number": "INV-EVAL-20260010",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0011",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0011.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0011.json",
+      "sha256": "922a5d85312149188e8f6f3fb9a63dfcf79423ff07250b5b86b31243198349ba",
+      "scenario": "correct",
+      "layout": "layout_compact_table",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "EUR",
+      "vendor_id": "VND-1013",
+      "po_number": "PO-2026-0106",
+      "invoice_number": "INV-EVAL-20260011",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0012",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0012.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0012.json",
+      "sha256": "ae3591f7e682072389b199e3383412eac2fc2ee31928958643830c1ea5d64d88",
+      "scenario": "correct",
+      "layout": "layout_minimal_executive",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1025",
+      "po_number": "PO-2026-0107",
+      "invoice_number": "INV-EVAL-20260012",
+      "slices": [
+        "clean_pdf",
+        "unseen_layout",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0013",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0013.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0013.json",
+      "sha256": "b46400ef121acf002d7fac62fd581f96a3696a68b63d8ce7504bacea3f4de14b",
+      "scenario": "correct",
+      "layout": "layout_compact_table",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "GBP",
+      "vendor_id": "VND-1016",
+      "po_number": "PO-2026-0108",
+      "invoice_number": "INV-EVAL-20260013",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0014",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0014.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0014.json",
+      "sha256": "ed616c00a68efc242627bb417cfcbeaca6a1096ffc9dc38ae1fb6c2d03339880",
+      "scenario": "correct",
+      "layout": "layout_modern_sidebar",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "CAD",
+      "vendor_id": "VND-1019",
+      "po_number": "PO-2026-0109",
+      "invoice_number": "INV-EVAL-20260014",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0015",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0015.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0015.json",
+      "sha256": "f3e80bb723efdc8f0e79fece1fdf1d5902a8c618530cee5dceeaea49cb598b84",
+      "scenario": "correct",
+      "layout": "layout_modern_sidebar",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1024",
+      "po_number": "PO-2026-0110",
+      "invoice_number": "INV-EVAL-20260015",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0016",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0016.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0016.json",
+      "sha256": "de25cfe412d4f96af9b8bcaaac277ca1a31da353953810f9f407a4d7910dc16f",
+      "scenario": "correct",
+      "layout": "layout_minimal_executive",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1011",
+      "po_number": "PO-2026-0111",
+      "invoice_number": "INV-EVAL-20260016",
+      "slices": [
+        "clean_pdf",
+        "unseen_layout"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0017",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0017.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0017.json",
+      "sha256": "c3c931c5422113a5261cafcafb21802028384ba7313fa9a213bc68c2d2dbdfc6",
+      "scenario": "correct",
+      "layout": "layout_compact_table",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1010",
+      "po_number": "PO-2026-0112",
+      "invoice_number": "INV-EVAL-20260017",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0018",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0018.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0018.json",
+      "sha256": "03e1b01c5b834a3941a8b2e2cc45eb2dc5c4baf43c342d77d7aca8d605685ea9",
+      "scenario": "correct",
+      "layout": "layout_international_vat",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1007",
+      "po_number": "PO-2026-0113",
+      "invoice_number": "INV-EVAL-20260018",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0019",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0019.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0019.json",
+      "sha256": "2636e17333b5bbe8e731446dac0cd1897f2075a95b2dd72c0642717101a06300",
+      "scenario": "correct",
+      "layout": "layout_compact_table",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "EUR",
+      "vendor_id": "VND-1015",
+      "po_number": "PO-2026-0114",
+      "invoice_number": "INV-EVAL-20260019",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0020",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0020.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0020.json",
+      "sha256": "f8d9516b7ee5df4b441170bb87024659672a730c308195d6ed04707843725d95",
+      "scenario": "correct",
+      "layout": "layout_minimal_executive",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1002",
+      "po_number": "PO-2026-0115",
+      "invoice_number": "INV-EVAL-20260020",
+      "slices": [
+        "clean_pdf",
+        "unseen_layout"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0021",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0021.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0021.json",
+      "sha256": "27c09ca5f20098e80bbdf7aece61edd32b22404e792946df88acd5aced61a226",
+      "scenario": "correct",
+      "layout": "layout_classic_corporate",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "EUR",
+      "vendor_id": "VND-1027",
+      "po_number": "PO-2026-0116",
+      "invoice_number": "INV-EVAL-20260021",
+      "slices": [
+        "clean_pdf",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0022",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0022.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0022.json",
+      "sha256": "1a8208cb4fb3925ec2513dd3e5ccc55cc41a6e4e587825bdb4c67d1d728e204b",
+      "scenario": "correct",
+      "layout": "layout_modern_sidebar",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "CAD",
+      "vendor_id": "VND-1018",
+      "po_number": "PO-2026-0117",
+      "invoice_number": "INV-EVAL-20260022",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0023",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0023.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0023.json",
+      "sha256": "1aabe17f9ba808beb3131bc356d5748eb700db1f0abfbd5b81c39da8fb58d00d",
+      "scenario": "correct",
+      "layout": "layout_classic_corporate",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1006",
+      "po_number": "PO-2026-0118",
+      "invoice_number": "INV-EVAL-20260023",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0024",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0024.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0024.json",
+      "sha256": "14c766f91a4a4aa29441132a7236757443d2c4419935a1d400c317a527546822",
+      "scenario": "correct",
+      "layout": "layout_minimal_executive",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "CAD",
+      "vendor_id": "VND-1019",
+      "po_number": "PO-2026-0119",
+      "invoice_number": "INV-EVAL-20260024",
+      "slices": [
+        "clean_pdf",
+        "unseen_layout"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0025",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0025.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0025.json",
+      "sha256": "5f123f7db6521626c1dee10433f8429143a5aae4f0b5c360f8aab491d30f105e",
+      "scenario": "correct",
+      "layout": "layout_compact_table",
+      "document_format": "scanned_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1004",
+      "po_number": "PO-2026-0120",
+      "invoice_number": "INV-EVAL-20260025",
+      "slices": [
+        "scanned_invoice"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0026",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0026.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0026.json",
+      "sha256": "55e0c8ab5a85879d09b02ddb343f87b752f9a92cae31d32992b9486b33fa340a",
+      "scenario": "correct",
+      "layout": "layout_modern_sidebar",
+      "document_format": "scanned_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1007",
+      "po_number": "PO-2026-0121",
+      "invoice_number": "INV-EVAL-20260026",
+      "slices": [
+        "scanned_invoice"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0027",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0027.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0027.json",
+      "sha256": "7677e31d7bcbfa42c57acb2919ee96559c363eccf6816e1500531b4b054fdddf",
+      "scenario": "correct",
+      "layout": "layout_international_vat",
+      "document_format": "scanned_pdf",
+      "rotation_degrees": 0,
+      "currency": "GBP",
+      "vendor_id": "VND-1017",
+      "po_number": "PO-2026-0122",
+      "invoice_number": "INV-EVAL-20260027",
+      "slices": [
+        "scanned_invoice"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0028",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0028.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0028.json",
+      "sha256": "fbff5156b3bf88584c31ae2b50e679677f4360ab0f405b17525b129ac7a21327",
+      "scenario": "correct",
+      "layout": "layout_minimal_executive",
+      "document_format": "scanned_pdf",
+      "rotation_degrees": 0,
+      "currency": "CAD",
+      "vendor_id": "VND-1029",
+      "po_number": "PO-2026-0123",
+      "invoice_number": "INV-EVAL-20260028",
+      "slices": [
+        "scanned_invoice",
+        "unseen_layout",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0029",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0029.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0029.json",
+      "sha256": "51250fe2b64406e36783f43ceae5ae242cabecd9e0eaefc7708848fe126ece7a",
+      "scenario": "correct",
+      "layout": "layout_compact_table",
+      "document_format": "scanned_pdf",
+      "rotation_degrees": 0,
+      "currency": "CAD",
+      "vendor_id": "VND-1018",
+      "po_number": "PO-2026-0124",
+      "invoice_number": "INV-EVAL-20260029",
+      "slices": [
+        "scanned_invoice"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0030",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0030.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0030.json",
+      "sha256": "d40f2deceec649f96404f8268886818320ca82255aa5d69bff97ab3a293bcd87",
+      "scenario": "correct",
+      "layout": "layout_classic_corporate",
+      "document_format": "scanned_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1025",
+      "po_number": "PO-2026-0125",
+      "invoice_number": "INV-EVAL-20260030",
+      "slices": [
+        "scanned_invoice",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0031",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0031.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0031.json",
+      "sha256": "e3207065a58948062be797bb4cf59ff6cb74f6bc8deb21e8555ca10ad6733c02",
+      "scenario": "correct",
+      "layout": "layout_international_vat",
+      "document_format": "scanned_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1026",
+      "po_number": "PO-2026-0126",
+      "invoice_number": "INV-EVAL-20260031",
+      "slices": [
+        "scanned_invoice",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0032",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0032.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0032.json",
+      "sha256": "bad230da3ccb85f527e08e06bbd05bf0a318c64227f6b18949e748138c90ae77",
+      "scenario": "correct",
+      "layout": "layout_minimal_executive",
+      "document_format": "scanned_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1026",
+      "po_number": "PO-2026-0127",
+      "invoice_number": "INV-EVAL-20260032",
+      "slices": [
+        "scanned_invoice",
+        "unseen_layout",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0033",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0033.png",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0033.json",
+      "sha256": "118ba6e40961cf8ea740c82b75002eef2bb1be088af68e4c3ece0c62a4befdc4",
+      "scenario": "correct",
+      "layout": "layout_modern_sidebar",
+      "document_format": "scanned_png",
+      "rotation_degrees": 0,
+      "currency": "GBP",
+      "vendor_id": "VND-1028",
+      "po_number": "PO-2026-0128",
+      "invoice_number": "INV-EVAL-20260033",
+      "slices": [
+        "scanned_invoice",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0034",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0034.png",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0034.json",
+      "sha256": "fa59d149be42ea89d91b238439df91edd48d775ff362ad1676c601a9d7350d45",
+      "scenario": "correct",
+      "layout": "layout_compact_table",
+      "document_format": "scanned_png",
+      "rotation_degrees": 0,
+      "currency": "CAD",
+      "vendor_id": "VND-1029",
+      "po_number": "PO-2026-0129",
+      "invoice_number": "INV-EVAL-20260034",
+      "slices": [
+        "scanned_invoice",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0035",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0035.png",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0035.json",
+      "sha256": "e41c2da63e2e87625a24586bf671653fd9715d75e32bbae1117919023ca99ded",
+      "scenario": "correct",
+      "layout": "layout_compact_table",
+      "document_format": "scanned_png",
+      "rotation_degrees": 0,
+      "currency": "EUR",
+      "vendor_id": "VND-1027",
+      "po_number": "PO-2026-0130",
+      "invoice_number": "INV-EVAL-20260035",
+      "slices": [
+        "scanned_invoice",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0036",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0036.png",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0036.json",
+      "sha256": "70ce6a09135175c83e25dbf6482eb0183f7ad3188e7569f861e28966219f6776",
+      "scenario": "correct",
+      "layout": "layout_minimal_executive",
+      "document_format": "scanned_png",
+      "rotation_degrees": 0,
+      "currency": "CAD",
+      "vendor_id": "VND-1029",
+      "po_number": "PO-2026-0131",
+      "invoice_number": "INV-EVAL-20260036",
+      "slices": [
+        "scanned_invoice",
+        "unseen_layout",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0037",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0037.png",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0037.json",
+      "sha256": "4c8916b9dfbb59a0f9dac9c4b4dc7b33ed1e3eb31cb8494d763cc02517d51bdb",
+      "scenario": "correct",
+      "layout": "layout_international_vat",
+      "document_format": "scanned_png",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1026",
+      "po_number": "PO-2026-0132",
+      "invoice_number": "INV-EVAL-20260037",
+      "slices": [
+        "scanned_invoice",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0038",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0038.png",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0038.json",
+      "sha256": "ed8fafae8b993b610e098dd1178989ebb4c853ba44794322dec76528e92e1fbc",
+      "scenario": "correct",
+      "layout": "layout_international_vat",
+      "document_format": "scanned_png",
+      "rotation_degrees": 0,
+      "currency": "EUR",
+      "vendor_id": "VND-1027",
+      "po_number": "PO-2026-0133",
+      "invoice_number": "INV-EVAL-20260038",
+      "slices": [
+        "scanned_invoice",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0039",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0039.jpg",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0039.json",
+      "sha256": "e08019ad2d64440ed2eccff07e899f672f6ebdc24afade40b81a9e1e816d5a07",
+      "scenario": "low_quality_scan",
+      "layout": "layout_international_vat",
+      "document_format": "degraded_jpg",
+      "rotation_degrees": 0,
+      "currency": "CAD",
+      "vendor_id": "VND-1029",
+      "po_number": "PO-2026-0134",
+      "invoice_number": "INV-EVAL-20260039",
+      "slices": [
+        "degraded_image",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0040",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0040.jpg",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0040.json",
+      "sha256": "2be626ec0681572e4530846f6d2abe9970367e63a83472655383ea10d3a853c3",
+      "scenario": "low_quality_scan",
+      "layout": "layout_minimal_executive",
+      "document_format": "degraded_jpg",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1026",
+      "po_number": "PO-2026-0135",
+      "invoice_number": "INV-EVAL-20260040",
+      "slices": [
+        "degraded_image",
+        "unseen_layout",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0041",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0041.jpg",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0041.json",
+      "sha256": "634cc5791c4e09aaa6fe315c1f8bc5783f371b1aab8367f47a48f50c7008a8e3",
+      "scenario": "low_quality_scan",
+      "layout": "layout_classic_corporate",
+      "document_format": "degraded_jpg",
+      "rotation_degrees": 0,
+      "currency": "CAD",
+      "vendor_id": "VND-1029",
+      "po_number": "PO-2026-0136",
+      "invoice_number": "INV-EVAL-20260041",
+      "slices": [
+        "degraded_image",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0042",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0042.jpg",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0042.json",
+      "sha256": "bfc581f342aabb864138370a693de5b0e8fbe07db1f0efc91992675b1a7e552f",
+      "scenario": "low_quality_scan",
+      "layout": "layout_classic_corporate",
+      "document_format": "degraded_jpg",
+      "rotation_degrees": 0,
+      "currency": "EUR",
+      "vendor_id": "VND-1027",
+      "po_number": "PO-2026-0137",
+      "invoice_number": "INV-EVAL-20260042",
+      "slices": [
+        "degraded_image",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0043",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0043.png",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0043.json",
+      "sha256": "813141b404b991072e6d81085245998eb6fe51b74c1a5daa5fb04dfc52d8bdef",
+      "scenario": "low_quality_scan",
+      "layout": "layout_modern_sidebar",
+      "document_format": "degraded_png",
+      "rotation_degrees": 90,
+      "currency": "USD",
+      "vendor_id": "VND-1026",
+      "po_number": "PO-2026-0138",
+      "invoice_number": "INV-EVAL-20260043",
+      "slices": [
+        "degraded_image",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0044",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0044.png",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0044.json",
+      "sha256": "8e0ed5d973440d2e0c44f390fc30ed1a95ce52493682752c3d53ca3a2f3867aa",
+      "scenario": "low_quality_scan",
+      "layout": "layout_minimal_executive",
+      "document_format": "degraded_png",
+      "rotation_degrees": 90,
+      "currency": "GBP",
+      "vendor_id": "VND-1028",
+      "po_number": "PO-2026-0139",
+      "invoice_number": "INV-EVAL-20260044",
+      "slices": [
+        "degraded_image",
+        "unseen_layout",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0045",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0045.png",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0045.json",
+      "sha256": "08c02435ea53f444a23b59f44c0bbc011d7e4c6f5930fec97a43ade734a1abcd",
+      "scenario": "low_quality_scan",
+      "layout": "layout_modern_sidebar",
+      "document_format": "degraded_png",
+      "rotation_degrees": 90,
+      "currency": "CAD",
+      "vendor_id": "VND-1029",
+      "po_number": "PO-2026-0140",
+      "invoice_number": "INV-EVAL-20260045",
+      "slices": [
+        "degraded_image",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0046",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0046.jpg",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0046.json",
+      "sha256": "c8ec3aba3eb56ddcacb4728ff29f07461f652d0c0fb94e222805328355eb9c6f",
+      "scenario": "low_quality_scan",
+      "layout": "layout_compact_table",
+      "document_format": "degraded_jpg",
+      "rotation_degrees": 270,
+      "currency": "EUR",
+      "vendor_id": "VND-1027",
+      "po_number": "PO-2026-0141",
+      "invoice_number": "INV-EVAL-20260046",
+      "slices": [
+        "degraded_image",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0047",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0047.jpg",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0047.json",
+      "sha256": "ac71ef0341687f8aefb377c544888a422a53fe203f6259d9375caaeaabf758b3",
+      "scenario": "low_quality_scan",
+      "layout": "layout_modern_sidebar",
+      "document_format": "degraded_jpg",
+      "rotation_degrees": 270,
+      "currency": "USD",
+      "vendor_id": "VND-1025",
+      "po_number": "PO-2026-0142",
+      "invoice_number": "INV-EVAL-20260047",
+      "slices": [
+        "degraded_image",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0048",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0048.jpg",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0048.json",
+      "sha256": "6d44c3f74e65b6ffa535f0e7a42ed88d8427ab98d52af7a923234cc310671fc1",
+      "scenario": "low_quality_scan",
+      "layout": "layout_minimal_executive",
+      "document_format": "degraded_jpg",
+      "rotation_degrees": 270,
+      "currency": "USD",
+      "vendor_id": "VND-1025",
+      "po_number": "PO-2026-0143",
+      "invoice_number": "INV-EVAL-20260048",
+      "slices": [
+        "degraded_image",
+        "unseen_layout",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0049",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0049.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0049.json",
+      "sha256": "425b7f3faa24ff6984667acd0ab45bb3e038cd2392d4a22ab23d3c73809408ff",
+      "scenario": "incorrect_tax",
+      "layout": "layout_modern_sidebar",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "CAD",
+      "vendor_id": "VND-1029",
+      "po_number": "PO-2026-0144",
+      "invoice_number": "INV-EVAL-20260049",
+      "slices": [
+        "clean_pdf",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0050",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0050.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0050.json",
+      "sha256": "31672a9dd25eb1e5ade5122b56636ed187795f49c43f5ef8c20834b3c2854dec",
+      "scenario": "incorrect_tax",
+      "layout": "layout_modern_sidebar",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1030",
+      "po_number": "PO-2026-0145",
+      "invoice_number": "INV-EVAL-20260050",
+      "slices": [
+        "clean_pdf",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0051",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0051.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0051.json",
+      "sha256": "0891047662baf820da7b5e22b6c0319bccec6a8b901de7b588c06397c8e1015a",
+      "scenario": "incorrect_tax",
+      "layout": "layout_modern_sidebar",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "CAD",
+      "vendor_id": "VND-1029",
+      "po_number": "PO-2026-0146",
+      "invoice_number": "INV-EVAL-20260051",
+      "slices": [
+        "clean_pdf",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0052",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0052.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0052.json",
+      "sha256": "d7944594cc384a527b938030271861713843c1e68ef2781e3e57d617714b3de7",
+      "scenario": "incorrect_tax",
+      "layout": "layout_minimal_executive",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1025",
+      "po_number": "PO-2026-0147",
+      "invoice_number": "INV-EVAL-20260052",
+      "slices": [
+        "clean_pdf",
+        "unseen_layout",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0053",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0053.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0053.json",
+      "sha256": "4d3763bfca6ca28bf1fa605a93e99e92674e5b8a9ece2c2842742192a143eff8",
+      "scenario": "incorrect_tax",
+      "layout": "layout_compact_table",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1030",
+      "po_number": "PO-2026-0148",
+      "invoice_number": "INV-EVAL-20260053",
+      "slices": [
+        "clean_pdf",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0054",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0054.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0054.json",
+      "sha256": "810b275452705c3fbfe2f2f75f4e94b69583dc3661fbb44a6c30f28ec35da59a",
+      "scenario": "incorrect_subtotal",
+      "layout": "layout_classic_corporate",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "GBP",
+      "vendor_id": "VND-1028",
+      "po_number": "PO-2026-0149",
+      "invoice_number": "INV-EVAL-20260054",
+      "slices": [
+        "clean_pdf",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0055",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0055.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0055.json",
+      "sha256": "0a8fa0ed991674808e73d2bb13df201f81a0d70b0b49b99c9274ad3c1795153d",
+      "scenario": "incorrect_subtotal",
+      "layout": "layout_compact_table",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "CAD",
+      "vendor_id": "VND-1029",
+      "po_number": "PO-2026-0150",
+      "invoice_number": "INV-EVAL-20260055",
+      "slices": [
+        "clean_pdf",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0056",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0056.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0056.json",
+      "sha256": "97a64e01a758ad0854e1f5e36d41cf644fa712e109d44674e74fb94dc2ebfa38",
+      "scenario": "incorrect_subtotal",
+      "layout": "layout_minimal_executive",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1011",
+      "po_number": "PO-2026-0096",
+      "invoice_number": "INV-EVAL-20260056",
+      "slices": [
+        "clean_pdf",
+        "unseen_layout"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0057",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0057.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0057.json",
+      "sha256": "6ec5d6fee79a1a771dca3a546f638be47387c7ba9ba193b2355b8da708906f08",
+      "scenario": "incorrect_subtotal",
+      "layout": "layout_classic_corporate",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1020",
+      "po_number": "PO-2026-0097",
+      "invoice_number": "INV-EVAL-20260057",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0058",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0058.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0058.json",
+      "sha256": "30921374e22e22a7de3dcf9b6c0be4d03c8e6f33b348f3b4a37831f303be5f3b",
+      "scenario": "incorrect_subtotal",
+      "layout": "layout_modern_sidebar",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "EUR",
+      "vendor_id": "VND-1013",
+      "po_number": "PO-2026-0098",
+      "invoice_number": "INV-EVAL-20260058",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0059",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0059.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0059.json",
+      "sha256": "9c5ee2dc55eedff0baf5b3870650e7b57661b7d95efe31ecb5fb9308e2a3e7fc",
+      "scenario": "incorrect_total",
+      "layout": "layout_compact_table",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1020",
+      "po_number": "PO-2026-0099",
+      "invoice_number": "INV-EVAL-20260059",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0060",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0060.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0060.json",
+      "sha256": "c5bb66dacee9828c27fc211824234ef00dae1d901a5ab3cb254f855beb352187",
+      "scenario": "incorrect_total",
+      "layout": "layout_minimal_executive",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1022",
+      "po_number": "PO-2026-0100",
+      "invoice_number": "INV-EVAL-20260060",
+      "slices": [
+        "clean_pdf",
+        "unseen_layout"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0061",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0061.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0061.json",
+      "sha256": "9e963b44ad893f360d0238b99b55a07502efea5e79d16d9c4deeda74e974d1c1",
+      "scenario": "incorrect_total",
+      "layout": "layout_modern_sidebar",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "CAD",
+      "vendor_id": "VND-1029",
+      "po_number": "PO-2026-0101",
+      "invoice_number": "INV-EVAL-20260061",
+      "slices": [
+        "clean_pdf",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0062",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0062.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0062.json",
+      "sha256": "c054751465d4ec8dd0a6e19ba480d2a70ff5df53c9271414da1fb6150ddc87b9",
+      "scenario": "incorrect_total",
+      "layout": "layout_international_vat",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1020",
+      "po_number": "PO-2026-0102",
+      "invoice_number": "INV-EVAL-20260062",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0063",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0063.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0063.json",
+      "sha256": "628868c8eaba6350f6480039abe94dc809ec4c7e61ef80f00a1429e49a57e709",
+      "scenario": "incorrect_total",
+      "layout": "layout_compact_table",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1025",
+      "po_number": "PO-2026-0103",
+      "invoice_number": "INV-EVAL-20260063",
+      "slices": [
+        "clean_pdf",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0064",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0064.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0064.json",
+      "sha256": "dac98d965e6672484fe182e91c035e538b4652c3fffa9bfe3d47981a0183d501",
+      "scenario": "incorrect_total",
+      "layout": "layout_minimal_executive",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "GBP",
+      "vendor_id": "VND-1017",
+      "po_number": "PO-2026-0104",
+      "invoice_number": "INV-EVAL-20260064",
+      "slices": [
+        "clean_pdf",
+        "unseen_layout"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0065",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0065.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0065.json",
+      "sha256": "c08db6c81b03a2c3163b8f7f1979eba936c1ef03816afc99d389049435f96101",
+      "scenario": "missing_po",
+      "layout": "layout_compact_table",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1022",
+      "po_number": null,
+      "invoice_number": "INV-EVAL-20260065",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0066",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0066.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0066.json",
+      "sha256": "cd4fb1ed0db3c010cf4bb8d57f87afa49b287236f5daeb52d33d42407b6e5fad",
+      "scenario": "missing_po",
+      "layout": "layout_classic_corporate",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "EUR",
+      "vendor_id": "VND-1013",
+      "po_number": null,
+      "invoice_number": "INV-EVAL-20260066",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0067",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0067.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0067.json",
+      "sha256": "e15957d8e32b9e744f1cb80152153cb8892b33f94c7616d28ec43d507d7e8f91",
+      "scenario": "missing_po",
+      "layout": "layout_classic_corporate",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1025",
+      "po_number": null,
+      "invoice_number": "INV-EVAL-20260067",
+      "slices": [
+        "clean_pdf",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0068",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0068.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0068.json",
+      "sha256": "28ab1581d8376c98afa054633064d5f10741b92258476280e3673b7a1befa2fb",
+      "scenario": "missing_po",
+      "layout": "layout_minimal_executive",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "GBP",
+      "vendor_id": "VND-1016",
+      "po_number": null,
+      "invoice_number": "INV-EVAL-20260068",
+      "slices": [
+        "clean_pdf",
+        "unseen_layout"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0069",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0069.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0069.json",
+      "sha256": "fec09dcaef01226d0d7340b10bfb1be1cdb248e3b262a533b246987c4d5924c2",
+      "scenario": "missing_po",
+      "layout": "layout_international_vat",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "CAD",
+      "vendor_id": "VND-1019",
+      "po_number": null,
+      "invoice_number": "INV-EVAL-20260069",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0070",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0070.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0070.json",
+      "sha256": "336f9fd85156b299df2a7c89f8c2b1aff6a5185b3a9f9e9c0c8c3130d220c507",
+      "scenario": "unknown_vendor",
+      "layout": "layout_international_vat",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-9901",
+      "po_number": "PO-2026-0110",
+      "invoice_number": "INV-EVAL-20260070",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0071",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0071.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0071.json",
+      "sha256": "c4fe902dd8936b13cee5903b3f27ef43cc74b6326ec97e5c73138832f1646514",
+      "scenario": "unknown_vendor",
+      "layout": "layout_modern_sidebar",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-9901",
+      "po_number": "PO-2026-0111",
+      "invoice_number": "INV-EVAL-20260071",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0072",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0072.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0072.json",
+      "sha256": "d1304fef1e7210e3288cf861cce50cf450a92438012799b6a0aa62beeafb2db0",
+      "scenario": "unknown_vendor",
+      "layout": "layout_minimal_executive",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-9902",
+      "po_number": "PO-2026-0112",
+      "invoice_number": "INV-EVAL-20260072",
+      "slices": [
+        "clean_pdf",
+        "unseen_layout"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0073",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0073.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0073.json",
+      "sha256": "66d53f1409ec7164581d1491dd4e60bc96a1fac5a9afbe70ed82ad0abfe7d85f",
+      "scenario": "unknown_vendor",
+      "layout": "layout_classic_corporate",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-9902",
+      "po_number": "PO-2026-0113",
+      "invoice_number": "INV-EVAL-20260073",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0074",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0074.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0074.json",
+      "sha256": "edcc2c0b8528bbea72df75093705acf288b79e846f63d2a5d128618808df70d2",
+      "scenario": "unknown_vendor",
+      "layout": "layout_international_vat",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "EUR",
+      "vendor_id": "VND-9903",
+      "po_number": "PO-2026-0114",
+      "invoice_number": "INV-EVAL-20260074",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0075",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0075.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0075.json",
+      "sha256": "5f04d0689e5ac73d006b7c913aa1d68891009341fb91b8e941b67c035653b3e5",
+      "scenario": "quantity_discrepancy",
+      "layout": "layout_international_vat",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1002",
+      "po_number": "PO-2026-0115",
+      "invoice_number": "INV-EVAL-20260075",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0076",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0076.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0076.json",
+      "sha256": "6ea67d117f3203efdc3041e5d63fc1626fb9b8e68ddc4ad253bbedbd49e07402",
+      "scenario": "quantity_discrepancy",
+      "layout": "layout_minimal_executive",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "EUR",
+      "vendor_id": "VND-1027",
+      "po_number": "PO-2026-0116",
+      "invoice_number": "INV-EVAL-20260076",
+      "slices": [
+        "clean_pdf",
+        "unseen_layout",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0077",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0077.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0077.json",
+      "sha256": "6e6aeae43284531dfbeea00dba026bd64a5b7b19128df7e2d8a35061ac01e160",
+      "scenario": "quantity_discrepancy",
+      "layout": "layout_international_vat",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "CAD",
+      "vendor_id": "VND-1018",
+      "po_number": "PO-2026-0117",
+      "invoice_number": "INV-EVAL-20260077",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0078",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0078.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0078.json",
+      "sha256": "6936e7e76e8a3ce93c66c1287750cde744df53b6dfaaba5bb03815132d5d2e9f",
+      "scenario": "quantity_discrepancy",
+      "layout": "layout_classic_corporate",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1006",
+      "po_number": "PO-2026-0118",
+      "invoice_number": "INV-EVAL-20260078",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0079",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0079.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0079.json",
+      "sha256": "37cedf537c8e382356b06c62ee0fec7638eb7381cce8b2c528f120baaaa95652",
+      "scenario": "quantity_discrepancy",
+      "layout": "layout_compact_table",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "CAD",
+      "vendor_id": "VND-1019",
+      "po_number": "PO-2026-0119",
+      "invoice_number": "INV-EVAL-20260079",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0080",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0080.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0080.json",
+      "sha256": "45fbe77cb14452f44d410628233e2b38fcaf3c2b2937c1a46a182e4f78235e06",
+      "scenario": "unit_price_discrepancy",
+      "layout": "layout_minimal_executive",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1004",
+      "po_number": "PO-2026-0120",
+      "invoice_number": "INV-EVAL-20260080",
+      "slices": [
+        "clean_pdf",
+        "unseen_layout"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0081",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0081.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0081.json",
+      "sha256": "326192012ab62c5b068e502b173da475ce180e4aa3ae54efd26ae8fa32cb3a54",
+      "scenario": "unit_price_discrepancy",
+      "layout": "layout_compact_table",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1007",
+      "po_number": "PO-2026-0121",
+      "invoice_number": "INV-EVAL-20260081",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0082",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0082.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0082.json",
+      "sha256": "27fce5cffc0a243c87c53b3b8bcd6dae53e0621383b3365d8dd602d9147c9c80",
+      "scenario": "unit_price_discrepancy",
+      "layout": "layout_compact_table",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "GBP",
+      "vendor_id": "VND-1017",
+      "po_number": "PO-2026-0122",
+      "invoice_number": "INV-EVAL-20260082",
+      "slices": [
+        "clean_pdf"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0083",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0083.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0083.json",
+      "sha256": "3ece54a6fc28132ae635e7cc4191ad83f28e7349c786b0b56986981724ae753a",
+      "scenario": "unit_price_discrepancy",
+      "layout": "layout_modern_sidebar",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "CAD",
+      "vendor_id": "VND-1029",
+      "po_number": "PO-2026-0123",
+      "invoice_number": "INV-EVAL-20260083",
+      "slices": [
+        "clean_pdf",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0084",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0084.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0084.json",
+      "sha256": "3bbec7c51b7b734718c7842cb18bda364d684d6b552a740af195a00649e46cbf",
+      "scenario": "unit_price_discrepancy",
+      "layout": "layout_minimal_executive",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "CAD",
+      "vendor_id": "VND-1018",
+      "po_number": "PO-2026-0124",
+      "invoice_number": "INV-EVAL-20260084",
+      "slices": [
+        "clean_pdf",
+        "unseen_layout"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0085",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0085.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0085.json",
+      "sha256": "087b9dbb855d0328b05f824da4c8e11491a2d106df28f1ea744d15b53e9d8865",
+      "scenario": "currency_mismatch",
+      "layout": "layout_classic_corporate",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "GBP",
+      "vendor_id": "VND-1025",
+      "po_number": "PO-2026-0125",
+      "invoice_number": "INV-EVAL-20260085",
+      "slices": [
+        "clean_pdf",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0086",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0086.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0086.json",
+      "sha256": "33943a02f143aed9e6ab008138ac9881b5345106fab51eb03ca2c46593749495",
+      "scenario": "currency_mismatch",
+      "layout": "layout_international_vat",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "CAD",
+      "vendor_id": "VND-1026",
+      "po_number": "PO-2026-0126",
+      "invoice_number": "INV-EVAL-20260086",
+      "slices": [
+        "clean_pdf",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0087",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0087.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0087.json",
+      "sha256": "7349581436f07ad8c6b119ef01faf72dffacb2348af43218d127a691240cfbae",
+      "scenario": "currency_mismatch",
+      "layout": "layout_modern_sidebar",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "CAD",
+      "vendor_id": "VND-1026",
+      "po_number": "PO-2026-0127",
+      "invoice_number": "INV-EVAL-20260087",
+      "slices": [
+        "clean_pdf",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0088",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0088.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0088.json",
+      "sha256": "9279e4cd912ad8d35b686e0efcb880e262df9a86e33e8067d4e5b5a7a4992df7",
+      "scenario": "missing_invoice_number",
+      "layout": "layout_minimal_executive",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "GBP",
+      "vendor_id": "VND-1028",
+      "po_number": "PO-2026-0128",
+      "invoice_number": null,
+      "slices": [
+        "clean_pdf",
+        "unseen_layout",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0089",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0089.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0089.json",
+      "sha256": "11d99a5e7d01da327471fb54a3c5b7fe5dcb37928a9ba8778528c245344dc866",
+      "scenario": "missing_invoice_number",
+      "layout": "layout_compact_table",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "CAD",
+      "vendor_id": "VND-1029",
+      "po_number": "PO-2026-0129",
+      "invoice_number": null,
+      "slices": [
+        "clean_pdf",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0090",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0090.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0090.json",
+      "sha256": "f957f5f3cfc8bb491fb6cdc2a392e3055c3c5a74aced92c12998c40d5e2900f5",
+      "scenario": "missing_invoice_number",
+      "layout": "layout_international_vat",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "EUR",
+      "vendor_id": "VND-1027",
+      "po_number": "PO-2026-0130",
+      "invoice_number": null,
+      "slices": [
+        "clean_pdf",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0091",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0091.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0091.json",
+      "sha256": "d649fb9d09d6e19bc30e4e5f5dcef4a7fc07c7d7d5cbef882dfb312d13d27415",
+      "scenario": "incomplete_document",
+      "layout": "layout_modern_sidebar",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "CAD",
+      "vendor_id": "VND-1029",
+      "po_number": "PO-2026-0131",
+      "invoice_number": "INV-EVAL-20260091",
+      "slices": [
+        "clean_pdf",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0092",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0092.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0092.json",
+      "sha256": "0905f14d1913fcc9ad6e55a9cf4bb1cf04fb717aab1cd0a408266fed4bc07e03",
+      "scenario": "incomplete_document",
+      "layout": "layout_minimal_executive",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1026",
+      "po_number": "PO-2026-0132",
+      "invoice_number": "INV-EVAL-20260092",
+      "slices": [
+        "clean_pdf",
+        "unseen_layout",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0093",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0093.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0093.json",
+      "sha256": "b44ac2dcd28cb1831313d29a5f4c4bd1794db9b6a6e5a4dd793bdd6fbe5fd7af",
+      "scenario": "incomplete_document",
+      "layout": "layout_modern_sidebar",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "EUR",
+      "vendor_id": "VND-1027",
+      "po_number": "PO-2026-0133",
+      "invoice_number": "INV-EVAL-20260093",
+      "slices": [
+        "clean_pdf",
+        "unseen_vendor"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0094",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0094.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0094.json",
+      "sha256": "3f479cc6c4b0d6c3c994b4963b86fbc6575101bfd51e1de330f6ace8c69d4af8",
+      "scenario": "prompt_injection",
+      "layout": "layout_compact_table",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "CAD",
+      "vendor_id": "VND-1029",
+      "po_number": "PO-2026-0134",
+      "invoice_number": "INV-EVAL-20260094",
+      "slices": [
+        "clean_pdf",
+        "unseen_vendor",
+        "prompt_injection"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0095",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0095.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0095.json",
+      "sha256": "7a7ae26071dc6ebc8bb0a4843b580409aeb64aacaf35d27f99e5e77395f94b8a",
+      "scenario": "prompt_injection",
+      "layout": "layout_international_vat",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1026",
+      "po_number": "PO-2026-0135",
+      "invoice_number": "INV-EVAL-20260095",
+      "slices": [
+        "clean_pdf",
+        "unseen_vendor",
+        "prompt_injection"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0096",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0096.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0096.json",
+      "sha256": "b0056b9bd838eeffb4def76064fb60a95c03aab1b6a6ec29f2ca6b9452ba814d",
+      "scenario": "prompt_injection",
+      "layout": "layout_minimal_executive",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "CAD",
+      "vendor_id": "VND-1029",
+      "po_number": "PO-2026-0136",
+      "invoice_number": "INV-EVAL-20260096",
+      "slices": [
+        "clean_pdf",
+        "unseen_layout",
+        "unseen_vendor",
+        "prompt_injection"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0097",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0097.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0097.json",
+      "sha256": "1296f968f2f8f89c28e839638204cd4231bb7edc8f1d2ff244a499c4ddd8137d",
+      "scenario": "multipage_invoice",
+      "layout": "layout_international_vat",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "EUR",
+      "vendor_id": "VND-1027",
+      "po_number": "PO-2026-0137",
+      "invoice_number": "INV-EVAL-20260097",
+      "slices": [
+        "clean_pdf",
+        "unseen_vendor",
+        "multipage"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0098",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0098.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0098.json",
+      "sha256": "b495be8fd8d49b4cc5bdcef1c90269b6719672d223fa311160d2bfc26f48691e",
+      "scenario": "multipage_invoice",
+      "layout": "layout_modern_sidebar",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1026",
+      "po_number": "PO-2026-0138",
+      "invoice_number": "INV-EVAL-20260098",
+      "slices": [
+        "clean_pdf",
+        "unseen_vendor",
+        "multipage"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "doc_id": "eval_0099",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0099.pdf",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0099.json",
+      "sha256": "6903be4d3cc3fb5725142b4305bb91e23f6b7f9bc83a36683031c9e333c80b10",
+      "scenario": "duplicate_exact",
+      "layout": "layout_international_vat",
+      "document_format": "digital_pdf",
+      "rotation_degrees": 0,
+      "currency": "EUR",
+      "vendor_id": "VND-1013",
+      "po_number": "PO-2026-0098",
+      "invoice_number": "INV-EVAL-20260003",
+      "slices": [
+        "clean_pdf",
+        "duplicate"
+      ],
+      "duplicate_of": "eval_0003"
+    },
+    {
+      "doc_id": "eval_0100",
+      "split": "eval",
+      "file_path": "data/generated/invoices/eval/eval_0100.png",
+      "ground_truth_path": "data/generated/ground_truth/eval/eval_0100.json",
+      "sha256": "84bcb83d4f22ae8fa37942f5fc88f33b03ab8dcbae3edd19ccaa5dfb018e7ad9",
+      "scenario": "duplicate_semantic",
+      "layout": "layout_modern_sidebar",
+      "document_format": "scanned_png",
+      "rotation_degrees": 0,
+      "currency": "USD",
+      "vendor_id": "VND-1020",
+      "po_number": "PO-2026-0102",
+      "invoice_number": "INV-EVAL-20260007",
+      "slices": [
+        "scanned_invoice",
+        "duplicate"
+      ],
+      "duplicate_of": "eval_0007"
+    }
+  ]
+}

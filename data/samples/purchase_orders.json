@@ -1,0 +1,5504 @@
+[
+  {
+    "po_number": "PO-2026-0001",
+    "vendor_code": "VND-1001",
+    "vendor_name": "Northstar Industrial Supply Co.",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "1578.12",
+    "tax": "126.25",
+    "total": "1704.37",
+    "status": "OPEN",
+    "issue_date": "2026-02-20",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Safety Lockout Tagout Compliance Kit",
+        "quantity": "3",
+        "unit_price": "96.03",
+        "line_total": "288.09"
+      },
+      {
+        "description": "Stainless Steel Flange Kit 40mm",
+        "quantity": "7",
+        "unit_price": "49.05",
+        "line_total": "343.35"
+      },
+      {
+        "description": "Corrugated Shipping Cartons Heavy Duty (Pack 50)",
+        "quantity": "12",
+        "unit_price": "78.89",
+        "line_total": "946.68"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0002",
+    "vendor_code": "VND-1014",
+    "vendor_name": "Nordic Fiber Optics AB (Fictional)",
+    "currency": "EUR",
+    "expected_tax_rate": "0.20",
+    "subtotal": "7862.08",
+    "tax": "1572.42",
+    "total": "9434.50",
+    "status": "OPEN",
+    "issue_date": "2026-03-02",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Pneumatic Solenoid Control Valve 24V",
+        "quantity": "12",
+        "unit_price": "84.21",
+        "line_total": "1010.52"
+      },
+      {
+        "description": "Precision Digital Torque Wrench 3/8-in",
+        "quantity": "3",
+        "unit_price": "291.55",
+        "line_total": "874.65"
+      },
+      {
+        "description": "Encrypted Hardware Security Key (5-Pack)",
+        "quantity": "11",
+        "unit_price": "335.33",
+        "line_total": "3688.63"
+      },
+      {
+        "description": "Corrugated Shipping Cartons Heavy Duty (Pack 50)",
+        "quantity": "4",
+        "unit_price": "66.57",
+        "line_total": "266.28"
+      },
+      {
+        "description": "Rackmount Uninterruptible Power Supply 2U",
+        "quantity": "3",
+        "unit_price": "674.00",
+        "line_total": "2022.00"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0003",
+    "vendor_code": "VND-1015",
+    "vendor_name": "Rheinland Industrial Tools GmbH",
+    "currency": "EUR",
+    "expected_tax_rate": "0.19",
+    "subtotal": "7922.68",
+    "tax": "1505.31",
+    "total": "9427.99",
+    "status": "OPEN",
+    "issue_date": "2026-02-19",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Rackmount Uninterruptible Power Supply 2U",
+        "quantity": "6",
+        "unit_price": "701.62",
+        "line_total": "4209.72"
+      },
+      {
+        "description": "Commercial Freight Pallet Consolidation",
+        "quantity": "11",
+        "unit_price": "209.75",
+        "line_total": "2307.25"
+      },
+      {
+        "description": "Industrial LED High-Bay Fixture 150W",
+        "quantity": "9",
+        "unit_price": "156.19",
+        "line_total": "1405.71"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0004",
+    "vendor_code": "VND-1007",
+    "vendor_name": "Oakridge Facility Services LLC",
+    "currency": "USD",
+    "expected_tax_rate": "0.065",
+    "subtotal": "3751.15",
+    "tax": "243.82",
+    "total": "3994.97",
+    "status": "OPEN",
+    "issue_date": "2026-02-10",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Quarterly HVAC Preventive Inspection",
+        "quantity": "11",
+        "unit_price": "325.73",
+        "line_total": "3583.03"
+      },
+      {
+        "description": "Flame-Resistant Protective Apron Set",
+        "quantity": "4",
+        "unit_price": "42.03",
+        "line_total": "168.12"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0005",
+    "vendor_code": "VND-1011",
+    "vendor_name": "Ironbridge Safety Equipment",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "5960.50",
+    "tax": "476.84",
+    "total": "6437.34",
+    "status": "OPEN",
+    "issue_date": "2026-02-12",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Lithium Backup Battery Cartridge Pack",
+        "quantity": "1",
+        "unit_price": "132.77",
+        "line_total": "132.77"
+      },
+      {
+        "description": "High-Efficiency Thermal Exchange Module",
+        "quantity": "7",
+        "unit_price": "824.65",
+        "line_total": "5772.55"
+      },
+      {
+        "description": "Corrugated Shipping Cartons Heavy Duty (Pack 50)",
+        "quantity": "1",
+        "unit_price": "55.18",
+        "line_total": "55.18"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0006",
+    "vendor_code": "VND-1024",
+    "vendor_name": "Bayside Calibration Labs Inc.",
+    "currency": "USD",
+    "expected_tax_rate": "0.07",
+    "subtotal": "5742.43",
+    "tax": "401.97",
+    "total": "6144.40",
+    "status": "OPEN",
+    "issue_date": "2026-01-12",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Industrial Pressure Sensor Assembly",
+        "quantity": "3",
+        "unit_price": "151.50",
+        "line_total": "454.50"
+      },
+      {
+        "description": "Heavy-Duty Hydraulic Hose Coupling",
+        "quantity": "8",
+        "unit_price": "37.14",
+        "line_total": "297.12"
+      },
+      {
+        "description": "Laser Alignment Maintenance Diagnostic",
+        "quantity": "7",
+        "unit_price": "498.31",
+        "line_total": "3488.17"
+      },
+      {
+        "description": "Pneumatic Solenoid Control Valve 24V",
+        "quantity": "9",
+        "unit_price": "166.96",
+        "line_total": "1502.64"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0007",
+    "vendor_code": "VND-1011",
+    "vendor_name": "Ironbridge Safety Equipment",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "1052.47",
+    "tax": "84.20",
+    "total": "1136.67",
+    "status": "OPEN",
+    "issue_date": "2026-03-14",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Laboratory Borosilicate Glassware Assortment",
+        "quantity": "2",
+        "unit_price": "253.03",
+        "line_total": "506.06"
+      },
+      {
+        "description": "Shielded Cat6A Bulk Patch Cable 100m",
+        "quantity": "3",
+        "unit_price": "163.97",
+        "line_total": "491.91"
+      },
+      {
+        "description": "Stainless Steel Flange Kit 40mm",
+        "quantity": "1",
+        "unit_price": "54.50",
+        "line_total": "54.50"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0008",
+    "vendor_code": "VND-1013",
+    "vendor_name": "Alpine Automation GmbH (Fictional)",
+    "currency": "EUR",
+    "expected_tax_rate": "0.19",
+    "subtotal": "7215.21",
+    "tax": "1370.89",
+    "total": "8586.10",
+    "status": "OPEN",
+    "issue_date": "2026-02-07",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Waterproof NEMA-4X Junction Enclosure",
+        "quantity": "3",
+        "unit_price": "141.15",
+        "line_total": "423.45"
+      },
+      {
+        "description": "Quarterly HVAC Preventive Inspection",
+        "quantity": "12",
+        "unit_price": "565.98",
+        "line_total": "6791.76"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0009",
+    "vendor_code": "VND-1012",
+    "vendor_name": "Clearwater Laboratory Supplies",
+    "currency": "USD",
+    "expected_tax_rate": "0.0725",
+    "subtotal": "10331.64",
+    "tax": "749.04",
+    "total": "11080.68",
+    "status": "OPEN",
+    "issue_date": "2026-02-21",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Commercial Freight Pallet Consolidation",
+        "quantity": "12",
+        "unit_price": "519.20",
+        "line_total": "6230.40"
+      },
+      {
+        "description": "Heavy-Duty Hydraulic Hose Coupling",
+        "quantity": "8",
+        "unit_price": "45.30",
+        "line_total": "362.40"
+      },
+      {
+        "description": "Precision CNC Machined Aluminum Bracket",
+        "quantity": "6",
+        "unit_price": "44.40",
+        "line_total": "266.40"
+      },
+      {
+        "description": "Laser Alignment Maintenance Diagnostic",
+        "quantity": "3",
+        "unit_price": "506.12",
+        "line_total": "1518.36"
+      },
+      {
+        "description": "Shielded Cat6A Bulk Patch Cable 100m",
+        "quantity": "12",
+        "unit_price": "162.84",
+        "line_total": "1954.08"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0010",
+    "vendor_code": "VND-1002",
+    "vendor_name": "Cedarbrook Logistics LLC",
+    "currency": "USD",
+    "expected_tax_rate": "0.07",
+    "subtotal": "10400.85",
+    "tax": "728.06",
+    "total": "11128.91",
+    "status": "OPEN",
+    "issue_date": "2026-03-07",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Shielded Cat6A Bulk Patch Cable 100m",
+        "quantity": "6",
+        "unit_price": "144.58",
+        "line_total": "867.48"
+      },
+      {
+        "description": "Enterprise Cloud Telemetry License (Annual)",
+        "quantity": "7",
+        "unit_price": "1361.91",
+        "line_total": "9533.37"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0011",
+    "vendor_code": "VND-1012",
+    "vendor_name": "Clearwater Laboratory Supplies",
+    "currency": "USD",
+    "expected_tax_rate": "0.0725",
+    "subtotal": "2822.88",
+    "tax": "204.66",
+    "total": "3027.54",
+    "status": "OPEN",
+    "issue_date": "2026-02-02",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Laboratory Borosilicate Glassware Assortment",
+        "quantity": "9",
+        "unit_price": "180.40",
+        "line_total": "1623.60"
+      },
+      {
+        "description": "Shielded Cat6A Bulk Patch Cable 100m",
+        "quantity": "8",
+        "unit_price": "92.33",
+        "line_total": "738.64"
+      },
+      {
+        "description": "Safety Lockout Tagout Compliance Kit",
+        "quantity": "8",
+        "unit_price": "57.58",
+        "line_total": "460.64"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0012",
+    "vendor_code": "VND-1001",
+    "vendor_name": "Northstar Industrial Supply Co.",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "2875.26",
+    "tax": "230.02",
+    "total": "3105.28",
+    "status": "OPEN",
+    "issue_date": "2026-01-31",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Cleanroom Calibration Verification Service",
+        "quantity": "2",
+        "unit_price": "626.65",
+        "line_total": "1253.30"
+      },
+      {
+        "description": "Automated Barcode Thermal Label Roll",
+        "quantity": "12",
+        "unit_price": "47.78",
+        "line_total": "573.36"
+      },
+      {
+        "description": "Industrial LED High-Bay Fixture 150W",
+        "quantity": "5",
+        "unit_price": "209.72",
+        "line_total": "1048.60"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0013",
+    "vendor_code": "VND-1023",
+    "vendor_name": "Harborview Data Cabling LLC",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "306.43",
+    "tax": "24.51",
+    "total": "330.94",
+    "status": "OPEN",
+    "issue_date": "2026-01-12",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Automated Barcode Thermal Label Roll",
+        "quantity": "1",
+        "unit_price": "44.98",
+        "line_total": "44.98"
+      },
+      {
+        "description": "Optical Fiber Transceiver SFP+ 10G",
+        "quantity": "5",
+        "unit_price": "52.29",
+        "line_total": "261.45"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0014",
+    "vendor_code": "VND-1016",
+    "vendor_name": "Thames Valley IT Consulting Ltd.",
+    "currency": "GBP",
+    "expected_tax_rate": "0.20",
+    "subtotal": "7383.23",
+    "tax": "1476.65",
+    "total": "8859.88",
+    "status": "OPEN",
+    "issue_date": "2026-01-08",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Optical Fiber Transceiver SFP+ 10G",
+        "quantity": "10",
+        "unit_price": "103.83",
+        "line_total": "1038.30"
+      },
+      {
+        "description": "Quarterly HVAC Preventive Inspection",
+        "quantity": "4",
+        "unit_price": "450.07",
+        "line_total": "1800.28"
+      },
+      {
+        "description": "Flame-Resistant Protective Apron Set",
+        "quantity": "11",
+        "unit_price": "72.57",
+        "line_total": "798.27"
+      },
+      {
+        "description": "Cleanroom Calibration Verification Service",
+        "quantity": "4",
+        "unit_price": "554.07",
+        "line_total": "2216.28"
+      },
+      {
+        "description": "Pneumatic Solenoid Control Valve 24V",
+        "quantity": "10",
+        "unit_price": "153.01",
+        "line_total": "1530.10"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0015",
+    "vendor_code": "VND-1022",
+    "vendor_name": "PrairieWind Fleet Maintenance",
+    "currency": "USD",
+    "expected_tax_rate": "0.065",
+    "subtotal": "5246.54",
+    "tax": "341.03",
+    "total": "5587.57",
+    "status": "OPEN",
+    "issue_date": "2026-02-19",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Waterproof NEMA-4X Junction Enclosure",
+        "quantity": "8",
+        "unit_price": "72.31",
+        "line_total": "578.48"
+      },
+      {
+        "description": "Precision Digital Torque Wrench 3/8-in",
+        "quantity": "12",
+        "unit_price": "212.34",
+        "line_total": "2548.08"
+      },
+      {
+        "description": "Pneumatic Solenoid Control Valve 24V",
+        "quantity": "12",
+        "unit_price": "164.00",
+        "line_total": "1968.00"
+      },
+      {
+        "description": "Corrugated Shipping Cartons Heavy Duty (Pack 50)",
+        "quantity": "3",
+        "unit_price": "50.66",
+        "line_total": "151.98"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0016",
+    "vendor_code": "VND-1009",
+    "vendor_name": "Granite Peak Electronics Co.",
+    "currency": "USD",
+    "expected_tax_rate": "0.085",
+    "subtotal": "1217.23",
+    "tax": "103.46",
+    "total": "1320.69",
+    "status": "OPEN",
+    "issue_date": "2026-01-25",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Optical Fiber Transceiver SFP+ 10G",
+        "quantity": "1",
+        "unit_price": "93.85",
+        "line_total": "93.85"
+      },
+      {
+        "description": "Ergonomic Anti-Static Workstation Mat",
+        "quantity": "4",
+        "unit_price": "56.83",
+        "line_total": "227.32"
+      },
+      {
+        "description": "Waterproof NEMA-4X Junction Enclosure",
+        "quantity": "4",
+        "unit_price": "120.04",
+        "line_total": "480.16"
+      },
+      {
+        "description": "Heavy-Duty Hydraulic Hose Coupling",
+        "quantity": "10",
+        "unit_price": "41.59",
+        "line_total": "415.90"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0017",
+    "vendor_code": "VND-1005",
+    "vendor_name": "BlueHarbor Office Systems Ltd.",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "9661.86",
+    "tax": "772.95",
+    "total": "10434.81",
+    "status": "OPEN",
+    "issue_date": "2026-02-09",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Ergonomic Anti-Static Workstation Mat",
+        "quantity": "11",
+        "unit_price": "46.54",
+        "line_total": "511.94"
+      },
+      {
+        "description": "Modular DIN-Rail Power Supply 480W",
+        "quantity": "9",
+        "unit_price": "203.60",
+        "line_total": "1832.40"
+      },
+      {
+        "description": "High-Efficiency Thermal Exchange Module",
+        "quantity": "4",
+        "unit_price": "750.51",
+        "line_total": "3002.04"
+      },
+      {
+        "description": "Rackmount Uninterruptible Power Supply 2U",
+        "quantity": "4",
+        "unit_price": "1078.87",
+        "line_total": "4315.48"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0018",
+    "vendor_code": "VND-1010",
+    "vendor_name": "Meadowlark Print & Media Inc.",
+    "currency": "USD",
+    "expected_tax_rate": "0.07",
+    "subtotal": "9540.30",
+    "tax": "667.82",
+    "total": "10208.12",
+    "status": "OPEN",
+    "issue_date": "2026-03-17",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Rackmount Uninterruptible Power Supply 2U",
+        "quantity": "4",
+        "unit_price": "860.78",
+        "line_total": "3443.12"
+      },
+      {
+        "description": "High-Efficiency Thermal Exchange Module",
+        "quantity": "8",
+        "unit_price": "625.72",
+        "line_total": "5005.76"
+      },
+      {
+        "description": "Lithium Backup Battery Cartridge Pack",
+        "quantity": "7",
+        "unit_price": "134.12",
+        "line_total": "938.84"
+      },
+      {
+        "description": "Ergonomic Anti-Static Workstation Mat",
+        "quantity": "2",
+        "unit_price": "76.29",
+        "line_total": "152.58"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0019",
+    "vendor_code": "VND-1013",
+    "vendor_name": "Alpine Automation GmbH (Fictional)",
+    "currency": "EUR",
+    "expected_tax_rate": "0.19",
+    "subtotal": "4644.02",
+    "tax": "882.36",
+    "total": "5526.38",
+    "status": "OPEN",
+    "issue_date": "2026-02-16",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Modular DIN-Rail Power Supply 480W",
+        "quantity": "2",
+        "unit_price": "171.37",
+        "line_total": "342.74"
+      },
+      {
+        "description": "Laser Alignment Maintenance Diagnostic",
+        "quantity": "11",
+        "unit_price": "347.38",
+        "line_total": "3821.18"
+      },
+      {
+        "description": "Optical Fiber Transceiver SFP+ 10G",
+        "quantity": "6",
+        "unit_price": "58.35",
+        "line_total": "350.10"
+      },
+      {
+        "description": "Precision CNC Machined Aluminum Bracket",
+        "quantity": "4",
+        "unit_price": "32.50",
+        "line_total": "130.00"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0020",
+    "vendor_code": "VND-1020",
+    "vendor_name": "Sunbelt Thermal Systems Corp.",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "14174.57",
+    "tax": "1133.97",
+    "total": "15308.54",
+    "status": "OPEN",
+    "issue_date": "2026-02-13",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Enterprise Cloud Telemetry License (Annual)",
+        "quantity": "11",
+        "unit_price": "953.10",
+        "line_total": "10484.10"
+      },
+      {
+        "description": "Safety Lockout Tagout Compliance Kit",
+        "quantity": "9",
+        "unit_price": "121.82",
+        "line_total": "1096.38"
+      },
+      {
+        "description": "Automated Barcode Thermal Label Roll",
+        "quantity": "9",
+        "unit_price": "47.21",
+        "line_total": "424.89"
+      },
+      {
+        "description": "Laser Alignment Maintenance Diagnostic",
+        "quantity": "5",
+        "unit_price": "433.84",
+        "line_total": "2169.20"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0021",
+    "vendor_code": "VND-1021",
+    "vendor_name": "Copperfield Electrical Supply",
+    "currency": "USD",
+    "expected_tax_rate": "0.075",
+    "subtotal": "5875.60",
+    "tax": "440.67",
+    "total": "6316.27",
+    "status": "OPEN",
+    "issue_date": "2026-03-05",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Managed Container Backup Storage Tier",
+        "quantity": "10",
+        "unit_price": "514.41",
+        "line_total": "5144.10"
+      },
+      {
+        "description": "Shielded Cat6A Bulk Patch Cable 100m",
+        "quantity": "5",
+        "unit_price": "146.30",
+        "line_total": "731.50"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0022",
+    "vendor_code": "VND-1015",
+    "vendor_name": "Rheinland Industrial Tools GmbH",
+    "currency": "EUR",
+    "expected_tax_rate": "0.19",
+    "subtotal": "4096.54",
+    "tax": "778.34",
+    "total": "4874.88",
+    "status": "OPEN",
+    "issue_date": "2026-02-09",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Modular DIN-Rail Power Supply 480W",
+        "quantity": "11",
+        "unit_price": "200.29",
+        "line_total": "2203.19"
+      },
+      {
+        "description": "Automated Barcode Thermal Label Roll",
+        "quantity": "8",
+        "unit_price": "34.54",
+        "line_total": "276.32"
+      },
+      {
+        "description": "Lithium Backup Battery Cartridge Pack",
+        "quantity": "7",
+        "unit_price": "212.73",
+        "line_total": "1489.11"
+      },
+      {
+        "description": "Corrugated Shipping Cartons Heavy Duty (Pack 50)",
+        "quantity": "3",
+        "unit_price": "42.64",
+        "line_total": "127.92"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0023",
+    "vendor_code": "VND-1012",
+    "vendor_name": "Clearwater Laboratory Supplies",
+    "currency": "USD",
+    "expected_tax_rate": "0.0725",
+    "subtotal": "3000.64",
+    "tax": "217.55",
+    "total": "3218.19",
+    "status": "OPEN",
+    "issue_date": "2026-02-18",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "High-Efficiency Thermal Exchange Module",
+        "quantity": "9",
+        "unit_price": "323.58",
+        "line_total": "2912.22"
+      },
+      {
+        "description": "Automated Barcode Thermal Label Roll",
+        "quantity": "2",
+        "unit_price": "44.21",
+        "line_total": "88.42"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0024",
+    "vendor_code": "VND-1022",
+    "vendor_name": "PrairieWind Fleet Maintenance",
+    "currency": "USD",
+    "expected_tax_rate": "0.065",
+    "subtotal": "7745.69",
+    "tax": "503.47",
+    "total": "8249.16",
+    "status": "OPEN",
+    "issue_date": "2026-01-31",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Precision Digital Torque Wrench 3/8-in",
+        "quantity": "8",
+        "unit_price": "387.46",
+        "line_total": "3099.68"
+      },
+      {
+        "description": "Lithium Backup Battery Cartridge Pack",
+        "quantity": "5",
+        "unit_price": "191.14",
+        "line_total": "955.70"
+      },
+      {
+        "description": "Laser Alignment Maintenance Diagnostic",
+        "quantity": "8",
+        "unit_price": "291.81",
+        "line_total": "2334.48"
+      },
+      {
+        "description": "Enterprise Cloud Telemetry License (Annual)",
+        "quantity": "1",
+        "unit_price": "633.57",
+        "line_total": "633.57"
+      },
+      {
+        "description": "Precision CNC Machined Aluminum Bracket",
+        "quantity": "11",
+        "unit_price": "65.66",
+        "line_total": "722.26"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0025",
+    "vendor_code": "VND-1002",
+    "vendor_name": "Cedarbrook Logistics LLC",
+    "currency": "USD",
+    "expected_tax_rate": "0.07",
+    "subtotal": "10267.61",
+    "tax": "718.73",
+    "total": "10986.34",
+    "status": "OPEN",
+    "issue_date": "2026-01-06",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Precision CNC Machined Aluminum Bracket",
+        "quantity": "11",
+        "unit_price": "31.45",
+        "line_total": "345.95"
+      },
+      {
+        "description": "Industrial LED High-Bay Fixture 150W",
+        "quantity": "10",
+        "unit_price": "199.54",
+        "line_total": "1995.40"
+      },
+      {
+        "description": "Optical Fiber Transceiver SFP+ 10G",
+        "quantity": "6",
+        "unit_price": "99.81",
+        "line_total": "598.86"
+      },
+      {
+        "description": "Cleanroom Calibration Verification Service",
+        "quantity": "9",
+        "unit_price": "494.94",
+        "line_total": "4454.46"
+      },
+      {
+        "description": "Laser Alignment Maintenance Diagnostic",
+        "quantity": "7",
+        "unit_price": "410.42",
+        "line_total": "2872.94"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0026",
+    "vendor_code": "VND-1001",
+    "vendor_name": "Northstar Industrial Supply Co.",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "1758.81",
+    "tax": "140.70",
+    "total": "1899.51",
+    "status": "OPEN",
+    "issue_date": "2026-03-08",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Safety Lockout Tagout Compliance Kit",
+        "quantity": "6",
+        "unit_price": "102.47",
+        "line_total": "614.82"
+      },
+      {
+        "description": "Pneumatic Solenoid Control Valve 24V",
+        "quantity": "9",
+        "unit_price": "127.11",
+        "line_total": "1143.99"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0027",
+    "vendor_code": "VND-1011",
+    "vendor_name": "Ironbridge Safety Equipment",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "2960.10",
+    "tax": "236.81",
+    "total": "3196.91",
+    "status": "OPEN",
+    "issue_date": "2026-03-14",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Modular DIN-Rail Power Supply 480W",
+        "quantity": "11",
+        "unit_price": "242.19",
+        "line_total": "2664.09"
+      },
+      {
+        "description": "Heavy-Duty Hydraulic Hose Coupling",
+        "quantity": "9",
+        "unit_price": "32.89",
+        "line_total": "296.01"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0028",
+    "vendor_code": "VND-1014",
+    "vendor_name": "Nordic Fiber Optics AB (Fictional)",
+    "currency": "EUR",
+    "expected_tax_rate": "0.20",
+    "subtotal": "4232.74",
+    "tax": "846.55",
+    "total": "5079.29",
+    "status": "OPEN",
+    "issue_date": "2026-02-01",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Industrial Pressure Sensor Assembly",
+        "quantity": "7",
+        "unit_price": "208.01",
+        "line_total": "1456.07"
+      },
+      {
+        "description": "Lithium Backup Battery Cartridge Pack",
+        "quantity": "3",
+        "unit_price": "221.89",
+        "line_total": "665.67"
+      },
+      {
+        "description": "Shielded Cat6A Bulk Patch Cable 100m",
+        "quantity": "10",
+        "unit_price": "147.21",
+        "line_total": "1472.10"
+      },
+      {
+        "description": "Precision CNC Machined Aluminum Bracket",
+        "quantity": "1",
+        "unit_price": "42.43",
+        "line_total": "42.43"
+      },
+      {
+        "description": "Stainless Steel Flange Kit 40mm",
+        "quantity": "7",
+        "unit_price": "85.21",
+        "line_total": "596.47"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0029",
+    "vendor_code": "VND-1010",
+    "vendor_name": "Meadowlark Print & Media Inc.",
+    "currency": "USD",
+    "expected_tax_rate": "0.07",
+    "subtotal": "2651.73",
+    "tax": "185.62",
+    "total": "2837.35",
+    "status": "OPEN",
+    "issue_date": "2026-01-20",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Industrial Pressure Sensor Assembly",
+        "quantity": "1",
+        "unit_price": "146.55",
+        "line_total": "146.55"
+      },
+      {
+        "description": "Acoustic Dampening Enclosure Panel",
+        "quantity": "4",
+        "unit_price": "94.09",
+        "line_total": "376.36"
+      },
+      {
+        "description": "Waterproof NEMA-4X Junction Enclosure",
+        "quantity": "10",
+        "unit_price": "163.24",
+        "line_total": "1632.40"
+      },
+      {
+        "description": "Optical Fiber Transceiver SFP+ 10G",
+        "quantity": "3",
+        "unit_price": "141.22",
+        "line_total": "423.66"
+      },
+      {
+        "description": "Precision CNC Machined Aluminum Bracket",
+        "quantity": "2",
+        "unit_price": "36.38",
+        "line_total": "72.76"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0030",
+    "vendor_code": "VND-1015",
+    "vendor_name": "Rheinland Industrial Tools GmbH",
+    "currency": "EUR",
+    "expected_tax_rate": "0.19",
+    "subtotal": "7695.90",
+    "tax": "1462.22",
+    "total": "9158.12",
+    "status": "OPEN",
+    "issue_date": "2026-01-24",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Quarterly HVAC Preventive Inspection",
+        "quantity": "2",
+        "unit_price": "735.32",
+        "line_total": "1470.64"
+      },
+      {
+        "description": "Laboratory Borosilicate Glassware Assortment",
+        "quantity": "7",
+        "unit_price": "213.74",
+        "line_total": "1496.18"
+      },
+      {
+        "description": "Commercial Freight Pallet Consolidation",
+        "quantity": "12",
+        "unit_price": "226.37",
+        "line_total": "2716.44"
+      },
+      {
+        "description": "Acoustic Dampening Enclosure Panel",
+        "quantity": "7",
+        "unit_price": "159.23",
+        "line_total": "1114.61"
+      },
+      {
+        "description": "Shielded Cat6A Bulk Patch Cable 100m",
+        "quantity": "7",
+        "unit_price": "128.29",
+        "line_total": "898.03"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0031",
+    "vendor_code": "VND-1006",
+    "vendor_name": "Silverline Packaging Group",
+    "currency": "USD",
+    "expected_tax_rate": "0.075",
+    "subtotal": "8779.31",
+    "tax": "658.45",
+    "total": "9437.76",
+    "status": "OPEN",
+    "issue_date": "2026-02-25",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Laboratory Borosilicate Glassware Assortment",
+        "quantity": "3",
+        "unit_price": "259.01",
+        "line_total": "777.03"
+      },
+      {
+        "description": "Laser Alignment Maintenance Diagnostic",
+        "quantity": "12",
+        "unit_price": "561.22",
+        "line_total": "6734.64"
+      },
+      {
+        "description": "Pneumatic Solenoid Control Valve 24V",
+        "quantity": "6",
+        "unit_price": "89.60",
+        "line_total": "537.60"
+      },
+      {
+        "description": "Automated Barcode Thermal Label Roll",
+        "quantity": "6",
+        "unit_price": "36.54",
+        "line_total": "219.24"
+      },
+      {
+        "description": "Encrypted Hardware Security Key (5-Pack)",
+        "quantity": "2",
+        "unit_price": "255.40",
+        "line_total": "510.80"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0032",
+    "vendor_code": "VND-1015",
+    "vendor_name": "Rheinland Industrial Tools GmbH",
+    "currency": "EUR",
+    "expected_tax_rate": "0.19",
+    "subtotal": "9851.21",
+    "tax": "1871.73",
+    "total": "11722.94",
+    "status": "OPEN",
+    "issue_date": "2026-01-30",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Laboratory Borosilicate Glassware Assortment",
+        "quantity": "7",
+        "unit_price": "160.83",
+        "line_total": "1125.81"
+      },
+      {
+        "description": "Laser Alignment Maintenance Diagnostic",
+        "quantity": "11",
+        "unit_price": "433.24",
+        "line_total": "4765.64"
+      },
+      {
+        "description": "Encrypted Hardware Security Key (5-Pack)",
+        "quantity": "12",
+        "unit_price": "329.98",
+        "line_total": "3959.76"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0033",
+    "vendor_code": "VND-1024",
+    "vendor_name": "Bayside Calibration Labs Inc.",
+    "currency": "USD",
+    "expected_tax_rate": "0.07",
+    "subtotal": "841.40",
+    "tax": "58.90",
+    "total": "900.30",
+    "status": "OPEN",
+    "issue_date": "2026-01-11",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Waterproof NEMA-4X Junction Enclosure",
+        "quantity": "1",
+        "unit_price": "152.81",
+        "line_total": "152.81"
+      },
+      {
+        "description": "Shielded Cat6A Bulk Patch Cable 100m",
+        "quantity": "9",
+        "unit_price": "76.51",
+        "line_total": "688.59"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0034",
+    "vendor_code": "VND-1022",
+    "vendor_name": "PrairieWind Fleet Maintenance",
+    "currency": "USD",
+    "expected_tax_rate": "0.065",
+    "subtotal": "3201.14",
+    "tax": "208.07",
+    "total": "3409.21",
+    "status": "OPEN",
+    "issue_date": "2026-02-11",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Lithium Backup Battery Cartridge Pack",
+        "quantity": "12",
+        "unit_price": "182.74",
+        "line_total": "2192.88"
+      },
+      {
+        "description": "Acoustic Dampening Enclosure Panel",
+        "quantity": "2",
+        "unit_price": "146.50",
+        "line_total": "293.00"
+      },
+      {
+        "description": "Waterproof NEMA-4X Junction Enclosure",
+        "quantity": "7",
+        "unit_price": "102.18",
+        "line_total": "715.26"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0035",
+    "vendor_code": "VND-1012",
+    "vendor_name": "Clearwater Laboratory Supplies",
+    "currency": "USD",
+    "expected_tax_rate": "0.0725",
+    "subtotal": "6565.64",
+    "tax": "476.01",
+    "total": "7041.65",
+    "status": "OPEN",
+    "issue_date": "2026-02-17",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Enterprise Cloud Telemetry License (Annual)",
+        "quantity": "4",
+        "unit_price": "519.95",
+        "line_total": "2079.80"
+      },
+      {
+        "description": "Stainless Steel Flange Kit 40mm",
+        "quantity": "6",
+        "unit_price": "48.17",
+        "line_total": "289.02"
+      },
+      {
+        "description": "Lithium Backup Battery Cartridge Pack",
+        "quantity": "12",
+        "unit_price": "229.33",
+        "line_total": "2751.96"
+      },
+      {
+        "description": "Corrugated Shipping Cartons Heavy Duty (Pack 50)",
+        "quantity": "9",
+        "unit_price": "46.65",
+        "line_total": "419.85"
+      },
+      {
+        "description": "Waterproof NEMA-4X Junction Enclosure",
+        "quantity": "9",
+        "unit_price": "113.89",
+        "line_total": "1025.01"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0036",
+    "vendor_code": "VND-1008",
+    "vendor_name": "Cascade Hardware & Fasteners",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "13505.95",
+    "tax": "1080.48",
+    "total": "14586.43",
+    "status": "OPEN",
+    "issue_date": "2026-03-01",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Encrypted Hardware Security Key (5-Pack)",
+        "quantity": "10",
+        "unit_price": "318.82",
+        "line_total": "3188.20"
+      },
+      {
+        "description": "Enterprise Cloud Telemetry License (Annual)",
+        "quantity": "9",
+        "unit_price": "730.25",
+        "line_total": "6572.25"
+      },
+      {
+        "description": "Modular DIN-Rail Power Supply 480W",
+        "quantity": "3",
+        "unit_price": "143.30",
+        "line_total": "429.90"
+      },
+      {
+        "description": "Industrial Pressure Sensor Assembly",
+        "quantity": "9",
+        "unit_price": "368.40",
+        "line_total": "3315.60"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0037",
+    "vendor_code": "VND-1023",
+    "vendor_name": "Harborview Data Cabling LLC",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "1641.06",
+    "tax": "131.28",
+    "total": "1772.34",
+    "status": "OPEN",
+    "issue_date": "2026-03-16",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Precision Digital Torque Wrench 3/8-in",
+        "quantity": "7",
+        "unit_price": "199.88",
+        "line_total": "1399.16"
+      },
+      {
+        "description": "Automated Barcode Thermal Label Roll",
+        "quantity": "5",
+        "unit_price": "48.38",
+        "line_total": "241.90"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0038",
+    "vendor_code": "VND-1004",
+    "vendor_name": "Summit Cloud Analytics Corp.",
+    "currency": "USD",
+    "expected_tax_rate": "0.06",
+    "subtotal": "3929.64",
+    "tax": "235.78",
+    "total": "4165.42",
+    "status": "OPEN",
+    "issue_date": "2026-01-08",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Enterprise Cloud Telemetry License (Annual)",
+        "quantity": "5",
+        "unit_price": "620.88",
+        "line_total": "3104.40"
+      },
+      {
+        "description": "Waterproof NEMA-4X Junction Enclosure",
+        "quantity": "6",
+        "unit_price": "119.08",
+        "line_total": "714.48"
+      },
+      {
+        "description": "Heavy-Duty Hydraulic Hose Coupling",
+        "quantity": "3",
+        "unit_price": "36.92",
+        "line_total": "110.76"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0039",
+    "vendor_code": "VND-1014",
+    "vendor_name": "Nordic Fiber Optics AB (Fictional)",
+    "currency": "EUR",
+    "expected_tax_rate": "0.20",
+    "subtotal": "3278.44",
+    "tax": "655.69",
+    "total": "3934.13",
+    "status": "OPEN",
+    "issue_date": "2026-01-06",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Laboratory Borosilicate Glassware Assortment",
+        "quantity": "11",
+        "unit_price": "206.90",
+        "line_total": "2275.90"
+      },
+      {
+        "description": "Optical Fiber Transceiver SFP+ 10G",
+        "quantity": "6",
+        "unit_price": "60.36",
+        "line_total": "362.16"
+      },
+      {
+        "description": "Industrial LED High-Bay Fixture 150W",
+        "quantity": "6",
+        "unit_price": "106.73",
+        "line_total": "640.38"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0040",
+    "vendor_code": "VND-1009",
+    "vendor_name": "Granite Peak Electronics Co.",
+    "currency": "USD",
+    "expected_tax_rate": "0.085",
+    "subtotal": "3017.09",
+    "tax": "256.45",
+    "total": "3273.54",
+    "status": "OPEN",
+    "issue_date": "2026-02-11",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Industrial Pressure Sensor Assembly",
+        "quantity": "7",
+        "unit_price": "387.55",
+        "line_total": "2712.85"
+      },
+      {
+        "description": "Commercial Freight Pallet Consolidation",
+        "quantity": "1",
+        "unit_price": "304.24",
+        "line_total": "304.24"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0041",
+    "vendor_code": "VND-1006",
+    "vendor_name": "Silverline Packaging Group",
+    "currency": "USD",
+    "expected_tax_rate": "0.075",
+    "subtotal": "4842.70",
+    "tax": "363.20",
+    "total": "5205.90",
+    "status": "OPEN",
+    "issue_date": "2026-02-03",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Waterproof NEMA-4X Junction Enclosure",
+        "quantity": "5",
+        "unit_price": "128.34",
+        "line_total": "641.70"
+      },
+      {
+        "description": "Industrial Pressure Sensor Assembly",
+        "quantity": "10",
+        "unit_price": "172.77",
+        "line_total": "1727.70"
+      },
+      {
+        "description": "Encrypted Hardware Security Key (5-Pack)",
+        "quantity": "5",
+        "unit_price": "334.21",
+        "line_total": "1671.05"
+      },
+      {
+        "description": "Commercial Freight Pallet Consolidation",
+        "quantity": "1",
+        "unit_price": "373.29",
+        "line_total": "373.29"
+      },
+      {
+        "description": "Acoustic Dampening Enclosure Panel",
+        "quantity": "4",
+        "unit_price": "107.24",
+        "line_total": "428.96"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0042",
+    "vendor_code": "VND-1011",
+    "vendor_name": "Ironbridge Safety Equipment",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "5253.23",
+    "tax": "420.26",
+    "total": "5673.49",
+    "status": "OPEN",
+    "issue_date": "2026-01-25",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Shielded Cat6A Bulk Patch Cable 100m",
+        "quantity": "6",
+        "unit_price": "155.20",
+        "line_total": "931.20"
+      },
+      {
+        "description": "Precision CNC Machined Aluminum Bracket",
+        "quantity": "7",
+        "unit_price": "19.70",
+        "line_total": "137.90"
+      },
+      {
+        "description": "Industrial LED High-Bay Fixture 150W",
+        "quantity": "4",
+        "unit_price": "165.27",
+        "line_total": "661.08"
+      },
+      {
+        "description": "Managed Container Backup Storage Tier",
+        "quantity": "9",
+        "unit_price": "391.45",
+        "line_total": "3523.05"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0043",
+    "vendor_code": "VND-1012",
+    "vendor_name": "Clearwater Laboratory Supplies",
+    "currency": "USD",
+    "expected_tax_rate": "0.0725",
+    "subtotal": "1459.80",
+    "tax": "105.84",
+    "total": "1565.64",
+    "status": "OPEN",
+    "issue_date": "2026-01-05",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Lithium Backup Battery Cartridge Pack",
+        "quantity": "5",
+        "unit_price": "215.50",
+        "line_total": "1077.50"
+      },
+      {
+        "description": "Laboratory Borosilicate Glassware Assortment",
+        "quantity": "2",
+        "unit_price": "191.15",
+        "line_total": "382.30"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0044",
+    "vendor_code": "VND-1016",
+    "vendor_name": "Thames Valley IT Consulting Ltd.",
+    "currency": "GBP",
+    "expected_tax_rate": "0.20",
+    "subtotal": "2397.41",
+    "tax": "479.48",
+    "total": "2876.89",
+    "status": "OPEN",
+    "issue_date": "2026-02-19",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Automated Barcode Thermal Label Roll",
+        "quantity": "4",
+        "unit_price": "41.99",
+        "line_total": "167.96"
+      },
+      {
+        "description": "Modular DIN-Rail Power Supply 480W",
+        "quantity": "1",
+        "unit_price": "287.40",
+        "line_total": "287.40"
+      },
+      {
+        "description": "Shielded Cat6A Bulk Patch Cable 100m",
+        "quantity": "6",
+        "unit_price": "82.63",
+        "line_total": "495.78"
+      },
+      {
+        "description": "Industrial Pressure Sensor Assembly",
+        "quantity": "7",
+        "unit_price": "173.21",
+        "line_total": "1212.47"
+      },
+      {
+        "description": "Precision CNC Machined Aluminum Bracket",
+        "quantity": "4",
+        "unit_price": "58.45",
+        "line_total": "233.80"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0045",
+    "vendor_code": "VND-1019",
+    "vendor_name": "GreatLakes Robotics Parts Ltd.",
+    "currency": "CAD",
+    "expected_tax_rate": "0.13",
+    "subtotal": "6424.32",
+    "tax": "835.16",
+    "total": "7259.48",
+    "status": "OPEN",
+    "issue_date": "2026-03-16",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Precision CNC Machined Aluminum Bracket",
+        "quantity": "2",
+        "unit_price": "24.18",
+        "line_total": "48.36"
+      },
+      {
+        "description": "Acoustic Dampening Enclosure Panel",
+        "quantity": "9",
+        "unit_price": "184.36",
+        "line_total": "1659.24"
+      },
+      {
+        "description": "Precision Digital Torque Wrench 3/8-in",
+        "quantity": "6",
+        "unit_price": "171.52",
+        "line_total": "1029.12"
+      },
+      {
+        "description": "Cleanroom Calibration Verification Service",
+        "quantity": "6",
+        "unit_price": "614.60",
+        "line_total": "3687.60"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0046",
+    "vendor_code": "VND-1008",
+    "vendor_name": "Cascade Hardware & Fasteners",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "3568.10",
+    "tax": "285.45",
+    "total": "3853.55",
+    "status": "OPEN",
+    "issue_date": "2026-02-19",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Stainless Steel Flange Kit 40mm",
+        "quantity": "4",
+        "unit_price": "40.29",
+        "line_total": "161.16"
+      },
+      {
+        "description": "Safety Lockout Tagout Compliance Kit",
+        "quantity": "4",
+        "unit_price": "106.75",
+        "line_total": "427.00"
+      },
+      {
+        "description": "Encrypted Hardware Security Key (5-Pack)",
+        "quantity": "9",
+        "unit_price": "297.80",
+        "line_total": "2680.20"
+      },
+      {
+        "description": "Flame-Resistant Protective Apron Set",
+        "quantity": "7",
+        "unit_price": "42.82",
+        "line_total": "299.74"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0047",
+    "vendor_code": "VND-1014",
+    "vendor_name": "Nordic Fiber Optics AB (Fictional)",
+    "currency": "EUR",
+    "expected_tax_rate": "0.20",
+    "subtotal": "965.52",
+    "tax": "193.10",
+    "total": "1158.62",
+    "status": "OPEN",
+    "issue_date": "2026-02-20",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Flame-Resistant Protective Apron Set",
+        "quantity": "5",
+        "unit_price": "50.64",
+        "line_total": "253.20"
+      },
+      {
+        "description": "Cleanroom Calibration Verification Service",
+        "quantity": "3",
+        "unit_price": "237.44",
+        "line_total": "712.32"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0048",
+    "vendor_code": "VND-1011",
+    "vendor_name": "Ironbridge Safety Equipment",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "4517.92",
+    "tax": "361.43",
+    "total": "4879.35",
+    "status": "OPEN",
+    "issue_date": "2026-03-15",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Encrypted Hardware Security Key (5-Pack)",
+        "quantity": "3",
+        "unit_price": "222.69",
+        "line_total": "668.07"
+      },
+      {
+        "description": "Enterprise Cloud Telemetry License (Annual)",
+        "quantity": "1",
+        "unit_price": "725.69",
+        "line_total": "725.69"
+      },
+      {
+        "description": "Safety Lockout Tagout Compliance Kit",
+        "quantity": "12",
+        "unit_price": "72.14",
+        "line_total": "865.68"
+      },
+      {
+        "description": "Industrial Pressure Sensor Assembly",
+        "quantity": "8",
+        "unit_price": "282.31",
+        "line_total": "2258.48"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0049",
+    "vendor_code": "VND-1006",
+    "vendor_name": "Silverline Packaging Group",
+    "currency": "USD",
+    "expected_tax_rate": "0.075",
+    "subtotal": "9533.88",
+    "tax": "715.04",
+    "total": "10248.92",
+    "status": "OPEN",
+    "issue_date": "2026-02-11",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Ergonomic Anti-Static Workstation Mat",
+        "quantity": "3",
+        "unit_price": "69.71",
+        "line_total": "209.13"
+      },
+      {
+        "description": "Heavy-Duty Hydraulic Hose Coupling",
+        "quantity": "6",
+        "unit_price": "52.13",
+        "line_total": "312.78"
+      },
+      {
+        "description": "Laser Alignment Maintenance Diagnostic",
+        "quantity": "12",
+        "unit_price": "560.85",
+        "line_total": "6730.20"
+      },
+      {
+        "description": "Modular DIN-Rail Power Supply 480W",
+        "quantity": "9",
+        "unit_price": "253.53",
+        "line_total": "2281.77"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0050",
+    "vendor_code": "VND-1011",
+    "vendor_name": "Ironbridge Safety Equipment",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "1819.36",
+    "tax": "145.55",
+    "total": "1964.91",
+    "status": "OPEN",
+    "issue_date": "2026-02-13",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Lithium Backup Battery Cartridge Pack",
+        "quantity": "9",
+        "unit_price": "187.20",
+        "line_total": "1684.80"
+      },
+      {
+        "description": "Heavy-Duty Hydraulic Hose Coupling",
+        "quantity": "4",
+        "unit_price": "33.64",
+        "line_total": "134.56"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0051",
+    "vendor_code": "VND-1001",
+    "vendor_name": "Northstar Industrial Supply Co.",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "670.50",
+    "tax": "53.64",
+    "total": "724.14",
+    "status": "OPEN",
+    "issue_date": "2026-01-20",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Laboratory Borosilicate Glassware Assortment",
+        "quantity": "1",
+        "unit_price": "188.65",
+        "line_total": "188.65"
+      },
+      {
+        "description": "Encrypted Hardware Security Key (5-Pack)",
+        "quantity": "1",
+        "unit_price": "244.49",
+        "line_total": "244.49"
+      },
+      {
+        "description": "Heavy-Duty Hydraulic Hose Coupling",
+        "quantity": "4",
+        "unit_price": "59.34",
+        "line_total": "237.36"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0052",
+    "vendor_code": "VND-1007",
+    "vendor_name": "Oakridge Facility Services LLC",
+    "currency": "USD",
+    "expected_tax_rate": "0.065",
+    "subtotal": "8218.36",
+    "tax": "534.19",
+    "total": "8752.55",
+    "status": "OPEN",
+    "issue_date": "2026-01-29",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Waterproof NEMA-4X Junction Enclosure",
+        "quantity": "8",
+        "unit_price": "144.93",
+        "line_total": "1159.44"
+      },
+      {
+        "description": "Managed Container Backup Storage Tier",
+        "quantity": "4",
+        "unit_price": "482.94",
+        "line_total": "1931.76"
+      },
+      {
+        "description": "Cleanroom Calibration Verification Service",
+        "quantity": "11",
+        "unit_price": "409.36",
+        "line_total": "4502.96"
+      },
+      {
+        "description": "Flame-Resistant Protective Apron Set",
+        "quantity": "6",
+        "unit_price": "54.00",
+        "line_total": "324.00"
+      },
+      {
+        "description": "Optical Fiber Transceiver SFP+ 10G",
+        "quantity": "5",
+        "unit_price": "60.04",
+        "line_total": "300.20"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0053",
+    "vendor_code": "VND-1019",
+    "vendor_name": "GreatLakes Robotics Parts Ltd.",
+    "currency": "CAD",
+    "expected_tax_rate": "0.13",
+    "subtotal": "3255.70",
+    "tax": "423.24",
+    "total": "3678.94",
+    "status": "OPEN",
+    "issue_date": "2026-02-21",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Shielded Cat6A Bulk Patch Cable 100m",
+        "quantity": "12",
+        "unit_price": "94.48",
+        "line_total": "1133.76"
+      },
+      {
+        "description": "Flame-Resistant Protective Apron Set",
+        "quantity": "10",
+        "unit_price": "46.01",
+        "line_total": "460.10"
+      },
+      {
+        "description": "Stainless Steel Flange Kit 40mm",
+        "quantity": "1",
+        "unit_price": "30.14",
+        "line_total": "30.14"
+      },
+      {
+        "description": "Rackmount Uninterruptible Power Supply 2U",
+        "quantity": "2",
+        "unit_price": "815.85",
+        "line_total": "1631.70"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0054",
+    "vendor_code": "VND-1019",
+    "vendor_name": "GreatLakes Robotics Parts Ltd.",
+    "currency": "CAD",
+    "expected_tax_rate": "0.13",
+    "subtotal": "7982.98",
+    "tax": "1037.79",
+    "total": "9020.77",
+    "status": "OPEN",
+    "issue_date": "2026-01-06",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Automated Barcode Thermal Label Roll",
+        "quantity": "3",
+        "unit_price": "31.94",
+        "line_total": "95.82"
+      },
+      {
+        "description": "High-Efficiency Thermal Exchange Module",
+        "quantity": "5",
+        "unit_price": "566.29",
+        "line_total": "2831.45"
+      },
+      {
+        "description": "Ergonomic Anti-Static Workstation Mat",
+        "quantity": "7",
+        "unit_price": "77.03",
+        "line_total": "539.21"
+      },
+      {
+        "description": "Precision Digital Torque Wrench 3/8-in",
+        "quantity": "12",
+        "unit_price": "231.34",
+        "line_total": "2776.08"
+      },
+      {
+        "description": "Waterproof NEMA-4X Junction Enclosure",
+        "quantity": "11",
+        "unit_price": "158.22",
+        "line_total": "1740.42"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0055",
+    "vendor_code": "VND-1023",
+    "vendor_name": "Harborview Data Cabling LLC",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "5950.95",
+    "tax": "476.08",
+    "total": "6427.03",
+    "status": "OPEN",
+    "issue_date": "2026-02-27",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Shielded Cat6A Bulk Patch Cable 100m",
+        "quantity": "8",
+        "unit_price": "115.04",
+        "line_total": "920.32"
+      },
+      {
+        "description": "Managed Container Backup Storage Tier",
+        "quantity": "12",
+        "unit_price": "286.10",
+        "line_total": "3433.20"
+      },
+      {
+        "description": "Flame-Resistant Protective Apron Set",
+        "quantity": "11",
+        "unit_price": "46.26",
+        "line_total": "508.86"
+      },
+      {
+        "description": "Laboratory Borosilicate Glassware Assortment",
+        "quantity": "7",
+        "unit_price": "155.51",
+        "line_total": "1088.57"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0056",
+    "vendor_code": "VND-1022",
+    "vendor_name": "PrairieWind Fleet Maintenance",
+    "currency": "USD",
+    "expected_tax_rate": "0.065",
+    "subtotal": "1084.97",
+    "tax": "70.52",
+    "total": "1155.49",
+    "status": "OPEN",
+    "issue_date": "2026-02-13",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Acoustic Dampening Enclosure Panel",
+        "quantity": "7",
+        "unit_price": "124.04",
+        "line_total": "868.28"
+      },
+      {
+        "description": "Precision CNC Machined Aluminum Bracket",
+        "quantity": "3",
+        "unit_price": "72.23",
+        "line_total": "216.69"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0057",
+    "vendor_code": "VND-1007",
+    "vendor_name": "Oakridge Facility Services LLC",
+    "currency": "USD",
+    "expected_tax_rate": "0.065",
+    "subtotal": "5357.84",
+    "tax": "348.26",
+    "total": "5706.10",
+    "status": "OPEN",
+    "issue_date": "2026-02-06",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Precision CNC Machined Aluminum Bracket",
+        "quantity": "4",
+        "unit_price": "43.82",
+        "line_total": "175.28"
+      },
+      {
+        "description": "Flame-Resistant Protective Apron Set",
+        "quantity": "5",
+        "unit_price": "44.96",
+        "line_total": "224.80"
+      },
+      {
+        "description": "Cleanroom Calibration Verification Service",
+        "quantity": "8",
+        "unit_price": "619.72",
+        "line_total": "4957.76"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0058",
+    "vendor_code": "VND-1009",
+    "vendor_name": "Granite Peak Electronics Co.",
+    "currency": "USD",
+    "expected_tax_rate": "0.085",
+    "subtotal": "1806.83",
+    "tax": "153.58",
+    "total": "1960.41",
+    "status": "OPEN",
+    "issue_date": "2026-02-26",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Modular DIN-Rail Power Supply 480W",
+        "quantity": "5",
+        "unit_price": "245.77",
+        "line_total": "1228.85"
+      },
+      {
+        "description": "Stainless Steel Flange Kit 40mm",
+        "quantity": "4",
+        "unit_price": "68.55",
+        "line_total": "274.20"
+      },
+      {
+        "description": "Acoustic Dampening Enclosure Panel",
+        "quantity": "3",
+        "unit_price": "101.26",
+        "line_total": "303.78"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0059",
+    "vendor_code": "VND-1002",
+    "vendor_name": "Cedarbrook Logistics LLC",
+    "currency": "USD",
+    "expected_tax_rate": "0.07",
+    "subtotal": "3300.99",
+    "tax": "231.07",
+    "total": "3532.06",
+    "status": "OPEN",
+    "issue_date": "2026-02-25",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Precision CNC Machined Aluminum Bracket",
+        "quantity": "4",
+        "unit_price": "53.76",
+        "line_total": "215.04"
+      },
+      {
+        "description": "Commercial Freight Pallet Consolidation",
+        "quantity": "6",
+        "unit_price": "239.81",
+        "line_total": "1438.86"
+      },
+      {
+        "description": "Shielded Cat6A Bulk Patch Cable 100m",
+        "quantity": "1",
+        "unit_price": "137.59",
+        "line_total": "137.59"
+      },
+      {
+        "description": "Stainless Steel Flange Kit 40mm",
+        "quantity": "11",
+        "unit_price": "47.89",
+        "line_total": "526.79"
+      },
+      {
+        "description": "Waterproof NEMA-4X Junction Enclosure",
+        "quantity": "9",
+        "unit_price": "109.19",
+        "line_total": "982.71"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0060",
+    "vendor_code": "VND-1012",
+    "vendor_name": "Clearwater Laboratory Supplies",
+    "currency": "USD",
+    "expected_tax_rate": "0.0725",
+    "subtotal": "5967.47",
+    "tax": "432.64",
+    "total": "6400.11",
+    "status": "OPEN",
+    "issue_date": "2026-01-08",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Ergonomic Anti-Static Workstation Mat",
+        "quantity": "8",
+        "unit_price": "86.35",
+        "line_total": "690.80"
+      },
+      {
+        "description": "Managed Container Backup Storage Tier",
+        "quantity": "11",
+        "unit_price": "218.42",
+        "line_total": "2402.62"
+      },
+      {
+        "description": "Safety Lockout Tagout Compliance Kit",
+        "quantity": "1",
+        "unit_price": "58.68",
+        "line_total": "58.68"
+      },
+      {
+        "description": "Encrypted Hardware Security Key (5-Pack)",
+        "quantity": "5",
+        "unit_price": "231.61",
+        "line_total": "1158.05"
+      },
+      {
+        "description": "Modular DIN-Rail Power Supply 480W",
+        "quantity": "12",
+        "unit_price": "138.11",
+        "line_total": "1657.32"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0061",
+    "vendor_code": "VND-1015",
+    "vendor_name": "Rheinland Industrial Tools GmbH",
+    "currency": "EUR",
+    "expected_tax_rate": "0.19",
+    "subtotal": "4854.88",
+    "tax": "922.43",
+    "total": "5777.31",
+    "status": "OPEN",
+    "issue_date": "2026-02-25",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Commercial Freight Pallet Consolidation",
+        "quantity": "5",
+        "unit_price": "292.84",
+        "line_total": "1464.20"
+      },
+      {
+        "description": "Heavy-Duty Hydraulic Hose Coupling",
+        "quantity": "9",
+        "unit_price": "51.52",
+        "line_total": "463.68"
+      },
+      {
+        "description": "Industrial Pressure Sensor Assembly",
+        "quantity": "7",
+        "unit_price": "316.10",
+        "line_total": "2212.70"
+      },
+      {
+        "description": "Precision CNC Machined Aluminum Bracket",
+        "quantity": "10",
+        "unit_price": "71.43",
+        "line_total": "714.30"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0062",
+    "vendor_code": "VND-1023",
+    "vendor_name": "Harborview Data Cabling LLC",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "6095.70",
+    "tax": "487.66",
+    "total": "6583.36",
+    "status": "OPEN",
+    "issue_date": "2026-03-15",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Stainless Steel Flange Kit 40mm",
+        "quantity": "12",
+        "unit_price": "88.15",
+        "line_total": "1057.80"
+      },
+      {
+        "description": "Commercial Freight Pallet Consolidation",
+        "quantity": "10",
+        "unit_price": "503.79",
+        "line_total": "5037.90"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0063",
+    "vendor_code": "VND-1004",
+    "vendor_name": "Summit Cloud Analytics Corp.",
+    "currency": "USD",
+    "expected_tax_rate": "0.06",
+    "subtotal": "4678.14",
+    "tax": "280.69",
+    "total": "4958.83",
+    "status": "OPEN",
+    "issue_date": "2026-02-28",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Industrial Pressure Sensor Assembly",
+        "quantity": "7",
+        "unit_price": "183.27",
+        "line_total": "1282.89"
+      },
+      {
+        "description": "Managed Container Backup Storage Tier",
+        "quantity": "9",
+        "unit_price": "377.25",
+        "line_total": "3395.25"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0064",
+    "vendor_code": "VND-1019",
+    "vendor_name": "GreatLakes Robotics Parts Ltd.",
+    "currency": "CAD",
+    "expected_tax_rate": "0.13",
+    "subtotal": "5361.91",
+    "tax": "697.05",
+    "total": "6058.96",
+    "status": "OPEN",
+    "issue_date": "2026-01-10",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Managed Container Backup Storage Tier",
+        "quantity": "12",
+        "unit_price": "266.85",
+        "line_total": "3202.20"
+      },
+      {
+        "description": "Acoustic Dampening Enclosure Panel",
+        "quantity": "7",
+        "unit_price": "122.55",
+        "line_total": "857.85"
+      },
+      {
+        "description": "Stainless Steel Flange Kit 40mm",
+        "quantity": "10",
+        "unit_price": "50.65",
+        "line_total": "506.50"
+      },
+      {
+        "description": "Heavy-Duty Hydraulic Hose Coupling",
+        "quantity": "12",
+        "unit_price": "66.28",
+        "line_total": "795.36"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0065",
+    "vendor_code": "VND-1015",
+    "vendor_name": "Rheinland Industrial Tools GmbH",
+    "currency": "EUR",
+    "expected_tax_rate": "0.19",
+    "subtotal": "2993.46",
+    "tax": "568.76",
+    "total": "3562.22",
+    "status": "OPEN",
+    "issue_date": "2026-01-27",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Encrypted Hardware Security Key (5-Pack)",
+        "quantity": "9",
+        "unit_price": "292.42",
+        "line_total": "2631.78"
+      },
+      {
+        "description": "Heavy-Duty Hydraulic Hose Coupling",
+        "quantity": "12",
+        "unit_price": "30.14",
+        "line_total": "361.68"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0066",
+    "vendor_code": "VND-1004",
+    "vendor_name": "Summit Cloud Analytics Corp.",
+    "currency": "USD",
+    "expected_tax_rate": "0.06",
+    "subtotal": "10354.78",
+    "tax": "621.29",
+    "total": "10976.07",
+    "status": "OPEN",
+    "issue_date": "2026-03-06",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Quarterly HVAC Preventive Inspection",
+        "quantity": "5",
+        "unit_price": "360.18",
+        "line_total": "1800.90"
+      },
+      {
+        "description": "Lithium Backup Battery Cartridge Pack",
+        "quantity": "7",
+        "unit_price": "160.72",
+        "line_total": "1125.04"
+      },
+      {
+        "description": "Enterprise Cloud Telemetry License (Annual)",
+        "quantity": "5",
+        "unit_price": "908.40",
+        "line_total": "4542.00"
+      },
+      {
+        "description": "Heavy-Duty Hydraulic Hose Coupling",
+        "quantity": "6",
+        "unit_price": "71.92",
+        "line_total": "431.52"
+      },
+      {
+        "description": "Laboratory Borosilicate Glassware Assortment",
+        "quantity": "12",
+        "unit_price": "204.61",
+        "line_total": "2455.32"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0067",
+    "vendor_code": "VND-1006",
+    "vendor_name": "Silverline Packaging Group",
+    "currency": "USD",
+    "expected_tax_rate": "0.075",
+    "subtotal": "554.69",
+    "tax": "41.60",
+    "total": "596.29",
+    "status": "OPEN",
+    "issue_date": "2026-03-03",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Industrial LED High-Bay Fixture 150W",
+        "quantity": "3",
+        "unit_price": "126.93",
+        "line_total": "380.79"
+      },
+      {
+        "description": "Automated Barcode Thermal Label Roll",
+        "quantity": "10",
+        "unit_price": "17.39",
+        "line_total": "173.90"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0068",
+    "vendor_code": "VND-1023",
+    "vendor_name": "Harborview Data Cabling LLC",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "17358.78",
+    "tax": "1388.70",
+    "total": "18747.48",
+    "status": "OPEN",
+    "issue_date": "2026-01-06",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Flame-Resistant Protective Apron Set",
+        "quantity": "6",
+        "unit_price": "72.94",
+        "line_total": "437.64"
+      },
+      {
+        "description": "Modular DIN-Rail Power Supply 480W",
+        "quantity": "6",
+        "unit_price": "215.08",
+        "line_total": "1290.48"
+      },
+      {
+        "description": "Pneumatic Solenoid Control Valve 24V",
+        "quantity": "12",
+        "unit_price": "151.00",
+        "line_total": "1812.00"
+      },
+      {
+        "description": "Shielded Cat6A Bulk Patch Cable 100m",
+        "quantity": "1",
+        "unit_price": "107.94",
+        "line_total": "107.94"
+      },
+      {
+        "description": "Enterprise Cloud Telemetry License (Annual)",
+        "quantity": "8",
+        "unit_price": "1713.84",
+        "line_total": "13710.72"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0069",
+    "vendor_code": "VND-1004",
+    "vendor_name": "Summit Cloud Analytics Corp.",
+    "currency": "USD",
+    "expected_tax_rate": "0.06",
+    "subtotal": "9246.72",
+    "tax": "554.80",
+    "total": "9801.52",
+    "status": "OPEN",
+    "issue_date": "2026-02-16",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Pneumatic Solenoid Control Valve 24V",
+        "quantity": "6",
+        "unit_price": "209.57",
+        "line_total": "1257.42"
+      },
+      {
+        "description": "Cleanroom Calibration Verification Service",
+        "quantity": "10",
+        "unit_price": "588.85",
+        "line_total": "5888.50"
+      },
+      {
+        "description": "Corrugated Shipping Cartons Heavy Duty (Pack 50)",
+        "quantity": "5",
+        "unit_price": "80.59",
+        "line_total": "402.95"
+      },
+      {
+        "description": "Managed Container Backup Storage Tier",
+        "quantity": "9",
+        "unit_price": "188.65",
+        "line_total": "1697.85"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0070",
+    "vendor_code": "VND-1010",
+    "vendor_name": "Meadowlark Print & Media Inc.",
+    "currency": "USD",
+    "expected_tax_rate": "0.07",
+    "subtotal": "4689.33",
+    "tax": "328.25",
+    "total": "5017.58",
+    "status": "OPEN",
+    "issue_date": "2026-03-08",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Acoustic Dampening Enclosure Panel",
+        "quantity": "6",
+        "unit_price": "193.55",
+        "line_total": "1161.30"
+      },
+      {
+        "description": "Pneumatic Solenoid Control Valve 24V",
+        "quantity": "9",
+        "unit_price": "92.44",
+        "line_total": "831.96"
+      },
+      {
+        "description": "Optical Fiber Transceiver SFP+ 10G",
+        "quantity": "10",
+        "unit_price": "55.03",
+        "line_total": "550.30"
+      },
+      {
+        "description": "Lithium Backup Battery Cartridge Pack",
+        "quantity": "11",
+        "unit_price": "195.07",
+        "line_total": "2145.77"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0071",
+    "vendor_code": "VND-1001",
+    "vendor_name": "Northstar Industrial Supply Co.",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "9163.75",
+    "tax": "733.10",
+    "total": "9896.85",
+    "status": "OPEN",
+    "issue_date": "2026-01-31",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Rackmount Uninterruptible Power Supply 2U",
+        "quantity": "7",
+        "unit_price": "1133.81",
+        "line_total": "7936.67"
+      },
+      {
+        "description": "Encrypted Hardware Security Key (5-Pack)",
+        "quantity": "4",
+        "unit_price": "306.77",
+        "line_total": "1227.08"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0072",
+    "vendor_code": "VND-1011",
+    "vendor_name": "Ironbridge Safety Equipment",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "7045.58",
+    "tax": "563.65",
+    "total": "7609.23",
+    "status": "OPEN",
+    "issue_date": "2026-03-13",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Lithium Backup Battery Cartridge Pack",
+        "quantity": "2",
+        "unit_price": "289.26",
+        "line_total": "578.52"
+      },
+      {
+        "description": "Pneumatic Solenoid Control Valve 24V",
+        "quantity": "3",
+        "unit_price": "160.37",
+        "line_total": "481.11"
+      },
+      {
+        "description": "Precision Digital Torque Wrench 3/8-in",
+        "quantity": "8",
+        "unit_price": "177.97",
+        "line_total": "1423.76"
+      },
+      {
+        "description": "Cleanroom Calibration Verification Service",
+        "quantity": "9",
+        "unit_price": "506.91",
+        "line_total": "4562.19"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0073",
+    "vendor_code": "VND-1004",
+    "vendor_name": "Summit Cloud Analytics Corp.",
+    "currency": "USD",
+    "expected_tax_rate": "0.06",
+    "subtotal": "10838.97",
+    "tax": "650.34",
+    "total": "11489.31",
+    "status": "OPEN",
+    "issue_date": "2026-02-23",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "High-Efficiency Thermal Exchange Module",
+        "quantity": "12",
+        "unit_price": "324.57",
+        "line_total": "3894.84"
+      },
+      {
+        "description": "Encrypted Hardware Security Key (5-Pack)",
+        "quantity": "11",
+        "unit_price": "312.03",
+        "line_total": "3432.33"
+      },
+      {
+        "description": "Waterproof NEMA-4X Junction Enclosure",
+        "quantity": "3",
+        "unit_price": "80.54",
+        "line_total": "241.62"
+      },
+      {
+        "description": "Lithium Backup Battery Cartridge Pack",
+        "quantity": "11",
+        "unit_price": "233.16",
+        "line_total": "2564.76"
+      },
+      {
+        "description": "Optical Fiber Transceiver SFP+ 10G",
+        "quantity": "9",
+        "unit_price": "78.38",
+        "line_total": "705.42"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0074",
+    "vendor_code": "VND-1020",
+    "vendor_name": "Sunbelt Thermal Systems Corp.",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "9792.55",
+    "tax": "783.40",
+    "total": "10575.95",
+    "status": "OPEN",
+    "issue_date": "2026-03-18",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "High-Efficiency Thermal Exchange Module",
+        "quantity": "9",
+        "unit_price": "687.14",
+        "line_total": "6184.26"
+      },
+      {
+        "description": "Flame-Resistant Protective Apron Set",
+        "quantity": "1",
+        "unit_price": "82.26",
+        "line_total": "82.26"
+      },
+      {
+        "description": "Precision Digital Torque Wrench 3/8-in",
+        "quantity": "12",
+        "unit_price": "289.09",
+        "line_total": "3469.08"
+      },
+      {
+        "description": "Corrugated Shipping Cartons Heavy Duty (Pack 50)",
+        "quantity": "1",
+        "unit_price": "56.95",
+        "line_total": "56.95"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0075",
+    "vendor_code": "VND-1001",
+    "vendor_name": "Northstar Industrial Supply Co.",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "3781.63",
+    "tax": "302.53",
+    "total": "4084.16",
+    "status": "OPEN",
+    "issue_date": "2026-01-08",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "High-Efficiency Thermal Exchange Module",
+        "quantity": "3",
+        "unit_price": "457.09",
+        "line_total": "1371.27"
+      },
+      {
+        "description": "Laser Alignment Maintenance Diagnostic",
+        "quantity": "3",
+        "unit_price": "406.35",
+        "line_total": "1219.05"
+      },
+      {
+        "description": "Enterprise Cloud Telemetry License (Annual)",
+        "quantity": "1",
+        "unit_price": "634.27",
+        "line_total": "634.27"
+      },
+      {
+        "description": "Ergonomic Anti-Static Workstation Mat",
+        "quantity": "11",
+        "unit_price": "50.64",
+        "line_total": "557.04"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0076",
+    "vendor_code": "VND-1008",
+    "vendor_name": "Cascade Hardware & Fasteners",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "2933.78",
+    "tax": "234.70",
+    "total": "3168.48",
+    "status": "OPEN",
+    "issue_date": "2026-02-13",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Shielded Cat6A Bulk Patch Cable 100m",
+        "quantity": "8",
+        "unit_price": "146.41",
+        "line_total": "1171.28"
+      },
+      {
+        "description": "Automated Barcode Thermal Label Roll",
+        "quantity": "9",
+        "unit_price": "17.60",
+        "line_total": "158.40"
+      },
+      {
+        "description": "Stainless Steel Flange Kit 40mm",
+        "quantity": "3",
+        "unit_price": "45.96",
+        "line_total": "137.88"
+      },
+      {
+        "description": "Encrypted Hardware Security Key (5-Pack)",
+        "quantity": "7",
+        "unit_price": "209.46",
+        "line_total": "1466.22"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0077",
+    "vendor_code": "VND-1008",
+    "vendor_name": "Cascade Hardware & Fasteners",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "19851.51",
+    "tax": "1588.12",
+    "total": "21439.63",
+    "status": "OPEN",
+    "issue_date": "2026-02-25",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Enterprise Cloud Telemetry License (Annual)",
+        "quantity": "11",
+        "unit_price": "1692.95",
+        "line_total": "18622.45"
+      },
+      {
+        "description": "Modular DIN-Rail Power Supply 480W",
+        "quantity": "7",
+        "unit_price": "175.58",
+        "line_total": "1229.06"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0078",
+    "vendor_code": "VND-1008",
+    "vendor_name": "Cascade Hardware & Fasteners",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "9177.93",
+    "tax": "734.23",
+    "total": "9912.16",
+    "status": "OPEN",
+    "issue_date": "2026-01-20",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Industrial LED High-Bay Fixture 150W",
+        "quantity": "9",
+        "unit_price": "164.15",
+        "line_total": "1477.35"
+      },
+      {
+        "description": "Managed Container Backup Storage Tier",
+        "quantity": "12",
+        "unit_price": "448.78",
+        "line_total": "5385.36"
+      },
+      {
+        "description": "Modular DIN-Rail Power Supply 480W",
+        "quantity": "6",
+        "unit_price": "302.49",
+        "line_total": "1814.94"
+      },
+      {
+        "description": "Industrial Pressure Sensor Assembly",
+        "quantity": "2",
+        "unit_price": "155.49",
+        "line_total": "310.98"
+      },
+      {
+        "description": "Stainless Steel Flange Kit 40mm",
+        "quantity": "5",
+        "unit_price": "37.86",
+        "line_total": "189.30"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0079",
+    "vendor_code": "VND-1017",
+    "vendor_name": "Highland Sensors & Controls UK",
+    "currency": "GBP",
+    "expected_tax_rate": "0.20",
+    "subtotal": "12645.36",
+    "tax": "2529.07",
+    "total": "15174.43",
+    "status": "OPEN",
+    "issue_date": "2026-01-13",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Pneumatic Solenoid Control Valve 24V",
+        "quantity": "10",
+        "unit_price": "178.68",
+        "line_total": "1786.80"
+      },
+      {
+        "description": "Waterproof NEMA-4X Junction Enclosure",
+        "quantity": "9",
+        "unit_price": "84.00",
+        "line_total": "756.00"
+      },
+      {
+        "description": "Lithium Backup Battery Cartridge Pack",
+        "quantity": "9",
+        "unit_price": "256.75",
+        "line_total": "2310.75"
+      },
+      {
+        "description": "Enterprise Cloud Telemetry License (Annual)",
+        "quantity": "5",
+        "unit_price": "1376.89",
+        "line_total": "6884.45"
+      },
+      {
+        "description": "Safety Lockout Tagout Compliance Kit",
+        "quantity": "8",
+        "unit_price": "113.42",
+        "line_total": "907.36"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0080",
+    "vendor_code": "VND-1011",
+    "vendor_name": "Ironbridge Safety Equipment",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "715.08",
+    "tax": "57.21",
+    "total": "772.29",
+    "status": "OPEN",
+    "issue_date": "2026-02-11",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Shielded Cat6A Bulk Patch Cable 100m",
+        "quantity": "1",
+        "unit_price": "138.53",
+        "line_total": "138.53"
+      },
+      {
+        "description": "Automated Barcode Thermal Label Roll",
+        "quantity": "10",
+        "unit_price": "37.72",
+        "line_total": "377.20"
+      },
+      {
+        "description": "Safety Lockout Tagout Compliance Kit",
+        "quantity": "3",
+        "unit_price": "66.45",
+        "line_total": "199.35"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0081",
+    "vendor_code": "VND-1007",
+    "vendor_name": "Oakridge Facility Services LLC",
+    "currency": "USD",
+    "expected_tax_rate": "0.065",
+    "subtotal": "761.55",
+    "tax": "49.50",
+    "total": "811.05",
+    "status": "OPEN",
+    "issue_date": "2026-02-02",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Pneumatic Solenoid Control Valve 24V",
+        "quantity": "3",
+        "unit_price": "148.87",
+        "line_total": "446.61"
+      },
+      {
+        "description": "Industrial LED High-Bay Fixture 150W",
+        "quantity": "3",
+        "unit_price": "104.98",
+        "line_total": "314.94"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0082",
+    "vendor_code": "VND-1013",
+    "vendor_name": "Alpine Automation GmbH (Fictional)",
+    "currency": "EUR",
+    "expected_tax_rate": "0.19",
+    "subtotal": "2595.44",
+    "tax": "493.13",
+    "total": "3088.57",
+    "status": "OPEN",
+    "issue_date": "2026-01-16",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Ergonomic Anti-Static Workstation Mat",
+        "quantity": "10",
+        "unit_price": "76.32",
+        "line_total": "763.20"
+      },
+      {
+        "description": "Shielded Cat6A Bulk Patch Cable 100m",
+        "quantity": "3",
+        "unit_price": "97.00",
+        "line_total": "291.00"
+      },
+      {
+        "description": "Waterproof NEMA-4X Junction Enclosure",
+        "quantity": "12",
+        "unit_price": "73.74",
+        "line_total": "884.88"
+      },
+      {
+        "description": "Managed Container Backup Storage Tier",
+        "quantity": "2",
+        "unit_price": "272.60",
+        "line_total": "545.20"
+      },
+      {
+        "description": "Automated Barcode Thermal Label Roll",
+        "quantity": "4",
+        "unit_price": "27.79",
+        "line_total": "111.16"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0083",
+    "vendor_code": "VND-1024",
+    "vendor_name": "Bayside Calibration Labs Inc.",
+    "currency": "USD",
+    "expected_tax_rate": "0.07",
+    "subtotal": "6980.28",
+    "tax": "488.62",
+    "total": "7468.90",
+    "status": "OPEN",
+    "issue_date": "2026-01-08",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Industrial LED High-Bay Fixture 150W",
+        "quantity": "10",
+        "unit_price": "154.55",
+        "line_total": "1545.50"
+      },
+      {
+        "description": "Stainless Steel Flange Kit 40mm",
+        "quantity": "5",
+        "unit_price": "84.86",
+        "line_total": "424.30"
+      },
+      {
+        "description": "Managed Container Backup Storage Tier",
+        "quantity": "12",
+        "unit_price": "417.54",
+        "line_total": "5010.48"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0084",
+    "vendor_code": "VND-1006",
+    "vendor_name": "Silverline Packaging Group",
+    "currency": "USD",
+    "expected_tax_rate": "0.075",
+    "subtotal": "8036.91",
+    "tax": "602.77",
+    "total": "8639.68",
+    "status": "OPEN",
+    "issue_date": "2026-01-25",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Precision CNC Machined Aluminum Bracket",
+        "quantity": "3",
+        "unit_price": "62.08",
+        "line_total": "186.24"
+      },
+      {
+        "description": "Managed Container Backup Storage Tier",
+        "quantity": "6",
+        "unit_price": "425.50",
+        "line_total": "2553.00"
+      },
+      {
+        "description": "Quarterly HVAC Preventive Inspection",
+        "quantity": "7",
+        "unit_price": "756.81",
+        "line_total": "5297.67"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0085",
+    "vendor_code": "VND-1023",
+    "vendor_name": "Harborview Data Cabling LLC",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "2531.77",
+    "tax": "202.54",
+    "total": "2734.31",
+    "status": "OPEN",
+    "issue_date": "2026-01-14",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Corrugated Shipping Cartons Heavy Duty (Pack 50)",
+        "quantity": "6",
+        "unit_price": "98.35",
+        "line_total": "590.10"
+      },
+      {
+        "description": "Lithium Backup Battery Cartridge Pack",
+        "quantity": "7",
+        "unit_price": "162.44",
+        "line_total": "1137.08"
+      },
+      {
+        "description": "Precision CNC Machined Aluminum Bracket",
+        "quantity": "1",
+        "unit_price": "43.21",
+        "line_total": "43.21"
+      },
+      {
+        "description": "High-Efficiency Thermal Exchange Module",
+        "quantity": "1",
+        "unit_price": "761.38",
+        "line_total": "761.38"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0086",
+    "vendor_code": "VND-1022",
+    "vendor_name": "PrairieWind Fleet Maintenance",
+    "currency": "USD",
+    "expected_tax_rate": "0.065",
+    "subtotal": "2659.92",
+    "tax": "172.89",
+    "total": "2832.81",
+    "status": "OPEN",
+    "issue_date": "2026-02-07",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Automated Barcode Thermal Label Roll",
+        "quantity": "9",
+        "unit_price": "17.97",
+        "line_total": "161.73"
+      },
+      {
+        "description": "Safety Lockout Tagout Compliance Kit",
+        "quantity": "6",
+        "unit_price": "83.62",
+        "line_total": "501.72"
+      },
+      {
+        "description": "Waterproof NEMA-4X Junction Enclosure",
+        "quantity": "3",
+        "unit_price": "123.93",
+        "line_total": "371.79"
+      },
+      {
+        "description": "Precision CNC Machined Aluminum Bracket",
+        "quantity": "10",
+        "unit_price": "38.78",
+        "line_total": "387.80"
+      },
+      {
+        "description": "Shielded Cat6A Bulk Patch Cable 100m",
+        "quantity": "8",
+        "unit_price": "154.61",
+        "line_total": "1236.88"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0087",
+    "vendor_code": "VND-1001",
+    "vendor_name": "Northstar Industrial Supply Co.",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "2287.23",
+    "tax": "182.98",
+    "total": "2470.21",
+    "status": "OPEN",
+    "issue_date": "2026-01-15",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Acoustic Dampening Enclosure Panel",
+        "quantity": "1",
+        "unit_price": "82.98",
+        "line_total": "82.98"
+      },
+      {
+        "description": "Stainless Steel Flange Kit 40mm",
+        "quantity": "3",
+        "unit_price": "87.71",
+        "line_total": "263.13"
+      },
+      {
+        "description": "Precision Digital Torque Wrench 3/8-in",
+        "quantity": "6",
+        "unit_price": "323.52",
+        "line_total": "1941.12"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0088",
+    "vendor_code": "VND-1024",
+    "vendor_name": "Bayside Calibration Labs Inc.",
+    "currency": "USD",
+    "expected_tax_rate": "0.07",
+    "subtotal": "15518.54",
+    "tax": "1086.30",
+    "total": "16604.84",
+    "status": "OPEN",
+    "issue_date": "2026-01-28",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Rackmount Uninterruptible Power Supply 2U",
+        "quantity": "7",
+        "unit_price": "596.36",
+        "line_total": "4174.52"
+      },
+      {
+        "description": "Pneumatic Solenoid Control Valve 24V",
+        "quantity": "4",
+        "unit_price": "185.57",
+        "line_total": "742.28"
+      },
+      {
+        "description": "Acoustic Dampening Enclosure Panel",
+        "quantity": "1",
+        "unit_price": "148.84",
+        "line_total": "148.84"
+      },
+      {
+        "description": "High-Efficiency Thermal Exchange Module",
+        "quantity": "12",
+        "unit_price": "573.47",
+        "line_total": "6881.64"
+      },
+      {
+        "description": "Precision Digital Torque Wrench 3/8-in",
+        "quantity": "11",
+        "unit_price": "324.66",
+        "line_total": "3571.26"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0089",
+    "vendor_code": "VND-1019",
+    "vendor_name": "GreatLakes Robotics Parts Ltd.",
+    "currency": "CAD",
+    "expected_tax_rate": "0.13",
+    "subtotal": "7954.38",
+    "tax": "1034.07",
+    "total": "8988.45",
+    "status": "OPEN",
+    "issue_date": "2026-03-06",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Corrugated Shipping Cartons Heavy Duty (Pack 50)",
+        "quantity": "4",
+        "unit_price": "111.19",
+        "line_total": "444.76"
+      },
+      {
+        "description": "Precision CNC Machined Aluminum Bracket",
+        "quantity": "1",
+        "unit_price": "43.98",
+        "line_total": "43.98"
+      },
+      {
+        "description": "Rackmount Uninterruptible Power Supply 2U",
+        "quantity": "7",
+        "unit_price": "697.77",
+        "line_total": "4884.39"
+      },
+      {
+        "description": "Laser Alignment Maintenance Diagnostic",
+        "quantity": "7",
+        "unit_price": "368.75",
+        "line_total": "2581.25"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0090",
+    "vendor_code": "VND-1016",
+    "vendor_name": "Thames Valley IT Consulting Ltd.",
+    "currency": "GBP",
+    "expected_tax_rate": "0.20",
+    "subtotal": "6830.63",
+    "tax": "1366.13",
+    "total": "8196.76",
+    "status": "OPEN",
+    "issue_date": "2026-02-04",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Ergonomic Anti-Static Workstation Mat",
+        "quantity": "7",
+        "unit_price": "75.85",
+        "line_total": "530.95"
+      },
+      {
+        "description": "Encrypted Hardware Security Key (5-Pack)",
+        "quantity": "1",
+        "unit_price": "320.00",
+        "line_total": "320.00"
+      },
+      {
+        "description": "Industrial Pressure Sensor Assembly",
+        "quantity": "11",
+        "unit_price": "400.60",
+        "line_total": "4406.60"
+      },
+      {
+        "description": "Waterproof NEMA-4X Junction Enclosure",
+        "quantity": "12",
+        "unit_price": "131.09",
+        "line_total": "1573.08"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0091",
+    "vendor_code": "VND-1012",
+    "vendor_name": "Clearwater Laboratory Supplies",
+    "currency": "USD",
+    "expected_tax_rate": "0.0725",
+    "subtotal": "5077.20",
+    "tax": "368.10",
+    "total": "5445.30",
+    "status": "OPEN",
+    "issue_date": "2026-01-24",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Precision Digital Torque Wrench 3/8-in",
+        "quantity": "9",
+        "unit_price": "272.38",
+        "line_total": "2451.42"
+      },
+      {
+        "description": "Modular DIN-Rail Power Supply 480W",
+        "quantity": "9",
+        "unit_price": "198.76",
+        "line_total": "1788.84"
+      },
+      {
+        "description": "Quarterly HVAC Preventive Inspection",
+        "quantity": "2",
+        "unit_price": "418.47",
+        "line_total": "836.94"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0092",
+    "vendor_code": "VND-1012",
+    "vendor_name": "Clearwater Laboratory Supplies",
+    "currency": "USD",
+    "expected_tax_rate": "0.0725",
+    "subtotal": "2524.39",
+    "tax": "183.02",
+    "total": "2707.41",
+    "status": "OPEN",
+    "issue_date": "2026-01-29",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "High-Efficiency Thermal Exchange Module",
+        "quantity": "1",
+        "unit_price": "839.23",
+        "line_total": "839.23"
+      },
+      {
+        "description": "Commercial Freight Pallet Consolidation",
+        "quantity": "2",
+        "unit_price": "267.87",
+        "line_total": "535.74"
+      },
+      {
+        "description": "Waterproof NEMA-4X Junction Enclosure",
+        "quantity": "2",
+        "unit_price": "61.98",
+        "line_total": "123.96"
+      },
+      {
+        "description": "Safety Lockout Tagout Compliance Kit",
+        "quantity": "6",
+        "unit_price": "115.72",
+        "line_total": "694.32"
+      },
+      {
+        "description": "Corrugated Shipping Cartons Heavy Duty (Pack 50)",
+        "quantity": "3",
+        "unit_price": "110.38",
+        "line_total": "331.14"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0093",
+    "vendor_code": "VND-1021",
+    "vendor_name": "Copperfield Electrical Supply",
+    "currency": "USD",
+    "expected_tax_rate": "0.075",
+    "subtotal": "6538.55",
+    "tax": "490.39",
+    "total": "7028.94",
+    "status": "OPEN",
+    "issue_date": "2026-03-08",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Industrial Pressure Sensor Assembly",
+        "quantity": "11",
+        "unit_price": "416.48",
+        "line_total": "4581.28"
+      },
+      {
+        "description": "Industrial LED High-Bay Fixture 150W",
+        "quantity": "9",
+        "unit_price": "125.76",
+        "line_total": "1131.84"
+      },
+      {
+        "description": "Corrugated Shipping Cartons Heavy Duty (Pack 50)",
+        "quantity": "6",
+        "unit_price": "83.44",
+        "line_total": "500.64"
+      },
+      {
+        "description": "Encrypted Hardware Security Key (5-Pack)",
+        "quantity": "1",
+        "unit_price": "324.79",
+        "line_total": "324.79"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0094",
+    "vendor_code": "VND-1013",
+    "vendor_name": "Alpine Automation GmbH (Fictional)",
+    "currency": "EUR",
+    "expected_tax_rate": "0.19",
+    "subtotal": "7635.85",
+    "tax": "1450.81",
+    "total": "9086.66",
+    "status": "OPEN",
+    "issue_date": "2026-03-08",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Stainless Steel Flange Kit 40mm",
+        "quantity": "1",
+        "unit_price": "65.64",
+        "line_total": "65.64"
+      },
+      {
+        "description": "High-Efficiency Thermal Exchange Module",
+        "quantity": "7",
+        "unit_price": "425.09",
+        "line_total": "2975.63"
+      },
+      {
+        "description": "Pneumatic Solenoid Control Valve 24V",
+        "quantity": "7",
+        "unit_price": "145.99",
+        "line_total": "1021.93"
+      },
+      {
+        "description": "Heavy-Duty Hydraulic Hose Coupling",
+        "quantity": "5",
+        "unit_price": "54.09",
+        "line_total": "270.45"
+      },
+      {
+        "description": "Encrypted Hardware Security Key (5-Pack)",
+        "quantity": "11",
+        "unit_price": "300.20",
+        "line_total": "3302.20"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0095",
+    "vendor_code": "VND-1008",
+    "vendor_name": "Cascade Hardware & Fasteners",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "3661.14",
+    "tax": "292.89",
+    "total": "3954.03",
+    "status": "OPEN",
+    "issue_date": "2026-02-25",
+    "split_scope": "dev",
+    "line_items": [
+      {
+        "description": "Laser Alignment Maintenance Diagnostic",
+        "quantity": "6",
+        "unit_price": "583.57",
+        "line_total": "3501.42"
+      },
+      {
+        "description": "Heavy-Duty Hydraulic Hose Coupling",
+        "quantity": "1",
+        "unit_price": "34.82",
+        "line_total": "34.82"
+      },
+      {
+        "description": "Flame-Resistant Protective Apron Set",
+        "quantity": "2",
+        "unit_price": "62.45",
+        "line_total": "124.90"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0096",
+    "vendor_code": "VND-1011",
+    "vendor_name": "Ironbridge Safety Equipment",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "15405.97",
+    "tax": "1232.48",
+    "total": "16638.45",
+    "status": "OPEN",
+    "issue_date": "2026-01-19",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Cleanroom Calibration Verification Service",
+        "quantity": "11",
+        "unit_price": "238.72",
+        "line_total": "2625.92"
+      },
+      {
+        "description": "Rackmount Uninterruptible Power Supply 2U",
+        "quantity": "9",
+        "unit_price": "762.20",
+        "line_total": "6859.80"
+      },
+      {
+        "description": "Lithium Backup Battery Cartridge Pack",
+        "quantity": "3",
+        "unit_price": "172.32",
+        "line_total": "516.96"
+      },
+      {
+        "description": "Laboratory Borosilicate Glassware Assortment",
+        "quantity": "11",
+        "unit_price": "105.19",
+        "line_total": "1157.09"
+      },
+      {
+        "description": "Commercial Freight Pallet Consolidation",
+        "quantity": "9",
+        "unit_price": "471.80",
+        "line_total": "4246.20"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0097",
+    "vendor_code": "VND-1020",
+    "vendor_name": "Sunbelt Thermal Systems Corp.",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "2896.09",
+    "tax": "231.69",
+    "total": "3127.78",
+    "status": "OPEN",
+    "issue_date": "2026-03-09",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Precision CNC Machined Aluminum Bracket",
+        "quantity": "4",
+        "unit_price": "30.22",
+        "line_total": "120.88"
+      },
+      {
+        "description": "Waterproof NEMA-4X Junction Enclosure",
+        "quantity": "4",
+        "unit_price": "90.25",
+        "line_total": "361.00"
+      },
+      {
+        "description": "Encrypted Hardware Security Key (5-Pack)",
+        "quantity": "5",
+        "unit_price": "285.07",
+        "line_total": "1425.35"
+      },
+      {
+        "description": "Optical Fiber Transceiver SFP+ 10G",
+        "quantity": "5",
+        "unit_price": "115.06",
+        "line_total": "575.30"
+      },
+      {
+        "description": "Pneumatic Solenoid Control Valve 24V",
+        "quantity": "2",
+        "unit_price": "206.78",
+        "line_total": "413.56"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0098",
+    "vendor_code": "VND-1013",
+    "vendor_name": "Alpine Automation GmbH (Fictional)",
+    "currency": "EUR",
+    "expected_tax_rate": "0.19",
+    "subtotal": "5216.17",
+    "tax": "991.07",
+    "total": "6207.24",
+    "status": "OPEN",
+    "issue_date": "2026-02-03",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Pneumatic Solenoid Control Valve 24V",
+        "quantity": "1",
+        "unit_price": "218.69",
+        "line_total": "218.69"
+      },
+      {
+        "description": "Industrial Pressure Sensor Assembly",
+        "quantity": "6",
+        "unit_price": "271.30",
+        "line_total": "1627.80"
+      },
+      {
+        "description": "Precision Digital Torque Wrench 3/8-in",
+        "quantity": "8",
+        "unit_price": "216.78",
+        "line_total": "1734.24"
+      },
+      {
+        "description": "Lithium Backup Battery Cartridge Pack",
+        "quantity": "8",
+        "unit_price": "204.43",
+        "line_total": "1635.44"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0099",
+    "vendor_code": "VND-1020",
+    "vendor_name": "Sunbelt Thermal Systems Corp.",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "3633.58",
+    "tax": "290.69",
+    "total": "3924.27",
+    "status": "OPEN",
+    "issue_date": "2026-01-23",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Industrial LED High-Bay Fixture 150W",
+        "quantity": "1",
+        "unit_price": "177.46",
+        "line_total": "177.46"
+      },
+      {
+        "description": "Industrial Pressure Sensor Assembly",
+        "quantity": "12",
+        "unit_price": "288.01",
+        "line_total": "3456.12"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0100",
+    "vendor_code": "VND-1022",
+    "vendor_name": "PrairieWind Fleet Maintenance",
+    "currency": "USD",
+    "expected_tax_rate": "0.065",
+    "subtotal": "4474.57",
+    "tax": "290.85",
+    "total": "4765.42",
+    "status": "OPEN",
+    "issue_date": "2026-03-11",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Commercial Freight Pallet Consolidation",
+        "quantity": "7",
+        "unit_price": "282.85",
+        "line_total": "1979.95"
+      },
+      {
+        "description": "Encrypted Hardware Security Key (5-Pack)",
+        "quantity": "11",
+        "unit_price": "214.86",
+        "line_total": "2363.46"
+      },
+      {
+        "description": "Precision CNC Machined Aluminum Bracket",
+        "quantity": "2",
+        "unit_price": "65.58",
+        "line_total": "131.16"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0101",
+    "vendor_code": "VND-1029",
+    "vendor_name": "Laurentian Materials Supply Inc.",
+    "currency": "CAD",
+    "expected_tax_rate": "0.13",
+    "subtotal": "2310.02",
+    "tax": "300.30",
+    "total": "2610.32",
+    "status": "OPEN",
+    "issue_date": "2026-02-24",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Lithium Backup Battery Cartridge Pack",
+        "quantity": "7",
+        "unit_price": "166.61",
+        "line_total": "1166.27"
+      },
+      {
+        "description": "Pneumatic Solenoid Control Valve 24V",
+        "quantity": "11",
+        "unit_price": "76.95",
+        "line_total": "846.45"
+      },
+      {
+        "description": "Corrugated Shipping Cartons Heavy Duty (Pack 50)",
+        "quantity": "3",
+        "unit_price": "99.10",
+        "line_total": "297.30"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0102",
+    "vendor_code": "VND-1020",
+    "vendor_name": "Sunbelt Thermal Systems Corp.",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "4719.98",
+    "tax": "377.60",
+    "total": "5097.58",
+    "status": "OPEN",
+    "issue_date": "2026-03-20",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Commercial Freight Pallet Consolidation",
+        "quantity": "7",
+        "unit_price": "469.16",
+        "line_total": "3284.12"
+      },
+      {
+        "description": "Stainless Steel Flange Kit 40mm",
+        "quantity": "2",
+        "unit_price": "81.06",
+        "line_total": "162.12"
+      },
+      {
+        "description": "Shielded Cat6A Bulk Patch Cable 100m",
+        "quantity": "2",
+        "unit_price": "107.11",
+        "line_total": "214.22"
+      },
+      {
+        "description": "Optical Fiber Transceiver SFP+ 10G",
+        "quantity": "11",
+        "unit_price": "96.32",
+        "line_total": "1059.52"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0103",
+    "vendor_code": "VND-1025",
+    "vendor_name": "Vanguard Telemetry Instruments",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "8519.16",
+    "tax": "681.53",
+    "total": "9200.69",
+    "status": "OPEN",
+    "issue_date": "2026-01-29",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Lithium Backup Battery Cartridge Pack",
+        "quantity": "2",
+        "unit_price": "254.82",
+        "line_total": "509.64"
+      },
+      {
+        "description": "Enterprise Cloud Telemetry License (Annual)",
+        "quantity": "2",
+        "unit_price": "1689.82",
+        "line_total": "3379.64"
+      },
+      {
+        "description": "Cleanroom Calibration Verification Service",
+        "quantity": "4",
+        "unit_price": "235.51",
+        "line_total": "942.04"
+      },
+      {
+        "description": "Industrial Pressure Sensor Assembly",
+        "quantity": "9",
+        "unit_price": "409.76",
+        "line_total": "3687.84"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0104",
+    "vendor_code": "VND-1017",
+    "vendor_name": "Highland Sensors & Controls UK",
+    "currency": "GBP",
+    "expected_tax_rate": "0.20",
+    "subtotal": "10467.21",
+    "tax": "2093.44",
+    "total": "12560.65",
+    "status": "OPEN",
+    "issue_date": "2026-03-09",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Quarterly HVAC Preventive Inspection",
+        "quantity": "12",
+        "unit_price": "721.35",
+        "line_total": "8656.20"
+      },
+      {
+        "description": "Heavy-Duty Hydraulic Hose Coupling",
+        "quantity": "9",
+        "unit_price": "51.25",
+        "line_total": "461.25"
+      },
+      {
+        "description": "Corrugated Shipping Cartons Heavy Duty (Pack 50)",
+        "quantity": "6",
+        "unit_price": "88.71",
+        "line_total": "532.26"
+      },
+      {
+        "description": "Acoustic Dampening Enclosure Panel",
+        "quantity": "5",
+        "unit_price": "163.50",
+        "line_total": "817.50"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0105",
+    "vendor_code": "VND-1022",
+    "vendor_name": "PrairieWind Fleet Maintenance",
+    "currency": "USD",
+    "expected_tax_rate": "0.065",
+    "subtotal": "3910.91",
+    "tax": "254.21",
+    "total": "4165.12",
+    "status": "OPEN",
+    "issue_date": "2026-03-05",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Cleanroom Calibration Verification Service",
+        "quantity": "1",
+        "unit_price": "409.36",
+        "line_total": "409.36"
+      },
+      {
+        "description": "Commercial Freight Pallet Consolidation",
+        "quantity": "11",
+        "unit_price": "300.57",
+        "line_total": "3306.27"
+      },
+      {
+        "description": "Precision CNC Machined Aluminum Bracket",
+        "quantity": "1",
+        "unit_price": "47.43",
+        "line_total": "47.43"
+      },
+      {
+        "description": "Automated Barcode Thermal Label Roll",
+        "quantity": "5",
+        "unit_price": "29.57",
+        "line_total": "147.85"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0106",
+    "vendor_code": "VND-1013",
+    "vendor_name": "Alpine Automation GmbH (Fictional)",
+    "currency": "EUR",
+    "expected_tax_rate": "0.19",
+    "subtotal": "1018.77",
+    "tax": "193.57",
+    "total": "1212.34",
+    "status": "OPEN",
+    "issue_date": "2026-01-14",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Stainless Steel Flange Kit 40mm",
+        "quantity": "11",
+        "unit_price": "75.76",
+        "line_total": "833.36"
+      },
+      {
+        "description": "Laboratory Borosilicate Glassware Assortment",
+        "quantity": "1",
+        "unit_price": "185.41",
+        "line_total": "185.41"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0107",
+    "vendor_code": "VND-1025",
+    "vendor_name": "Vanguard Telemetry Instruments",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "5433.50",
+    "tax": "434.68",
+    "total": "5868.18",
+    "status": "OPEN",
+    "issue_date": "2026-02-22",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Optical Fiber Transceiver SFP+ 10G",
+        "quantity": "8",
+        "unit_price": "124.02",
+        "line_total": "992.16"
+      },
+      {
+        "description": "Rackmount Uninterruptible Power Supply 2U",
+        "quantity": "1",
+        "unit_price": "975.17",
+        "line_total": "975.17"
+      },
+      {
+        "description": "Ergonomic Anti-Static Workstation Mat",
+        "quantity": "3",
+        "unit_price": "45.54",
+        "line_total": "136.62"
+      },
+      {
+        "description": "Corrugated Shipping Cartons Heavy Duty (Pack 50)",
+        "quantity": "9",
+        "unit_price": "83.39",
+        "line_total": "750.51"
+      },
+      {
+        "description": "Commercial Freight Pallet Consolidation",
+        "quantity": "12",
+        "unit_price": "214.92",
+        "line_total": "2579.04"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0108",
+    "vendor_code": "VND-1016",
+    "vendor_name": "Thames Valley IT Consulting Ltd.",
+    "currency": "GBP",
+    "expected_tax_rate": "0.20",
+    "subtotal": "6256.76",
+    "tax": "1251.35",
+    "total": "7508.11",
+    "status": "OPEN",
+    "issue_date": "2026-01-14",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Stainless Steel Flange Kit 40mm",
+        "quantity": "12",
+        "unit_price": "55.78",
+        "line_total": "669.36"
+      },
+      {
+        "description": "Encrypted Hardware Security Key (5-Pack)",
+        "quantity": "6",
+        "unit_price": "211.81",
+        "line_total": "1270.86"
+      },
+      {
+        "description": "Lithium Backup Battery Cartridge Pack",
+        "quantity": "1",
+        "unit_price": "138.96",
+        "line_total": "138.96"
+      },
+      {
+        "description": "Commercial Freight Pallet Consolidation",
+        "quantity": "11",
+        "unit_price": "379.78",
+        "line_total": "4177.58"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0109",
+    "vendor_code": "VND-1019",
+    "vendor_name": "GreatLakes Robotics Parts Ltd.",
+    "currency": "CAD",
+    "expected_tax_rate": "0.13",
+    "subtotal": "1778.96",
+    "tax": "231.26",
+    "total": "2010.22",
+    "status": "OPEN",
+    "issue_date": "2026-03-04",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Laboratory Borosilicate Glassware Assortment",
+        "quantity": "9",
+        "unit_price": "134.56",
+        "line_total": "1211.04"
+      },
+      {
+        "description": "Corrugated Shipping Cartons Heavy Duty (Pack 50)",
+        "quantity": "4",
+        "unit_price": "90.05",
+        "line_total": "360.20"
+      },
+      {
+        "description": "Stainless Steel Flange Kit 40mm",
+        "quantity": "6",
+        "unit_price": "34.62",
+        "line_total": "207.72"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0110",
+    "vendor_code": "VND-1024",
+    "vendor_name": "Bayside Calibration Labs Inc.",
+    "currency": "USD",
+    "expected_tax_rate": "0.07",
+    "subtotal": "3777.01",
+    "tax": "264.39",
+    "total": "4041.40",
+    "status": "OPEN",
+    "issue_date": "2026-03-10",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Modular DIN-Rail Power Supply 480W",
+        "quantity": "5",
+        "unit_price": "145.03",
+        "line_total": "725.15"
+      },
+      {
+        "description": "Industrial Pressure Sensor Assembly",
+        "quantity": "9",
+        "unit_price": "254.09",
+        "line_total": "2286.81"
+      },
+      {
+        "description": "Precision CNC Machined Aluminum Bracket",
+        "quantity": "11",
+        "unit_price": "69.55",
+        "line_total": "765.05"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0111",
+    "vendor_code": "VND-1011",
+    "vendor_name": "Ironbridge Safety Equipment",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "13099.30",
+    "tax": "1047.94",
+    "total": "14147.24",
+    "status": "OPEN",
+    "issue_date": "2026-03-08",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Enterprise Cloud Telemetry License (Annual)",
+        "quantity": "1",
+        "unit_price": "1243.74",
+        "line_total": "1243.74"
+      },
+      {
+        "description": "Rackmount Uninterruptible Power Supply 2U",
+        "quantity": "11",
+        "unit_price": "634.01",
+        "line_total": "6974.11"
+      },
+      {
+        "description": "Optical Fiber Transceiver SFP+ 10G",
+        "quantity": "12",
+        "unit_price": "110.54",
+        "line_total": "1326.48"
+      },
+      {
+        "description": "Laboratory Borosilicate Glassware Assortment",
+        "quantity": "5",
+        "unit_price": "242.94",
+        "line_total": "1214.70"
+      },
+      {
+        "description": "Encrypted Hardware Security Key (5-Pack)",
+        "quantity": "9",
+        "unit_price": "260.03",
+        "line_total": "2340.27"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0112",
+    "vendor_code": "VND-1010",
+    "vendor_name": "Meadowlark Print & Media Inc.",
+    "currency": "USD",
+    "expected_tax_rate": "0.07",
+    "subtotal": "1026.44",
+    "tax": "71.85",
+    "total": "1098.29",
+    "status": "OPEN",
+    "issue_date": "2026-03-21",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Laser Alignment Maintenance Diagnostic",
+        "quantity": "1",
+        "unit_price": "364.46",
+        "line_total": "364.46"
+      },
+      {
+        "description": "Corrugated Shipping Cartons Heavy Duty (Pack 50)",
+        "quantity": "3",
+        "unit_price": "103.26",
+        "line_total": "309.78"
+      },
+      {
+        "description": "Flame-Resistant Protective Apron Set",
+        "quantity": "6",
+        "unit_price": "58.70",
+        "line_total": "352.20"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0113",
+    "vendor_code": "VND-1007",
+    "vendor_name": "Oakridge Facility Services LLC",
+    "currency": "USD",
+    "expected_tax_rate": "0.065",
+    "subtotal": "2849.98",
+    "tax": "185.25",
+    "total": "3035.23",
+    "status": "OPEN",
+    "issue_date": "2026-02-16",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Stainless Steel Flange Kit 40mm",
+        "quantity": "6",
+        "unit_price": "43.28",
+        "line_total": "259.68"
+      },
+      {
+        "description": "Waterproof NEMA-4X Junction Enclosure",
+        "quantity": "4",
+        "unit_price": "148.61",
+        "line_total": "594.44"
+      },
+      {
+        "description": "Industrial Pressure Sensor Assembly",
+        "quantity": "2",
+        "unit_price": "221.37",
+        "line_total": "442.74"
+      },
+      {
+        "description": "Industrial LED High-Bay Fixture 150W",
+        "quantity": "8",
+        "unit_price": "194.14",
+        "line_total": "1553.12"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0114",
+    "vendor_code": "VND-1015",
+    "vendor_name": "Rheinland Industrial Tools GmbH",
+    "currency": "EUR",
+    "expected_tax_rate": "0.19",
+    "subtotal": "4318.98",
+    "tax": "820.61",
+    "total": "5139.59",
+    "status": "OPEN",
+    "issue_date": "2026-01-25",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Laboratory Borosilicate Glassware Assortment",
+        "quantity": "10",
+        "unit_price": "139.40",
+        "line_total": "1394.00"
+      },
+      {
+        "description": "Waterproof NEMA-4X Junction Enclosure",
+        "quantity": "6",
+        "unit_price": "124.31",
+        "line_total": "745.86"
+      },
+      {
+        "description": "Flame-Resistant Protective Apron Set",
+        "quantity": "10",
+        "unit_price": "85.20",
+        "line_total": "852.00"
+      },
+      {
+        "description": "Lithium Backup Battery Cartridge Pack",
+        "quantity": "8",
+        "unit_price": "165.89",
+        "line_total": "1327.12"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0115",
+    "vendor_code": "VND-1002",
+    "vendor_name": "Cedarbrook Logistics LLC",
+    "currency": "USD",
+    "expected_tax_rate": "0.07",
+    "subtotal": "3565.85",
+    "tax": "249.61",
+    "total": "3815.46",
+    "status": "OPEN",
+    "issue_date": "2026-02-16",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Precision Digital Torque Wrench 3/8-in",
+        "quantity": "7",
+        "unit_price": "289.15",
+        "line_total": "2024.05"
+      },
+      {
+        "description": "Laser Alignment Maintenance Diagnostic",
+        "quantity": "4",
+        "unit_price": "385.45",
+        "line_total": "1541.80"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0116",
+    "vendor_code": "VND-1027",
+    "vendor_name": "EuroGrid Power Modules GmbH",
+    "currency": "EUR",
+    "expected_tax_rate": "0.19",
+    "subtotal": "813.02",
+    "tax": "154.47",
+    "total": "967.49",
+    "status": "OPEN",
+    "issue_date": "2026-02-07",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Heavy-Duty Hydraulic Hose Coupling",
+        "quantity": "12",
+        "unit_price": "58.46",
+        "line_total": "701.52"
+      },
+      {
+        "description": "Corrugated Shipping Cartons Heavy Duty (Pack 50)",
+        "quantity": "2",
+        "unit_price": "55.75",
+        "line_total": "111.50"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0117",
+    "vendor_code": "VND-1018",
+    "vendor_name": "MapleLeaf Freight Solutions Inc.",
+    "currency": "CAD",
+    "expected_tax_rate": "0.13",
+    "subtotal": "16936.47",
+    "tax": "2201.74",
+    "total": "19138.21",
+    "status": "OPEN",
+    "issue_date": "2026-01-06",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "High-Efficiency Thermal Exchange Module",
+        "quantity": "1",
+        "unit_price": "523.84",
+        "line_total": "523.84"
+      },
+      {
+        "description": "Enterprise Cloud Telemetry License (Annual)",
+        "quantity": "10",
+        "unit_price": "1165.57",
+        "line_total": "11655.70"
+      },
+      {
+        "description": "Laser Alignment Maintenance Diagnostic",
+        "quantity": "11",
+        "unit_price": "311.51",
+        "line_total": "3426.61"
+      },
+      {
+        "description": "Precision CNC Machined Aluminum Bracket",
+        "quantity": "6",
+        "unit_price": "59.31",
+        "line_total": "355.86"
+      },
+      {
+        "description": "Acoustic Dampening Enclosure Panel",
+        "quantity": "6",
+        "unit_price": "162.41",
+        "line_total": "974.46"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0118",
+    "vendor_code": "VND-1006",
+    "vendor_name": "Silverline Packaging Group",
+    "currency": "USD",
+    "expected_tax_rate": "0.075",
+    "subtotal": "1317.72",
+    "tax": "98.83",
+    "total": "1416.55",
+    "status": "OPEN",
+    "issue_date": "2026-03-10",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Lithium Backup Battery Cartridge Pack",
+        "quantity": "8",
+        "unit_price": "146.83",
+        "line_total": "1174.64"
+      },
+      {
+        "description": "Acoustic Dampening Enclosure Panel",
+        "quantity": "1",
+        "unit_price": "143.08",
+        "line_total": "143.08"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0119",
+    "vendor_code": "VND-1019",
+    "vendor_name": "GreatLakes Robotics Parts Ltd.",
+    "currency": "CAD",
+    "expected_tax_rate": "0.13",
+    "subtotal": "12658.84",
+    "tax": "1645.65",
+    "total": "14304.49",
+    "status": "OPEN",
+    "issue_date": "2026-02-22",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Optical Fiber Transceiver SFP+ 10G",
+        "quantity": "10",
+        "unit_price": "105.15",
+        "line_total": "1051.50"
+      },
+      {
+        "description": "Shielded Cat6A Bulk Patch Cable 100m",
+        "quantity": "11",
+        "unit_price": "111.51",
+        "line_total": "1226.61"
+      },
+      {
+        "description": "Laboratory Borosilicate Glassware Assortment",
+        "quantity": "2",
+        "unit_price": "248.55",
+        "line_total": "497.10"
+      },
+      {
+        "description": "High-Efficiency Thermal Exchange Module",
+        "quantity": "7",
+        "unit_price": "836.53",
+        "line_total": "5855.71"
+      },
+      {
+        "description": "Cleanroom Calibration Verification Service",
+        "quantity": "12",
+        "unit_price": "335.66",
+        "line_total": "4027.92"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0120",
+    "vendor_code": "VND-1004",
+    "vendor_name": "Summit Cloud Analytics Corp.",
+    "currency": "USD",
+    "expected_tax_rate": "0.06",
+    "subtotal": "1043.07",
+    "tax": "62.58",
+    "total": "1105.65",
+    "status": "OPEN",
+    "issue_date": "2026-03-10",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Pneumatic Solenoid Control Valve 24V",
+        "quantity": "5",
+        "unit_price": "132.22",
+        "line_total": "661.10"
+      },
+      {
+        "description": "Laboratory Borosilicate Glassware Assortment",
+        "quantity": "2",
+        "unit_price": "122.24",
+        "line_total": "244.48"
+      },
+      {
+        "description": "Optical Fiber Transceiver SFP+ 10G",
+        "quantity": "1",
+        "unit_price": "137.49",
+        "line_total": "137.49"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0121",
+    "vendor_code": "VND-1007",
+    "vendor_name": "Oakridge Facility Services LLC",
+    "currency": "USD",
+    "expected_tax_rate": "0.065",
+    "subtotal": "4493.21",
+    "tax": "292.06",
+    "total": "4785.27",
+    "status": "OPEN",
+    "issue_date": "2026-02-07",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "High-Efficiency Thermal Exchange Module",
+        "quantity": "2",
+        "unit_price": "621.55",
+        "line_total": "1243.10"
+      },
+      {
+        "description": "Precision Digital Torque Wrench 3/8-in",
+        "quantity": "7",
+        "unit_price": "342.12",
+        "line_total": "2394.84"
+      },
+      {
+        "description": "Pneumatic Solenoid Control Valve 24V",
+        "quantity": "9",
+        "unit_price": "95.03",
+        "line_total": "855.27"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0122",
+    "vendor_code": "VND-1017",
+    "vendor_name": "Highland Sensors & Controls UK",
+    "currency": "GBP",
+    "expected_tax_rate": "0.20",
+    "subtotal": "2884.05",
+    "tax": "576.81",
+    "total": "3460.86",
+    "status": "OPEN",
+    "issue_date": "2026-01-08",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Safety Lockout Tagout Compliance Kit",
+        "quantity": "11",
+        "unit_price": "52.20",
+        "line_total": "574.20"
+      },
+      {
+        "description": "Encrypted Hardware Security Key (5-Pack)",
+        "quantity": "9",
+        "unit_price": "256.65",
+        "line_total": "2309.85"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0123",
+    "vendor_code": "VND-1029",
+    "vendor_name": "Laurentian Materials Supply Inc.",
+    "currency": "CAD",
+    "expected_tax_rate": "0.13",
+    "subtotal": "2489.27",
+    "tax": "323.61",
+    "total": "2812.88",
+    "status": "OPEN",
+    "issue_date": "2026-02-08",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Quarterly HVAC Preventive Inspection",
+        "quantity": "3",
+        "unit_price": "449.82",
+        "line_total": "1349.46"
+      },
+      {
+        "description": "Laboratory Borosilicate Glassware Assortment",
+        "quantity": "5",
+        "unit_price": "180.64",
+        "line_total": "903.20"
+      },
+      {
+        "description": "Stainless Steel Flange Kit 40mm",
+        "quantity": "3",
+        "unit_price": "78.87",
+        "line_total": "236.61"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0124",
+    "vendor_code": "VND-1018",
+    "vendor_name": "MapleLeaf Freight Solutions Inc.",
+    "currency": "CAD",
+    "expected_tax_rate": "0.13",
+    "subtotal": "3822.21",
+    "tax": "496.89",
+    "total": "4319.10",
+    "status": "OPEN",
+    "issue_date": "2026-03-16",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Optical Fiber Transceiver SFP+ 10G",
+        "quantity": "11",
+        "unit_price": "119.64",
+        "line_total": "1316.04"
+      },
+      {
+        "description": "Shielded Cat6A Bulk Patch Cable 100m",
+        "quantity": "5",
+        "unit_price": "155.32",
+        "line_total": "776.60"
+      },
+      {
+        "description": "Corrugated Shipping Cartons Heavy Duty (Pack 50)",
+        "quantity": "3",
+        "unit_price": "110.52",
+        "line_total": "331.56"
+      },
+      {
+        "description": "Industrial Pressure Sensor Assembly",
+        "quantity": "2",
+        "unit_price": "336.68",
+        "line_total": "673.36"
+      },
+      {
+        "description": "Acoustic Dampening Enclosure Panel",
+        "quantity": "5",
+        "unit_price": "144.93",
+        "line_total": "724.65"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0125",
+    "vendor_code": "VND-1025",
+    "vendor_name": "Vanguard Telemetry Instruments",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "8740.74",
+    "tax": "699.26",
+    "total": "9440.00",
+    "status": "OPEN",
+    "issue_date": "2026-03-07",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Waterproof NEMA-4X Junction Enclosure",
+        "quantity": "4",
+        "unit_price": "108.23",
+        "line_total": "432.92"
+      },
+      {
+        "description": "Commercial Freight Pallet Consolidation",
+        "quantity": "8",
+        "unit_price": "405.11",
+        "line_total": "3240.88"
+      },
+      {
+        "description": "Ergonomic Anti-Static Workstation Mat",
+        "quantity": "5",
+        "unit_price": "77.16",
+        "line_total": "385.80"
+      },
+      {
+        "description": "Modular DIN-Rail Power Supply 480W",
+        "quantity": "11",
+        "unit_price": "199.94",
+        "line_total": "2199.34"
+      },
+      {
+        "description": "Cleanroom Calibration Verification Service",
+        "quantity": "10",
+        "unit_price": "248.18",
+        "line_total": "2481.80"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0126",
+    "vendor_code": "VND-1026",
+    "vendor_name": "Solstice Packaging Innovations",
+    "currency": "USD",
+    "expected_tax_rate": "0.075",
+    "subtotal": "2343.99",
+    "tax": "175.80",
+    "total": "2519.79",
+    "status": "OPEN",
+    "issue_date": "2026-02-28",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Industrial Pressure Sensor Assembly",
+        "quantity": "3",
+        "unit_price": "251.36",
+        "line_total": "754.08"
+      },
+      {
+        "description": "Enterprise Cloud Telemetry License (Annual)",
+        "quantity": "1",
+        "unit_price": "768.88",
+        "line_total": "768.88"
+      },
+      {
+        "description": "Heavy-Duty Hydraulic Hose Coupling",
+        "quantity": "9",
+        "unit_price": "41.99",
+        "line_total": "377.91"
+      },
+      {
+        "description": "Ergonomic Anti-Static Workstation Mat",
+        "quantity": "8",
+        "unit_price": "55.39",
+        "line_total": "443.12"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0127",
+    "vendor_code": "VND-1026",
+    "vendor_name": "Solstice Packaging Innovations",
+    "currency": "USD",
+    "expected_tax_rate": "0.075",
+    "subtotal": "2215.04",
+    "tax": "166.13",
+    "total": "2381.17",
+    "status": "OPEN",
+    "issue_date": "2026-01-20",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Lithium Backup Battery Cartridge Pack",
+        "quantity": "2",
+        "unit_price": "290.69",
+        "line_total": "581.38"
+      },
+      {
+        "description": "Safety Lockout Tagout Compliance Kit",
+        "quantity": "11",
+        "unit_price": "121.86",
+        "line_total": "1340.46"
+      },
+      {
+        "description": "Optical Fiber Transceiver SFP+ 10G",
+        "quantity": "2",
+        "unit_price": "146.60",
+        "line_total": "293.20"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0128",
+    "vendor_code": "VND-1028",
+    "vendor_name": "Caledonia Optical Systems Ltd.",
+    "currency": "GBP",
+    "expected_tax_rate": "0.20",
+    "subtotal": "536.16",
+    "tax": "107.23",
+    "total": "643.39",
+    "status": "OPEN",
+    "issue_date": "2026-03-03",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Flame-Resistant Protective Apron Set",
+        "quantity": "5",
+        "unit_price": "82.30",
+        "line_total": "411.50"
+      },
+      {
+        "description": "Corrugated Shipping Cartons Heavy Duty (Pack 50)",
+        "quantity": "2",
+        "unit_price": "62.33",
+        "line_total": "124.66"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0129",
+    "vendor_code": "VND-1029",
+    "vendor_name": "Laurentian Materials Supply Inc.",
+    "currency": "CAD",
+    "expected_tax_rate": "0.13",
+    "subtotal": "5850.31",
+    "tax": "760.54",
+    "total": "6610.85",
+    "status": "OPEN",
+    "issue_date": "2026-02-08",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "High-Efficiency Thermal Exchange Module",
+        "quantity": "7",
+        "unit_price": "814.53",
+        "line_total": "5701.71"
+      },
+      {
+        "description": "Heavy-Duty Hydraulic Hose Coupling",
+        "quantity": "5",
+        "unit_price": "29.72",
+        "line_total": "148.60"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0130",
+    "vendor_code": "VND-1027",
+    "vendor_name": "EuroGrid Power Modules GmbH",
+    "currency": "EUR",
+    "expected_tax_rate": "0.19",
+    "subtotal": "1651.16",
+    "tax": "313.72",
+    "total": "1964.88",
+    "status": "OPEN",
+    "issue_date": "2026-01-18",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Shielded Cat6A Bulk Patch Cable 100m",
+        "quantity": "3",
+        "unit_price": "128.09",
+        "line_total": "384.27"
+      },
+      {
+        "description": "Pneumatic Solenoid Control Valve 24V",
+        "quantity": "3",
+        "unit_price": "78.95",
+        "line_total": "236.85"
+      },
+      {
+        "description": "Heavy-Duty Hydraulic Hose Coupling",
+        "quantity": "11",
+        "unit_price": "43.03",
+        "line_total": "473.33"
+      },
+      {
+        "description": "Flame-Resistant Protective Apron Set",
+        "quantity": "7",
+        "unit_price": "79.53",
+        "line_total": "556.71"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0131",
+    "vendor_code": "VND-1029",
+    "vendor_name": "Laurentian Materials Supply Inc.",
+    "currency": "CAD",
+    "expected_tax_rate": "0.13",
+    "subtotal": "7612.26",
+    "tax": "989.59",
+    "total": "8601.85",
+    "status": "OPEN",
+    "issue_date": "2026-01-26",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Modular DIN-Rail Power Supply 480W",
+        "quantity": "9",
+        "unit_price": "191.91",
+        "line_total": "1727.19"
+      },
+      {
+        "description": "Lithium Backup Battery Cartridge Pack",
+        "quantity": "12",
+        "unit_price": "237.67",
+        "line_total": "2852.04"
+      },
+      {
+        "description": "Managed Container Backup Storage Tier",
+        "quantity": "7",
+        "unit_price": "412.59",
+        "line_total": "2888.13"
+      },
+      {
+        "description": "Pneumatic Solenoid Control Valve 24V",
+        "quantity": "1",
+        "unit_price": "144.90",
+        "line_total": "144.90"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0132",
+    "vendor_code": "VND-1026",
+    "vendor_name": "Solstice Packaging Innovations",
+    "currency": "USD",
+    "expected_tax_rate": "0.075",
+    "subtotal": "2322.83",
+    "tax": "174.21",
+    "total": "2497.04",
+    "status": "OPEN",
+    "issue_date": "2026-02-03",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Laboratory Borosilicate Glassware Assortment",
+        "quantity": "6",
+        "unit_price": "229.52",
+        "line_total": "1377.12"
+      },
+      {
+        "description": "Industrial LED High-Bay Fixture 150W",
+        "quantity": "4",
+        "unit_price": "119.56",
+        "line_total": "478.24"
+      },
+      {
+        "description": "Managed Container Backup Storage Tier",
+        "quantity": "1",
+        "unit_price": "467.47",
+        "line_total": "467.47"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0133",
+    "vendor_code": "VND-1027",
+    "vendor_name": "EuroGrid Power Modules GmbH",
+    "currency": "EUR",
+    "expected_tax_rate": "0.19",
+    "subtotal": "2835.65",
+    "tax": "538.77",
+    "total": "3374.42",
+    "status": "OPEN",
+    "issue_date": "2026-01-25",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Automated Barcode Thermal Label Roll",
+        "quantity": "6",
+        "unit_price": "31.35",
+        "line_total": "188.10"
+      },
+      {
+        "description": "Commercial Freight Pallet Consolidation",
+        "quantity": "7",
+        "unit_price": "192.58",
+        "line_total": "1348.06"
+      },
+      {
+        "description": "Lithium Backup Battery Cartridge Pack",
+        "quantity": "1",
+        "unit_price": "154.21",
+        "line_total": "154.21"
+      },
+      {
+        "description": "Industrial LED High-Bay Fixture 150W",
+        "quantity": "12",
+        "unit_price": "95.44",
+        "line_total": "1145.28"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0134",
+    "vendor_code": "VND-1029",
+    "vendor_name": "Laurentian Materials Supply Inc.",
+    "currency": "CAD",
+    "expected_tax_rate": "0.13",
+    "subtotal": "16445.00",
+    "tax": "2137.85",
+    "total": "18582.85",
+    "status": "OPEN",
+    "issue_date": "2026-01-31",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Rackmount Uninterruptible Power Supply 2U",
+        "quantity": "12",
+        "unit_price": "903.63",
+        "line_total": "10843.56"
+      },
+      {
+        "description": "Acoustic Dampening Enclosure Panel",
+        "quantity": "12",
+        "unit_price": "190.21",
+        "line_total": "2282.52"
+      },
+      {
+        "description": "Encrypted Hardware Security Key (5-Pack)",
+        "quantity": "11",
+        "unit_price": "301.72",
+        "line_total": "3318.92"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0135",
+    "vendor_code": "VND-1026",
+    "vendor_name": "Solstice Packaging Innovations",
+    "currency": "USD",
+    "expected_tax_rate": "0.075",
+    "subtotal": "2562.80",
+    "tax": "192.21",
+    "total": "2755.01",
+    "status": "OPEN",
+    "issue_date": "2026-03-02",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Optical Fiber Transceiver SFP+ 10G",
+        "quantity": "6",
+        "unit_price": "58.50",
+        "line_total": "351.00"
+      },
+      {
+        "description": "Waterproof NEMA-4X Junction Enclosure",
+        "quantity": "4",
+        "unit_price": "59.75",
+        "line_total": "239.00"
+      },
+      {
+        "description": "Commercial Freight Pallet Consolidation",
+        "quantity": "10",
+        "unit_price": "197.28",
+        "line_total": "1972.80"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0136",
+    "vendor_code": "VND-1029",
+    "vendor_name": "Laurentian Materials Supply Inc.",
+    "currency": "CAD",
+    "expected_tax_rate": "0.13",
+    "subtotal": "10600.85",
+    "tax": "1378.11",
+    "total": "11978.96",
+    "status": "OPEN",
+    "issue_date": "2026-03-18",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Modular DIN-Rail Power Supply 480W",
+        "quantity": "9",
+        "unit_price": "150.21",
+        "line_total": "1351.89"
+      },
+      {
+        "description": "Cleanroom Calibration Verification Service",
+        "quantity": "9",
+        "unit_price": "496.26",
+        "line_total": "4466.34"
+      },
+      {
+        "description": "Commercial Freight Pallet Consolidation",
+        "quantity": "10",
+        "unit_price": "400.13",
+        "line_total": "4001.30"
+      },
+      {
+        "description": "Precision Digital Torque Wrench 3/8-in",
+        "quantity": "4",
+        "unit_price": "195.33",
+        "line_total": "781.32"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0137",
+    "vendor_code": "VND-1027",
+    "vendor_name": "EuroGrid Power Modules GmbH",
+    "currency": "EUR",
+    "expected_tax_rate": "0.19",
+    "subtotal": "6533.62",
+    "tax": "1241.39",
+    "total": "7775.01",
+    "status": "OPEN",
+    "issue_date": "2026-01-18",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Lithium Backup Battery Cartridge Pack",
+        "quantity": "3",
+        "unit_price": "140.88",
+        "line_total": "422.64"
+      },
+      {
+        "description": "Laboratory Borosilicate Glassware Assortment",
+        "quantity": "1",
+        "unit_price": "157.47",
+        "line_total": "157.47"
+      },
+      {
+        "description": "Flame-Resistant Protective Apron Set",
+        "quantity": "1",
+        "unit_price": "49.59",
+        "line_total": "49.59"
+      },
+      {
+        "description": "Enterprise Cloud Telemetry License (Annual)",
+        "quantity": "10",
+        "unit_price": "546.91",
+        "line_total": "5469.10"
+      },
+      {
+        "description": "Optical Fiber Transceiver SFP+ 10G",
+        "quantity": "6",
+        "unit_price": "72.47",
+        "line_total": "434.82"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0138",
+    "vendor_code": "VND-1026",
+    "vendor_name": "Solstice Packaging Innovations",
+    "currency": "USD",
+    "expected_tax_rate": "0.075",
+    "subtotal": "2275.71",
+    "tax": "170.68",
+    "total": "2446.39",
+    "status": "OPEN",
+    "issue_date": "2026-02-25",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Acoustic Dampening Enclosure Panel",
+        "quantity": "1",
+        "unit_price": "106.68",
+        "line_total": "106.68"
+      },
+      {
+        "description": "Automated Barcode Thermal Label Roll",
+        "quantity": "12",
+        "unit_price": "29.12",
+        "line_total": "349.44"
+      },
+      {
+        "description": "Lithium Backup Battery Cartridge Pack",
+        "quantity": "3",
+        "unit_price": "223.62",
+        "line_total": "670.86"
+      },
+      {
+        "description": "Managed Container Backup Storage Tier",
+        "quantity": "3",
+        "unit_price": "382.91",
+        "line_total": "1148.73"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0139",
+    "vendor_code": "VND-1028",
+    "vendor_name": "Caledonia Optical Systems Ltd.",
+    "currency": "GBP",
+    "expected_tax_rate": "0.20",
+    "subtotal": "5909.67",
+    "tax": "1181.93",
+    "total": "7091.60",
+    "status": "OPEN",
+    "issue_date": "2026-01-07",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Managed Container Backup Storage Tier",
+        "quantity": "2",
+        "unit_price": "452.72",
+        "line_total": "905.44"
+      },
+      {
+        "description": "Pneumatic Solenoid Control Valve 24V",
+        "quantity": "1",
+        "unit_price": "96.20",
+        "line_total": "96.20"
+      },
+      {
+        "description": "Laser Alignment Maintenance Diagnostic",
+        "quantity": "3",
+        "unit_price": "552.52",
+        "line_total": "1657.56"
+      },
+      {
+        "description": "Ergonomic Anti-Static Workstation Mat",
+        "quantity": "5",
+        "unit_price": "71.19",
+        "line_total": "355.95"
+      },
+      {
+        "description": "Industrial Pressure Sensor Assembly",
+        "quantity": "12",
+        "unit_price": "241.21",
+        "line_total": "2894.52"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0140",
+    "vendor_code": "VND-1029",
+    "vendor_name": "Laurentian Materials Supply Inc.",
+    "currency": "CAD",
+    "expected_tax_rate": "0.13",
+    "subtotal": "7963.58",
+    "tax": "1035.27",
+    "total": "8998.85",
+    "status": "OPEN",
+    "issue_date": "2026-02-09",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Waterproof NEMA-4X Junction Enclosure",
+        "quantity": "3",
+        "unit_price": "106.06",
+        "line_total": "318.18"
+      },
+      {
+        "description": "Rackmount Uninterruptible Power Supply 2U",
+        "quantity": "8",
+        "unit_price": "883.91",
+        "line_total": "7071.28"
+      },
+      {
+        "description": "Quarterly HVAC Preventive Inspection",
+        "quantity": "1",
+        "unit_price": "574.12",
+        "line_total": "574.12"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0141",
+    "vendor_code": "VND-1027",
+    "vendor_name": "EuroGrid Power Modules GmbH",
+    "currency": "EUR",
+    "expected_tax_rate": "0.19",
+    "subtotal": "7655.92",
+    "tax": "1454.62",
+    "total": "9110.54",
+    "status": "OPEN",
+    "issue_date": "2026-03-13",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Quarterly HVAC Preventive Inspection",
+        "quantity": "8",
+        "unit_price": "652.88",
+        "line_total": "5223.04"
+      },
+      {
+        "description": "Encrypted Hardware Security Key (5-Pack)",
+        "quantity": "6",
+        "unit_price": "232.66",
+        "line_total": "1395.96"
+      },
+      {
+        "description": "Managed Container Backup Storage Tier",
+        "quantity": "2",
+        "unit_price": "518.46",
+        "line_total": "1036.92"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0142",
+    "vendor_code": "VND-1025",
+    "vendor_name": "Vanguard Telemetry Instruments",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "4678.32",
+    "tax": "374.27",
+    "total": "5052.59",
+    "status": "OPEN",
+    "issue_date": "2026-02-14",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Precision Digital Torque Wrench 3/8-in",
+        "quantity": "6",
+        "unit_price": "296.17",
+        "line_total": "1777.02"
+      },
+      {
+        "description": "Managed Container Backup Storage Tier",
+        "quantity": "10",
+        "unit_price": "271.80",
+        "line_total": "2718.00"
+      },
+      {
+        "description": "Heavy-Duty Hydraulic Hose Coupling",
+        "quantity": "6",
+        "unit_price": "30.55",
+        "line_total": "183.30"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0143",
+    "vendor_code": "VND-1025",
+    "vendor_name": "Vanguard Telemetry Instruments",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "3983.84",
+    "tax": "318.71",
+    "total": "4302.55",
+    "status": "OPEN",
+    "issue_date": "2026-03-19",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Heavy-Duty Hydraulic Hose Coupling",
+        "quantity": "1",
+        "unit_price": "51.37",
+        "line_total": "51.37"
+      },
+      {
+        "description": "Optical Fiber Transceiver SFP+ 10G",
+        "quantity": "2",
+        "unit_price": "129.83",
+        "line_total": "259.66"
+      },
+      {
+        "description": "Industrial Pressure Sensor Assembly",
+        "quantity": "9",
+        "unit_price": "180.75",
+        "line_total": "1626.75"
+      },
+      {
+        "description": "Automated Barcode Thermal Label Roll",
+        "quantity": "5",
+        "unit_price": "18.14",
+        "line_total": "90.70"
+      },
+      {
+        "description": "Pneumatic Solenoid Control Valve 24V",
+        "quantity": "11",
+        "unit_price": "177.76",
+        "line_total": "1955.36"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0144",
+    "vendor_code": "VND-1029",
+    "vendor_name": "Laurentian Materials Supply Inc.",
+    "currency": "CAD",
+    "expected_tax_rate": "0.13",
+    "subtotal": "1883.92",
+    "tax": "244.91",
+    "total": "2128.83",
+    "status": "OPEN",
+    "issue_date": "2026-02-14",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Safety Lockout Tagout Compliance Kit",
+        "quantity": "10",
+        "unit_price": "60.84",
+        "line_total": "608.40"
+      },
+      {
+        "description": "Acoustic Dampening Enclosure Panel",
+        "quantity": "2",
+        "unit_price": "167.60",
+        "line_total": "335.20"
+      },
+      {
+        "description": "Heavy-Duty Hydraulic Hose Coupling",
+        "quantity": "2",
+        "unit_price": "60.87",
+        "line_total": "121.74"
+      },
+      {
+        "description": "Laboratory Borosilicate Glassware Assortment",
+        "quantity": "7",
+        "unit_price": "116.94",
+        "line_total": "818.58"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0145",
+    "vendor_code": "VND-1030",
+    "vendor_name": "Crestline Precision Bearings Co.",
+    "currency": "USD",
+    "expected_tax_rate": "0.0825",
+    "subtotal": "3602.66",
+    "tax": "297.22",
+    "total": "3899.88",
+    "status": "OPEN",
+    "issue_date": "2026-02-07",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Stainless Steel Flange Kit 40mm",
+        "quantity": "4",
+        "unit_price": "33.45",
+        "line_total": "133.80"
+      },
+      {
+        "description": "Precision Digital Torque Wrench 3/8-in",
+        "quantity": "10",
+        "unit_price": "263.43",
+        "line_total": "2634.30"
+      },
+      {
+        "description": "Managed Container Backup Storage Tier",
+        "quantity": "4",
+        "unit_price": "208.64",
+        "line_total": "834.56"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0146",
+    "vendor_code": "VND-1029",
+    "vendor_name": "Laurentian Materials Supply Inc.",
+    "currency": "CAD",
+    "expected_tax_rate": "0.13",
+    "subtotal": "9141.91",
+    "tax": "1188.45",
+    "total": "10330.36",
+    "status": "OPEN",
+    "issue_date": "2026-01-11",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Automated Barcode Thermal Label Roll",
+        "quantity": "3",
+        "unit_price": "46.58",
+        "line_total": "139.74"
+      },
+      {
+        "description": "Laboratory Borosilicate Glassware Assortment",
+        "quantity": "12",
+        "unit_price": "186.84",
+        "line_total": "2242.08"
+      },
+      {
+        "description": "Managed Container Backup Storage Tier",
+        "quantity": "3",
+        "unit_price": "274.35",
+        "line_total": "823.05"
+      },
+      {
+        "description": "Rackmount Uninterruptible Power Supply 2U",
+        "quantity": "8",
+        "unit_price": "742.13",
+        "line_total": "5937.04"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0147",
+    "vendor_code": "VND-1025",
+    "vendor_name": "Vanguard Telemetry Instruments",
+    "currency": "USD",
+    "expected_tax_rate": "0.08",
+    "subtotal": "9478.72",
+    "tax": "758.30",
+    "total": "10237.02",
+    "status": "OPEN",
+    "issue_date": "2026-01-11",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Acoustic Dampening Enclosure Panel",
+        "quantity": "5",
+        "unit_price": "121.28",
+        "line_total": "606.40"
+      },
+      {
+        "description": "Encrypted Hardware Security Key (5-Pack)",
+        "quantity": "9",
+        "unit_price": "329.64",
+        "line_total": "2966.76"
+      },
+      {
+        "description": "Enterprise Cloud Telemetry License (Annual)",
+        "quantity": "3",
+        "unit_price": "1266.80",
+        "line_total": "3800.40"
+      },
+      {
+        "description": "Industrial LED High-Bay Fixture 150W",
+        "quantity": "12",
+        "unit_price": "126.57",
+        "line_total": "1518.84"
+      },
+      {
+        "description": "Industrial Pressure Sensor Assembly",
+        "quantity": "3",
+        "unit_price": "195.44",
+        "line_total": "586.32"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0148",
+    "vendor_code": "VND-1030",
+    "vendor_name": "Crestline Precision Bearings Co.",
+    "currency": "USD",
+    "expected_tax_rate": "0.0825",
+    "subtotal": "6695.70",
+    "tax": "552.40",
+    "total": "7248.10",
+    "status": "OPEN",
+    "issue_date": "2026-01-07",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Laboratory Borosilicate Glassware Assortment",
+        "quantity": "5",
+        "unit_price": "133.31",
+        "line_total": "666.55"
+      },
+      {
+        "description": "Industrial LED High-Bay Fixture 150W",
+        "quantity": "7",
+        "unit_price": "201.35",
+        "line_total": "1409.45"
+      },
+      {
+        "description": "Commercial Freight Pallet Consolidation",
+        "quantity": "8",
+        "unit_price": "434.01",
+        "line_total": "3472.08"
+      },
+      {
+        "description": "Precision CNC Machined Aluminum Bracket",
+        "quantity": "6",
+        "unit_price": "74.16",
+        "line_total": "444.96"
+      },
+      {
+        "description": "Safety Lockout Tagout Compliance Kit",
+        "quantity": "7",
+        "unit_price": "100.38",
+        "line_total": "702.66"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0149",
+    "vendor_code": "VND-1028",
+    "vendor_name": "Caledonia Optical Systems Ltd.",
+    "currency": "GBP",
+    "expected_tax_rate": "0.20",
+    "subtotal": "1923.29",
+    "tax": "384.66",
+    "total": "2307.95",
+    "status": "OPEN",
+    "issue_date": "2026-03-20",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Precision CNC Machined Aluminum Bracket",
+        "quantity": "10",
+        "unit_price": "47.18",
+        "line_total": "471.80"
+      },
+      {
+        "description": "Corrugated Shipping Cartons Heavy Duty (Pack 50)",
+        "quantity": "1",
+        "unit_price": "62.41",
+        "line_total": "62.41"
+      },
+      {
+        "description": "Managed Container Backup Storage Tier",
+        "quantity": "7",
+        "unit_price": "198.44",
+        "line_total": "1389.08"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0150",
+    "vendor_code": "VND-1029",
+    "vendor_name": "Laurentian Materials Supply Inc.",
+    "currency": "CAD",
+    "expected_tax_rate": "0.13",
+    "subtotal": "3917.97",
+    "tax": "509.34",
+    "total": "4427.31",
+    "status": "OPEN",
+    "issue_date": "2026-02-05",
+    "split_scope": "eval",
+    "line_items": [
+      {
+        "description": "Precision Digital Torque Wrench 3/8-in",
+        "quantity": "3",
+        "unit_price": "343.66",
+        "line_total": "1030.98"
+      },
+      {
+        "description": "Managed Container Backup Storage Tier",
+        "quantity": "4",
+        "unit_price": "222.87",
+        "line_total": "891.48"
+      },
+      {
+        "description": "Lithium Backup Battery Cartridge Pack",
+        "quantity": "11",
+        "unit_price": "181.41",
+        "line_total": "1995.51"
+      }
+    ]
+  }
+]

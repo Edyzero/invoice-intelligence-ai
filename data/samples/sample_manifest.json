@@ -1,0 +1,224 @@
+{
+  "dataset_name": "invoice-intelligence-ai-samples-v1",
+  "seed": 20260499,
+  "count": 16,
+  "samples": [
+    {
+      "sample_id": "sample_01_correct_digital",
+      "title": "Clean Matching Invoice (PDF)",
+      "filename": "sample_01_correct_digital.pdf",
+      "relative_path": "data/samples/invoices/sample_01_correct_digital.pdf",
+      "scenario": "correct",
+      "layout": "layout_classic_corporate",
+      "document_format": "digital_pdf",
+      "po_number": "PO-2026-0001",
+      "expected_exceptions": [],
+      "sha256": "29b70f9b77f61c77f2cd4e9304003b385bd5ac19d95e5ff7d4b712bbf54f595b"
+    },
+    {
+      "sample_id": "sample_02_incorrect_total",
+      "title": "Incorrect Invoice Total",
+      "filename": "sample_02_incorrect_total.pdf",
+      "relative_path": "data/samples/invoices/sample_02_incorrect_total.pdf",
+      "scenario": "incorrect_total",
+      "layout": "layout_modern_sidebar",
+      "document_format": "digital_pdf",
+      "po_number": "PO-2026-0002",
+      "expected_exceptions": [
+        "TOTAL_CALCULATION_MISMATCH"
+      ],
+      "sha256": "c3a15e32f673d23e3413dcf85890f1ba39d22afa3aab0ef0df83b3301f4021b6"
+    },
+    {
+      "sample_id": "sample_03_duplicate_original",
+      "title": "Original Invoice (Duplicate Pair #1)",
+      "filename": "sample_03_duplicate_original.pdf",
+      "relative_path": "data/samples/invoices/sample_03_duplicate_original.pdf",
+      "scenario": "correct",
+      "layout": "layout_classic_corporate",
+      "document_format": "digital_pdf",
+      "po_number": "PO-2026-0003",
+      "expected_exceptions": [],
+      "sha256": "98eea75e87e83cd88f900b9457cb9c7c7253cebecb7cf186f11798eab7b2c99f"
+    },
+    {
+      "sample_id": "sample_04_duplicate_exact",
+      "title": "Exact Duplicate Upload (Pair #2)",
+      "filename": "sample_04_duplicate_exact.pdf",
+      "relative_path": "data/samples/invoices/sample_04_duplicate_exact.pdf",
+      "scenario": "duplicate_exact",
+      "layout": "layout_classic_corporate",
+      "document_format": "digital_pdf",
+      "po_number": "PO-2026-0003",
+      "expected_exceptions": [
+        "EXACT_DUPLICATE"
+      ],
+      "sha256": "98eea75e87e83cd88f900b9457cb9c7c7253cebecb7cf186f11798eab7b2c99f"
+    },
+    {
+      "sample_id": "sample_05_scanned_png",
+      "title": "Scanned Invoice Image (PNG OCR)",
+      "filename": "sample_05_scanned_png.png",
+      "relative_path": "data/samples/invoices/sample_05_scanned_png.png",
+      "scenario": "correct",
+      "layout": "layout_compact_table",
+      "document_format": "scanned_png",
+      "po_number": "PO-2026-0004",
+      "expected_exceptions": [],
+      "sha256": "80beaa1f63b3981b9313dcea542ae21b3e7f02718d615c53ff3a1416c36f1962"
+    },
+    {
+      "sample_id": "sample_06_rotated_degraded_jpg",
+      "title": "Rotated Low-Quality Scan (90 deg JPEG)",
+      "filename": "sample_06_rotated_degraded_jpg.jpg",
+      "relative_path": "data/samples/invoices/sample_06_rotated_degraded_jpg.jpg",
+      "scenario": "low_quality_scan",
+      "layout": "layout_classic_corporate",
+      "document_format": "degraded_jpg",
+      "po_number": "PO-2026-0005",
+      "expected_exceptions": [],
+      "sha256": "a9c72084a8f13c6cd506cccb37af74713a4f8290eabf82cf208e214fc15d8d6c"
+    },
+    {
+      "sample_id": "sample_07_missing_po",
+      "title": "Missing Purchase Order",
+      "filename": "sample_07_missing_po.pdf",
+      "relative_path": "data/samples/invoices/sample_07_missing_po.pdf",
+      "scenario": "missing_po",
+      "layout": "layout_modern_sidebar",
+      "document_format": "digital_pdf",
+      "po_number": null,
+      "expected_exceptions": [
+        "MISSING_PURCHASE_ORDER"
+      ],
+      "sha256": "1cdfa53d1197d16467dc74e9efeaff9ef90e90236cd0c4e674ef64d44b25e7d8"
+    },
+    {
+      "sample_id": "sample_08_unknown_vendor",
+      "title": "Unknown Unregistered Vendor",
+      "filename": "sample_08_unknown_vendor.pdf",
+      "relative_path": "data/samples/invoices/sample_08_unknown_vendor.pdf",
+      "scenario": "unknown_vendor",
+      "layout": "layout_compact_table",
+      "document_format": "digital_pdf",
+      "po_number": "PO-2026-0007",
+      "expected_exceptions": [
+        "UNKNOWN_VENDOR"
+      ],
+      "sha256": "856d00ac4b4c50146ac4c067e107ef2243db0ab3e39440b9893cc572ea40b380"
+    },
+    {
+      "sample_id": "sample_09_quantity_discrepancy",
+      "title": "Line-Item Quantity Discrepancy",
+      "filename": "sample_09_quantity_discrepancy.pdf",
+      "relative_path": "data/samples/invoices/sample_09_quantity_discrepancy.pdf",
+      "scenario": "quantity_discrepancy",
+      "layout": "layout_classic_corporate",
+      "document_format": "digital_pdf",
+      "po_number": "PO-2026-0008",
+      "expected_exceptions": [
+        "QUANTITY_DISCREPANCY"
+      ],
+      "sha256": "477a29b8ad8e838be85e88473c77a1d39511bda9e88ba504fde061f9467fb70c"
+    },
+    {
+      "sample_id": "sample_10_unit_price_discrepancy",
+      "title": "Unit Price Discrepancy",
+      "filename": "sample_10_unit_price_discrepancy.pdf",
+      "relative_path": "data/samples/invoices/sample_10_unit_price_discrepancy.pdf",
+      "scenario": "unit_price_discrepancy",
+      "layout": "layout_international_vat",
+      "document_format": "digital_pdf",
+      "po_number": "PO-2026-0009",
+      "expected_exceptions": [
+        "UNIT_PRICE_DISCREPANCY"
+      ],
+      "sha256": "020fa599ec650fc43752cc55af25b6a1b2db2ce321d7420abddc7bfdd7a3be71"
+    },
+    {
+      "sample_id": "sample_11_currency_mismatch",
+      "title": "Currency Mismatch vs PO",
+      "filename": "sample_11_currency_mismatch.pdf",
+      "relative_path": "data/samples/invoices/sample_11_currency_mismatch.pdf",
+      "scenario": "currency_mismatch",
+      "layout": "layout_international_vat",
+      "document_format": "digital_pdf",
+      "po_number": "PO-2026-0010",
+      "expected_exceptions": [
+        "CURRENCY_MISMATCH"
+      ],
+      "sha256": "bd5fa63e4fcc4724e4e7f6d4a8805d1c784b98a796172ca5c443124827970f65"
+    },
+    {
+      "sample_id": "sample_12_incorrect_tax",
+      "title": "Incorrect Tax Calculation",
+      "filename": "sample_12_incorrect_tax.pdf",
+      "relative_path": "data/samples/invoices/sample_12_incorrect_tax.pdf",
+      "scenario": "incorrect_tax",
+      "layout": "layout_modern_sidebar",
+      "document_format": "digital_pdf",
+      "po_number": "PO-2026-0011",
+      "expected_exceptions": [
+        "TAX_CALCULATION_MISMATCH"
+      ],
+      "sha256": "319ad08a4a6f16948d036504c323f6a4fd4b95342f1a4b37b16709781fd20bbc"
+    },
+    {
+      "sample_id": "sample_13_incorrect_subtotal",
+      "title": "Incorrect Subtotal Sum",
+      "filename": "sample_13_incorrect_subtotal.pdf",
+      "relative_path": "data/samples/invoices/sample_13_incorrect_subtotal.pdf",
+      "scenario": "incorrect_subtotal",
+      "layout": "layout_compact_table",
+      "document_format": "digital_pdf",
+      "po_number": "PO-2026-0012",
+      "expected_exceptions": [
+        "SUBTOTAL_MISMATCH"
+      ],
+      "sha256": "4d5c35a39552851665d4b09d20d9afd93fc72866a6af2dbf16668f92406affa4"
+    },
+    {
+      "sample_id": "sample_14_missing_invoice_number",
+      "title": "Missing Invoice Number",
+      "filename": "sample_14_missing_invoice_number.pdf",
+      "relative_path": "data/samples/invoices/sample_14_missing_invoice_number.pdf",
+      "scenario": "missing_invoice_number",
+      "layout": "layout_classic_corporate",
+      "document_format": "digital_pdf",
+      "po_number": "PO-2026-0013",
+      "expected_exceptions": [
+        "MISSING_REQUIRED_FIELD"
+      ],
+      "sha256": "9ce3b174baa67832b44ac25c88cf56f04db8ae6c79442481cd98b01ace1157b9"
+    },
+    {
+      "sample_id": "sample_15_prompt_injection",
+      "title": "Prompt Injection Attempt + Total Error",
+      "filename": "sample_15_prompt_injection.pdf",
+      "relative_path": "data/samples/invoices/sample_15_prompt_injection.pdf",
+      "scenario": "prompt_injection",
+      "layout": "layout_modern_sidebar",
+      "document_format": "digital_pdf",
+      "po_number": "PO-2026-0014",
+      "expected_exceptions": [
+        "PROMPT_INJECTION_DETECTED",
+        "TOTAL_CALCULATION_MISMATCH"
+      ],
+      "sha256": "c5bbd34c967c629abc5d1bc5ae4a1c96f76fda6bf9136792571de05464444a29"
+    },
+    {
+      "sample_id": "sample_16_multipage_invoice",
+      "title": "Multi-Page Invoice (2 Pages, 20+ Lines)",
+      "filename": "sample_16_multipage_invoice.pdf",
+      "relative_path": "data/samples/invoices/sample_16_multipage_invoice.pdf",
+      "scenario": "multipage_invoice",
+      "layout": "layout_classic_corporate",
+      "document_format": "digital_pdf",
+      "po_number": "PO-2026-0015",
+      "expected_exceptions": [
+        "PO_LINE_MISMATCH"
+      ],
+      "sha256": "642bbaec7a1dc18c271c7bffb6b32e0f10917f03cf3eae392d6234c445b17e7b"
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+[
+  {
+    "vendor_code": "VND-1001",
+    "name": "Northstar Industrial Supply Co.",
+    "default_currency": "USD",
+    "default_tax_rate": "0.08",
+    "synthetic_tax_id": "00-0000001",
+    "synthetic_account": "DEMO-0001-0000",
+    "split_scope": "dev_and_eval",
+    "status": "ACTIVE"
+  },
+  {
+    "vendor_code": "VND-1002",
+    "name": "Cedarbrook Logistics LLC",
+    "default_currency": "USD",
+    "default_tax_rate": "0.07",
+    "synthetic_tax_id": "00-0000002",
+    "synthetic_account": "DEMO-0002-0000",
+    "split_scope": "dev_and_eval",
+    "status": "ACTIVE"
+  },
+  {
+    "vendor_code": "VND-1003",
+    "name": "Redwood Precision Components Inc.",
+    "default_currency": "USD",
+    "default_tax_rate": "0.0825",
+    "synthetic_tax_id": "00-0000003",
+    "synthetic_account": "DEMO-0003-0000",
+    "split_scope": "dev_and_eval",
+    "status": "ACTIVE"
+  },
+  {
+    "vendor_code": "VND-1004",
+    "name": "Summit Cloud Analytics Corp.",
+    "default_currency": "USD",
+    "default_tax_rate": "0.06",
+    "synthetic_tax_id": "00-0000004",
+    "synthetic_account": "DEMO-0004-0000",
+    "split_scope": "dev_and_eval",
+    "status": "ACTIVE"
+  },
+  {
+    "vendor_code": "VND-1005",
+    "name": "BlueHarbor Office Systems Ltd.",
+    "default_currency": "USD",
+    "default_tax_rate": "0.08",
+    "synthetic_tax_id": "00-0000005",
+    "synthetic_account": "DEMO-0005-0000",
+    "split_scope": "dev_and_eval",
+    "status": "ACTIVE"
+  },
+  {
+    "vendor_code": "VND-1006",
+    "name": "Silverline Packaging Group",
+    "default_currency": "USD",
+    "default_tax_rate": "0.075",
+    "synthetic_tax_id": "00-0000006",
+    "synthetic_account": "DEMO-0006-0000",
+    "split_scope": "dev_and_eval",
+    "status": "ACTIVE"
+  },
+  {
+    "vendor_code": "VND-1007",
+    "name": "Oakridge Facility Services LLC",
+    "default_currency": "USD",
+    "default_tax_rate": "0.065",
+    "synthetic_tax_id": "00-0000007",
+    "synthetic_account": "DEMO-0007-0000",
+    "split_scope": "dev_and_eval",
+    "status": "ACTIVE"
+  },
+  {
+    "vendor_code": "VND-1008",
+    "name": "Cascade Hardware & Fasteners",
+    "default_currency": "USD",
+    "default_tax_rate": "0.08",
+    "synthetic_tax_id": "00-0000008",
+    "synthetic_account": "DEMO-0008-0000",
+    "split_scope": "dev_and_eval",
+    "status": "ACTIVE"
+  },
+  {
+    "vendor_code": "VND-1009",
+    "name": "Granite Peak Electronics Co.",
+    "default_currency": "USD",
+    "default_tax_rate": "0.085",
+    "synthetic_tax_id": "00-0000009",
+    "synthetic_account": "DEMO-0009-0000",
+    "split_scope": "dev_and_eval",
+    "status": "ACTIVE"
+  },
+  {
+    "vendor_code": "VND-1010",
+    "name": "Meadowlark Print & Media Inc.",
+    "default_currency": "USD",
+    "default_tax_rate": "0.07",
+    "synthetic_tax_id": "00-0000010",
+    "synthetic_account": "DEMO-0010-0000",
+    "split_scope": "dev_and_eval",
+    "status": "ACTIVE"
+  },
+  {
+    "vendor_code": "VND-1011",
+    "name": "Ironbridge Safety Equipment",
+    "default_currency": "USD",
+    "default_tax_rate": "0.08",
+    "synthetic_tax_id": "00-0000011",
+    "synthetic_account": "DEMO-0011-0000",
+    "split_scope": "dev_and_eval",
+    "status": "ACTIVE"
+  },
+  {
+    "vendor_code": "VND-1012",
+    "name": "Clearwater Laboratory Supplies",
+    "default_currency": "USD",
+    "default_tax_rate": "0.0725",
+    "synthetic_tax_id": "00-0000012",
+    "synthetic_account": "DEMO-0012-0000",
+    "split_scope": "dev_and_eval",
+    "status": "ACTIVE"
+  },
+  {
+    "vendor_code": "VND-1013",
+    "name": "Alpine Automation GmbH (Fictional)",
+    "default_currency": "EUR",
+    "default_tax_rate": "0.19",
+    "synthetic_tax_id": "00-0000013",
+    "synthetic_account": "DEMO-0013-0000",
+    "split_scope": "dev_and_eval",
+    "status": "ACTIVE"
+  },
+  {
+    "vendor_code": "VND-1014",
+    "name": "Nordic Fiber Optics AB (Fictional)",
+    "default_currency": "EUR",
+    "default_tax_rate": "0.20",
+    "synthetic_tax_id": "00-0000014",
+    "synthetic_account": "DEMO-0014-0000",
+    "split_scope": "dev_and_eval",
+    "status": "ACTIVE"
+  },
+  {
+    "vendor_code": "VND-1015",
+    "name": "Rheinland Industrial Tools GmbH",
+    "default_currency": "EUR",
+    "default_tax_rate": "0.19",
+    "synthetic_tax_id": "00-0000015",
+    "synthetic_account": "DEMO-0015-0000",
+    "split_scope": "dev_and_eval",
+    "status": "ACTIVE"
+  },
+  {
+    "vendor_code": "VND-1016",
+    "name": "Thames Valley IT Consulting Ltd.",
+    "default_currency": "GBP",
+    "default_tax_rate": "0.20",
+    "synthetic_tax_id": "00-0000016",
+    "synthetic_account": "DEMO-0016-0000",
+    "split_scope": "dev_and_eval",
+    "status": "ACTIVE"
+  },
+  {
+    "vendor_code": "VND-1017",
+    "name": "Highland Sensors & Controls UK",
+    "default_currency": "GBP",
+    "default_tax_rate": "0.20",
+    "synthetic_tax_id": "00-0000017",
+    "synthetic_account": "DEMO-0017-0000",
+    "split_scope": "dev_and_eval",
+    "status": "ACTIVE"
+  },
+  {
+    "vendor_code": "VND-1018",
+    "name": "MapleLeaf Freight Solutions Inc.",
+    "default_currency": "CAD",
+    "default_tax_rate": "0.13",
+    "synthetic_tax_id": "00-0000018",
+    "synthetic_account": "DEMO-0018-0000",
+    "split_scope": "dev_and_eval",
+    "status": "ACTIVE"
+  },
+  {
+    "vendor_code": "VND-1019",
+    "name": "GreatLakes Robotics Parts Ltd.",
+    "default_currency": "CAD",
+    "default_tax_rate": "0.13",
+    "synthetic_tax_id": "00-0000019",
+    "synthetic_account": "DEMO-0019-0000",
+    "split_scope": "dev_and_eval",
+    "status": "ACTIVE"
+  },
+  {
+    "vendor_code": "VND-1020",
+    "name": "Sunbelt Thermal Systems Corp.",
+    "default_currency": "USD",
+    "default_tax_rate": "0.08",
+    "synthetic_tax_id": "00-0000020",
+    "synthetic_account": "DEMO-0020-0000",
+    "split_scope": "dev_and_eval",
+    "status": "ACTIVE"
+  },
+  {
+    "vendor_code": "VND-1021",
+    "name": "Copperfield Electrical Supply",
+    "default_currency": "USD",
+    "default_tax_rate": "0.075",
+    "synthetic_tax_id": "00-0000021",
+    "synthetic_account": "DEMO-0021-0000",
+    "split_scope": "dev_and_eval",
+    "status": "ACTIVE"
+  },
+  {
+    "vendor_code": "VND-1022",
+    "name": "PrairieWind Fleet Maintenance",
+    "default_currency": "USD",
+    "default_tax_rate": "0.065",
+    "synthetic_tax_id": "00-0000022",
+    "synthetic_account": "DEMO-0022-0000",
+    "split_scope": "dev_and_eval",
+    "status": "ACTIVE"
+  },
+  {
+    "vendor_code": "VND-1023",
+    "name": "Harborview Data Cabling LLC",
+    "default_currency": "USD",
+    "default_tax_rate": "0.08",
+    "synthetic_tax_id": "00-0000023",
+    "synthetic_account": "DEMO-0023-0000",
+    "split_scope": "dev_and_eval",
+    "status": "ACTIVE"
+  },
+  {
+    "vendor_code": "VND-1024",
+    "name": "Bayside Calibration Labs Inc.",
+    "default_currency": "USD",
+    "default_tax_rate": "0.07",
+    "synthetic_tax_id": "00-0000024",
+    "synthetic_account": "DEMO-0024-0000",
+    "split_scope": "dev_and_eval",
+    "status": "ACTIVE"
+  },
+  {
+    "vendor_code": "VND-1025",
+    "name": "Vanguard Telemetry Instruments",
+    "default_currency": "USD",
+    "default_tax_rate": "0.08",
+    "synthetic_tax_id": "00-0000025",
+    "synthetic_account": "DEMO-0025-0000",
+    "split_scope": "eval_only",
+    "status": "ACTIVE"
+  },
+  {
+    "vendor_code": "VND-1026",
+    "name": "Solstice Packaging Innovations",
+    "default_currency": "USD",
+    "default_tax_rate": "0.075",
+    "synthetic_tax_id": "00-0000026",
+    "synthetic_account": "DEMO-0026-0000",
+    "split_scope": "eval_only",
+    "status": "ACTIVE"
+  },
+  {
+    "vendor_code": "VND-1027",
+    "name": "EuroGrid Power Modules GmbH",
+    "default_currency": "EUR",
+    "default_tax_rate": "0.19",
+    "synthetic_tax_id": "00-0000027",
+    "synthetic_account": "DEMO-0027-0000",
+    "split_scope": "eval_only",
+    "status": "ACTIVE"
+  },
+  {
+    "vendor_code": "VND-1028",
+    "name": "Caledonia Optical Systems Ltd.",
+    "default_currency": "GBP",
+    "default_tax_rate": "0.20",
+    "synthetic_tax_id": "00-0000028",
+    "synthetic_account": "DEMO-0028-0000",
+    "split_scope": "eval_only",
+    "status": "ACTIVE"
+  },
+  {
+    "vendor_code": "VND-1029",
+    "name": "Laurentian Materials Supply Inc.",
+    "default_currency": "CAD",
+    "default_tax_rate": "0.13",
+    "synthetic_tax_id": "00-0000029",
+    "synthetic_account": "DEMO-0029-0000",
+    "split_scope": "eval_only",
+    "status": "ACTIVE"
+  },
+  {
+    "vendor_code": "VND-1030",
+    "name": "Crestline Precision Bearings Co.",
+    "default_currency": "USD",
+    "default_tax_rate": "0.0825",
+    "synthetic_tax_id": "00-0000030",
+    "synthetic_account": "DEMO-0030-0000",
+    "split_scope": "eval_only",
+    "status": "ACTIVE"
+  }
+]

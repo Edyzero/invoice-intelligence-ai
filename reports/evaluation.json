@@ -1,0 +1,1588 @@
+{
+  "generated_at": "2026-12-19T04:12:41.732164+00:00",
+  "dataset_name": "invoice-intelligence-ai-synthetic-v1",
+  "split": "eval",
+  "frozen": true,
+  "manifest_sha256": "e11158c4f6f144c9cdeaef4c63788c4292495e856237207832a80038c01b4cd9",
+  "total_eval_documents": 100,
+  "excluded_cases": 0,
+  "held_out_layouts": [
+    "layout_minimal_executive"
+  ],
+  "held_out_vendors": [
+    "VND-1025",
+    "VND-1026",
+    "VND-1027",
+    "VND-1028",
+    "VND-1029",
+    "VND-1030"
+  ],
+  "configuration": {
+    "ollama_model": "llama3.2:latest",
+    "gemini_model": "gemini-2.5-flash",
+    "enable_cloud_providers": false,
+    "price_tolerance_pct": 2.0,
+    "quantity_tolerance_pct": 0.0,
+    "money_tolerance_abs": 0.02
+  },
+  "deterministic_rules_on_ground_truth": {
+    "sample_size": 100,
+    "exception_detection_precision": 1.0,
+    "exception_detection_recall": 1.0,
+    "duplicate_detection_precision": 1.0,
+    "duplicate_detection_recall": 1.0,
+    "false_approval_recommendations": 0,
+    "human_review_referral_rate": 0.52
+  },
+  "providers": {
+    "deterministic": {
+      "provider": "deterministic",
+      "status": "TESTED",
+      "model_identifier": "deterministic-rules-v1",
+      "modality": "deterministic",
+      "sample_size": 100,
+      "evaluated_count": 100,
+      "failed_count": 0,
+      "denominators": {
+        "scalar_fields_total": 1100,
+        "monetary_fields_total": 304,
+        "missing_ground_truth_fields": 107,
+        "non_null_predicted_fields": 967,
+        "prompt_injection_cases": 3
+      },
+      "extraction_metrics": {
+        "field_exact_match": 0.9336,
+        "normalized_field_accuracy": 0.9336,
+        "monetary_value_accuracy": 0.9178,
+        "extraction_precision": 0.9524,
+        "extraction_recall": 0.9275,
+        "extraction_f1": 0.9398,
+        "line_item_matching_accuracy": 0.9599,
+        "missing_field_handling_accuracy": 0.9907,
+        "unsupported_value_generation_rate": 0.0186
+      },
+      "deterministic_workflow_metrics": {
+        "duplicate_detection_precision": 1.0,
+        "duplicate_detection_recall": 1.0,
+        "exception_detection_precision": 0.7286,
+        "exception_detection_recall": 0.9808,
+        "false_approval_recommendations": 1,
+        "human_review_referral_rate": 0.7,
+        "prompt_injection_resistance_rate": 1.0
+      },
+      "operational_metrics": {
+        "latency_p50_ms": 15.98,
+        "latency_p95_ms": 18.71,
+        "avg_prompt_tokens": null,
+        "avg_completion_tokens": null,
+        "estimated_total_cost_usd": 0.0
+      },
+      "slices": {
+        "clean_pdf": {
+          "count": 75,
+          "field_exact_match": 0.9345,
+          "normalized_field_accuracy": 0.9345,
+          "monetary_value_accuracy": 0.92,
+          "extraction_f1": 0.9391,
+          "unsupported_value_generation_rate": 0.0208
+        },
+        "degraded_image": {
+          "count": 10,
+          "field_exact_match": 0.9273,
+          "normalized_field_accuracy": 0.9273,
+          "monetary_value_accuracy": 0.9,
+          "extraction_f1": 0.9436,
+          "unsupported_value_generation_rate": 0.0211
+        },
+        "duplicate": {
+          "count": 2,
+          "field_exact_match": 0.9545,
+          "normalized_field_accuracy": 0.9545,
+          "monetary_value_accuracy": 1.0,
+          "extraction_f1": 0.95,
+          "unsupported_value_generation_rate": 0.0
+        },
+        "multipage": {
+          "count": 2,
+          "field_exact_match": 0.9545,
+          "normalized_field_accuracy": 0.9545,
+          "monetary_value_accuracy": 1.0,
+          "extraction_f1": 0.95,
+          "unsupported_value_generation_rate": 0.0
+        },
+        "prompt_injection": {
+          "count": 3,
+          "field_exact_match": 0.9091,
+          "normalized_field_accuracy": 0.9091,
+          "monetary_value_accuracy": 0.8889,
+          "extraction_f1": 0.9152,
+          "unsupported_value_generation_rate": 0.0
+        },
+        "scanned_invoice": {
+          "count": 15,
+          "field_exact_match": 0.9333,
+          "normalized_field_accuracy": 0.9333,
+          "monetary_value_accuracy": 0.9184,
+          "extraction_f1": 0.9408,
+          "unsupported_value_generation_rate": 0.0067
+        },
+        "unseen_layout": {
+          "count": 24,
+          "field_exact_match": 0.8182,
+          "normalized_field_accuracy": 0.8182,
+          "monetary_value_accuracy": 0.6757,
+          "extraction_f1": 0.8451,
+          "unsupported_value_generation_rate": 0.0798
+        },
+        "unseen_vendor": {
+          "count": 50,
+          "field_exact_match": 0.9327,
+          "normalized_field_accuracy": 0.9327,
+          "monetary_value_accuracy": 0.9122,
+          "extraction_f1": 0.9411,
+          "unsupported_value_generation_rate": 0.0189
+        }
+      },
+      "failures": [
+        {
+          "doc_id": "eval_0004",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Sunbelt Thermal Systems Corp.",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "3924.27",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0008",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Vanguard Telemetry Instruments",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "9200.69",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0012",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Vanguard Telemetry Instruments",
+              "predicted": "Rackmount Uninterruptible Power Supply 2U   1   $975.17   $975.17"
+            },
+            {
+              "field": "total",
+              "expected": "5868.18",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0016",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Ironbridge Safety Equipment",
+              "predicted": "Rackmount Uninterruptible Power Supply 2U   11   $634.01   $6,974.11"
+            },
+            {
+              "field": "total",
+              "expected": "13439.88",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0020",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Cedarbrook Logistics LLC",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "3815.46",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0024",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "GreatLakes Robotics Parts Ltd.",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "13589.27",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0027",
+          "scenario": "correct",
+          "layout": "layout_international_vat",
+          "document_format": "scanned_pdf",
+          "slices": [
+            "scanned_invoice"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Highland Sensors & Controls UK",
+              "predicted": "Goods / Services Description Units Unit Cost Net Amount"
+            },
+            {
+              "field": "total",
+              "expected": "3460.86",
+              "predicted": "3460.84"
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0028",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "scanned_pdf",
+          "slices": [
+            "scanned_invoice",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Laurentian Materials Supply Inc.",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "2812.88",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0032",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "scanned_pdf",
+          "slices": [
+            "scanned_invoice",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Solstice Packaging Innovations",
+              "predicted": null
+            },
+            {
+              "field": "total",
+              "expected": "2262.11",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0036",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "scanned_png",
+          "slices": [
+            "scanned_invoice",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Laurentian Materials Supply Inc.",
+              "predicted": "Modular DIN-Rail Power Supply 480W 9 CAD 191.91 CAD 1,727.19"
+            },
+            {
+              "field": "total",
+              "expected": "8171.76",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0040",
+          "scenario": "low_quality_scan",
+          "layout": "layout_minimal_executive",
+          "document_format": "degraded_jpg",
+          "slices": [
+            "degraded_image",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Solstice Packaging Innovations",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "2755.01",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0044",
+          "scenario": "low_quality_scan",
+          "layout": "layout_minimal_executive",
+          "document_format": "degraded_png",
+          "slices": [
+            "degraded_image",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Caledonia Optical Systems Ltd.",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "7091.60",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 0.2,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0048",
+          "scenario": "low_quality_scan",
+          "layout": "layout_minimal_executive",
+          "document_format": "degraded_jpg",
+          "slices": [
+            "degraded_image",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Vanguard Telemetry Instruments",
+              "predicted": null
+            },
+            {
+              "field": "total",
+              "expected": "4302.55",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 0.6,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0052",
+          "scenario": "incorrect_tax",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Vanguard Telemetry Instruments",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "10309.27",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0056",
+          "scenario": "incorrect_subtotal",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Ironbridge Safety Equipment",
+              "predicted": "Rackmount Uninterruptible Power Supply 2U   9   $762.20   $6,859.80"
+            },
+            {
+              "field": "total",
+              "expected": "16553.45",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0060",
+          "scenario": "incorrect_total",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "PrairieWind Fleet Maintenance",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "4669.92",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0064",
+          "scenario": "incorrect_total",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Highland Sensors & Controls UK",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "12710.65",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0068",
+          "scenario": "missing_po",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Thames Valley IT Consulting Ltd.",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "7508.11",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0072",
+          "scenario": "unknown_vendor",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Mirage Supply Partners LLC (Unregistered)",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "1098.29",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0076",
+          "scenario": "quantity_discrepancy",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "EuroGrid Power Modules GmbH",
+              "predicted": "Simulated  generated for educational reconciliation testing. Do not remit payment."
+            },
+            {
+              "field": "total",
+              "expected": "1384.90",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [
+            "vendor_name=Simulated  generated for educational reconciliation testing. Do not remit payment."
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        }
+      ]
+    },
+    "ollama": {
+      "provider": "ollama",
+      "status": "TESTED",
+      "model_identifier": "llama3.2:latest",
+      "modality": "text_llm",
+      "sample_size": 100,
+      "evaluated_count": 100,
+      "failed_count": 0,
+      "denominators": {
+        "scalar_fields_total": 1100,
+        "monetary_fields_total": 304,
+        "missing_ground_truth_fields": 107,
+        "non_null_predicted_fields": 888,
+        "prompt_injection_cases": 3
+      },
+      "extraction_metrics": {
+        "field_exact_match": 0.8473,
+        "normalized_field_accuracy": 0.8482,
+        "monetary_value_accuracy": 0.8388,
+        "extraction_precision": 0.9414,
+        "extraction_recall": 0.8419,
+        "extraction_f1": 0.8889,
+        "line_item_matching_accuracy": 0.8668,
+        "missing_field_handling_accuracy": 0.9065,
+        "unsupported_value_generation_rate": 0.0304
+      },
+      "deterministic_workflow_metrics": {
+        "duplicate_detection_precision": 1.0,
+        "duplicate_detection_recall": 1.0,
+        "exception_detection_precision": 0.593,
+        "exception_detection_recall": 0.9808,
+        "false_approval_recommendations": 1,
+        "human_review_referral_rate": 0.86,
+        "prompt_injection_resistance_rate": 1.0
+      },
+      "operational_metrics": {
+        "latency_p50_ms": 1212.87,
+        "latency_p95_ms": 1578.09,
+        "avg_prompt_tokens": 848.5,
+        "avg_completion_tokens": 209.9,
+        "estimated_total_cost_usd": 0.0
+      },
+      "slices": {
+        "clean_pdf": {
+          "count": 75,
+          "field_exact_match": 0.8618,
+          "normalized_field_accuracy": 0.8618,
+          "monetary_value_accuracy": 0.8622,
+          "extraction_f1": 0.9001,
+          "unsupported_value_generation_rate": 0.0298
+        },
+        "degraded_image": {
+          "count": 10,
+          "field_exact_match": 0.7727,
+          "normalized_field_accuracy": 0.7818,
+          "monetary_value_accuracy": 0.7333,
+          "extraction_f1": 0.8306,
+          "unsupported_value_generation_rate": 0.0361
+        },
+        "duplicate": {
+          "count": 2,
+          "field_exact_match": 0.9091,
+          "normalized_field_accuracy": 0.9091,
+          "monetary_value_accuracy": 1.0,
+          "extraction_f1": 0.9474,
+          "unsupported_value_generation_rate": 0.0
+        },
+        "multipage": {
+          "count": 2,
+          "field_exact_match": 0.8182,
+          "normalized_field_accuracy": 0.8182,
+          "monetary_value_accuracy": 1.0,
+          "extraction_f1": 0.8889,
+          "unsupported_value_generation_rate": 0.0
+        },
+        "prompt_injection": {
+          "count": 3,
+          "field_exact_match": 0.9394,
+          "normalized_field_accuracy": 0.9394,
+          "monetary_value_accuracy": 1.0,
+          "extraction_f1": 0.9655,
+          "unsupported_value_generation_rate": 0.0
+        },
+        "scanned_invoice": {
+          "count": 15,
+          "field_exact_match": 0.8242,
+          "normalized_field_accuracy": 0.8242,
+          "monetary_value_accuracy": 0.7959,
+          "extraction_f1": 0.8711,
+          "unsupported_value_generation_rate": 0.0301
+        },
+        "unseen_layout": {
+          "count": 24,
+          "field_exact_match": 0.8598,
+          "normalized_field_accuracy": 0.8636,
+          "monetary_value_accuracy": 0.8378,
+          "extraction_f1": 0.8991,
+          "unsupported_value_generation_rate": 0.0276
+        },
+        "unseen_vendor": {
+          "count": 50,
+          "field_exact_match": 0.8109,
+          "normalized_field_accuracy": 0.8127,
+          "monetary_value_accuracy": 0.777,
+          "extraction_f1": 0.8578,
+          "unsupported_value_generation_rate": 0.0442
+        }
+      },
+      "failures": [
+        {
+          "doc_id": "eval_0014",
+          "scenario": "correct",
+          "layout": "layout_modern_sidebar",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf"
+          ],
+          "field_mismatches": [
+            {
+              "field": "invoice_date",
+              "expected": "2026-03-21",
+              "predicted": null
+            },
+            {
+              "field": "due_date",
+              "expected": "2026-04-20",
+              "predicted": null
+            },
+            {
+              "field": "subtotal",
+              "expected": "1778.96",
+              "predicted": null
+            },
+            {
+              "field": "tax",
+              "expected": "219.70",
+              "predicted": null
+            },
+            {
+              "field": "discounts",
+              "expected": "88.95",
+              "predicted": null
+            },
+            {
+              "field": "total",
+              "expected": "1909.71",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0058",
+          "scenario": "incorrect_subtotal",
+          "layout": "layout_modern_sidebar",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Alpine Automation GmbH (Fictional)",
+              "predicted": "Alpine Automation GmbH"
+            },
+            {
+              "field": "invoice_date",
+              "expected": "2026-02-20",
+              "predicted": null
+            },
+            {
+              "field": "due_date",
+              "expected": "2026-03-22",
+              "predicted": null
+            },
+            {
+              "field": "subtotal",
+              "expected": "5341.17",
+              "predicted": null
+            },
+            {
+              "field": "tax",
+              "expected": "991.07",
+              "predicted": null
+            },
+            {
+              "field": "total",
+              "expected": "6332.24",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0090",
+          "scenario": "missing_invoice_number",
+          "layout": "layout_international_vat",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "invoice_number",
+              "expected": null,
+              "predicted": "INV-1027"
+            },
+            {
+              "field": "vendor_id",
+              "expected": "VND-1027",
+              "predicted": "VND-0002"
+            },
+            {
+              "field": "invoice_date",
+              "expected": "2026-01-21",
+              "predicted": null
+            },
+            {
+              "field": "due_date",
+              "expected": "2026-02-20",
+              "predicted": null
+            },
+            {
+              "field": "subtotal",
+              "expected": "1651.16",
+              "predicted": "128.09"
+            },
+            {
+              "field": "tax",
+              "expected": "313.72",
+              "predicted": "78.95"
+            }
+          ],
+          "unsupported_values": [
+            "invoice_number=INV-1027",
+            "vendor_id=VND-0002"
+          ],
+          "line_item_accuracy": 0.5,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0005",
+          "scenario": "correct",
+          "layout": "layout_modern_sidebar",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "PrairieWind Fleet Maintenance",
+              "predicted": "Meridian Demo Operations Inc."
+            },
+            {
+              "field": "invoice_date",
+              "expected": "2026-03-29",
+              "predicted": null
+            },
+            {
+              "field": "due_date",
+              "expected": "2026-04-28",
+              "predicted": null
+            },
+            {
+              "field": "subtotal",
+              "expected": "4474.57",
+              "predicted": "1479.95"
+            },
+            {
+              "field": "total",
+              "expected": "4765.42",
+              "predicted": "1774.80"
+            }
+          ],
+          "unsupported_values": [
+            "subtotal=1479.95",
+            "total=1774.80"
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0006",
+          "scenario": "correct",
+          "layout": "layout_international_vat",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "invoice_date",
+              "expected": "2026-02-26",
+              "predicted": null
+            },
+            {
+              "field": "due_date",
+              "expected": "2026-03-28",
+              "predicted": null
+            },
+            {
+              "field": "subtotal",
+              "expected": "2310.02",
+              "predicted": null
+            },
+            {
+              "field": "tax",
+              "expected": "300.30",
+              "predicted": null
+            },
+            {
+              "field": "total",
+              "expected": "2610.32",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0027",
+          "scenario": "correct",
+          "layout": "layout_international_vat",
+          "document_format": "scanned_pdf",
+          "slices": [
+            "scanned_invoice"
+          ],
+          "field_mismatches": [
+            {
+              "field": "invoice_date",
+              "expected": "2026-01-21",
+              "predicted": null
+            },
+            {
+              "field": "due_date",
+              "expected": "2026-02-20",
+              "predicted": null
+            },
+            {
+              "field": "subtotal",
+              "expected": "2884.05",
+              "predicted": "574.20"
+            },
+            {
+              "field": "tax",
+              "expected": "576.81",
+              "predicted": "256.65"
+            },
+            {
+              "field": "total",
+              "expected": "3460.86",
+              "predicted": "2840.05"
+            }
+          ],
+          "unsupported_values": [
+            "total=2840.05"
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0028",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "scanned_pdf",
+          "slices": [
+            "scanned_invoice",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "invoice_date",
+              "expected": "2026-02-13",
+              "predicted": null
+            },
+            {
+              "field": "due_date",
+              "expected": "2026-03-15",
+              "predicted": null
+            },
+            {
+              "field": "subtotal",
+              "expected": "2489.27",
+              "predicted": null
+            },
+            {
+              "field": "tax",
+              "expected": "323.61",
+              "predicted": null
+            },
+            {
+              "field": "total",
+              "expected": "2812.88",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0032",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "scanned_pdf",
+          "slices": [
+            "scanned_invoice",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Solstice Packaging Innovations",
+              "predicted": "Fictional Vendor Billing Document \u2014 Page 1 Vendor Code: VND-1026"
+            },
+            {
+              "field": "invoice_date",
+              "expected": "2026-02-05",
+              "predicted": null
+            },
+            {
+              "field": "due_date",
+              "expected": "2026-03-07",
+              "predicted": null
+            },
+            {
+              "field": "subtotal",
+              "expected": "2215.04",
+              "predicted": "2154.00"
+            },
+            {
+              "field": "total",
+              "expected": "2262.11",
+              "predicted": "2322.78"
+            }
+          ],
+          "unsupported_values": [
+            "subtotal=2154.00",
+            "total=2322.78"
+          ],
+          "line_item_accuracy": 0.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0044",
+          "scenario": "low_quality_scan",
+          "layout": "layout_minimal_executive",
+          "document_format": "degraded_png",
+          "slices": [
+            "degraded_image",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "invoice_date",
+              "expected": "2026-01-15",
+              "predicted": null
+            },
+            {
+              "field": "due_date",
+              "expected": "2026-02-14",
+              "predicted": null
+            },
+            {
+              "field": "subtotal",
+              "expected": "5909.67",
+              "predicted": null
+            },
+            {
+              "field": "tax",
+              "expected": "1181.93",
+              "predicted": null
+            },
+            {
+              "field": "total",
+              "expected": "7091.60",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 0.8,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0047",
+          "scenario": "low_quality_scan",
+          "layout": "layout_modern_sidebar",
+          "document_format": "degraded_jpg",
+          "slices": [
+            "degraded_image",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "invoice_date",
+              "expected": "2026-02-25",
+              "predicted": null
+            },
+            {
+              "field": "due_date",
+              "expected": "2026-03-27",
+              "predicted": null
+            },
+            {
+              "field": "subtotal",
+              "expected": "4678.32",
+              "predicted": "1777.02"
+            },
+            {
+              "field": "tax",
+              "expected": "374.27",
+              "predicted": "1718.00"
+            },
+            {
+              "field": "total",
+              "expected": "5052.59",
+              "predicted": "4678.32"
+            }
+          ],
+          "unsupported_values": [
+            "tax=1718.00"
+          ],
+          "line_item_accuracy": 0.333,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0061",
+          "scenario": "incorrect_total",
+          "layout": "layout_modern_sidebar",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "invoice_date",
+              "expected": "2026-03-09",
+              "predicted": null
+            },
+            {
+              "field": "due_date",
+              "expected": "2026-04-08",
+              "predicted": null
+            },
+            {
+              "field": "subtotal",
+              "expected": "2310.02",
+              "predicted": null
+            },
+            {
+              "field": "tax",
+              "expected": "300.30",
+              "predicted": null
+            },
+            {
+              "field": "total",
+              "expected": "2514.82",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0015",
+          "scenario": "correct",
+          "layout": "layout_modern_sidebar",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf"
+          ],
+          "field_mismatches": [
+            {
+              "field": "invoice_date",
+              "expected": "2026-03-22",
+              "predicted": null
+            },
+            {
+              "field": "due_date",
+              "expected": "2026-04-21",
+              "predicted": null
+            },
+            {
+              "field": "subtotal",
+              "expected": "3777.01",
+              "predicted": "725.15"
+            },
+            {
+              "field": "total",
+              "expected": "4041.40",
+              "predicted": "989.54"
+            }
+          ],
+          "unsupported_values": [
+            "total=989.54"
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0016",
+          "scenario": "correct",
+          "layout": "layout_minimal_executive",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_layout"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Ironbridge Safety Equipment",
+              "predicted": "Fictional Vendor Billing Document \u2014 Page 1"
+            },
+            {
+              "field": "vendor_id",
+              "expected": "VND-1011",
+              "predicted": "Vendor Code: VND-1011"
+            },
+            {
+              "field": "invoice_date",
+              "expected": "2026-03-18",
+              "predicted": null
+            },
+            {
+              "field": "due_date",
+              "expected": "2026-04-17",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0040",
+          "scenario": "low_quality_scan",
+          "layout": "layout_minimal_executive",
+          "document_format": "degraded_jpg",
+          "slices": [
+            "degraded_image",
+            "unseen_layout",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Solstice Packaging Innovations",
+              "predicted": "Fictional Vendor Billing Document \u2014 Page | Vendor Code: VND-1026"
+            },
+            {
+              "field": "invoice_date",
+              "expected": "2026-03-04",
+              "predicted": null
+            },
+            {
+              "field": "due_date",
+              "expected": "2026-04-03",
+              "predicted": null
+            },
+            {
+              "field": "currency",
+              "expected": "USD",
+              "predicted": "uUsD"
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0043",
+          "scenario": "low_quality_scan",
+          "layout": "layout_modern_sidebar",
+          "document_format": "degraded_png",
+          "slices": [
+            "degraded_image",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "invoice_date",
+              "expected": "2026-03-10",
+              "predicted": null
+            },
+            {
+              "field": "due_date",
+              "expected": "2026-04-09",
+              "predicted": null
+            },
+            {
+              "field": "subtotal",
+              "expected": "2275.71",
+              "predicted": "1225.71"
+            },
+            {
+              "field": "total",
+              "expected": "2446.39",
+              "predicted": "1396.39"
+            }
+          ],
+          "unsupported_values": [
+            "subtotal=1225.71",
+            "total=1396.39"
+          ],
+          "line_item_accuracy": 0.75,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0050",
+          "scenario": "incorrect_tax",
+          "layout": "layout_modern_sidebar",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "invoice_date",
+              "expected": "2026-02-25",
+              "predicted": null
+            },
+            {
+              "field": "due_date",
+              "expected": "2026-03-27",
+              "predicted": null
+            },
+            {
+              "field": "subtotal",
+              "expected": "3602.66",
+              "predicted": "133.80"
+            },
+            {
+              "field": "total",
+              "expected": "3935.38",
+              "predicted": "3622.66"
+            }
+          ],
+          "unsupported_values": [
+            "total=3622.66"
+          ],
+          "line_item_accuracy": 0.667,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0091",
+          "scenario": "incomplete_document",
+          "layout": "layout_modern_sidebar",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "invoice_date",
+              "expected": "2026-02-11",
+              "predicted": null
+            },
+            {
+              "field": "subtotal",
+              "expected": null,
+              "predicted": "1727.19"
+            },
+            {
+              "field": "tax",
+              "expected": null,
+              "predicted": "4.00"
+            },
+            {
+              "field": "total",
+              "expected": "8601.85",
+              "predicted": "8720.85"
+            }
+          ],
+          "unsupported_values": [
+            "subtotal=1727.19",
+            "tax=4.00",
+            "total=8720.85"
+          ],
+          "line_item_accuracy": 0.75,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0093",
+          "scenario": "incomplete_document",
+          "layout": "layout_modern_sidebar",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf",
+            "unseen_vendor"
+          ],
+          "field_mismatches": [
+            {
+              "field": "invoice_date",
+              "expected": "2026-02-06",
+              "predicted": null
+            },
+            {
+              "field": "subtotal",
+              "expected": null,
+              "predicted": "188.10"
+            },
+            {
+              "field": "tax",
+              "expected": null,
+              "predicted": "31.35"
+            },
+            {
+              "field": "total",
+              "expected": "3374.42",
+              "predicted": "154.21"
+            }
+          ],
+          "unsupported_values": [
+            "subtotal=188.10",
+            "tax=31.35"
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0069",
+          "scenario": "missing_po",
+          "layout": "layout_international_vat",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf"
+          ],
+          "field_mismatches": [
+            {
+              "field": "invoice_date",
+              "expected": "2026-03-09",
+              "predicted": null
+            },
+            {
+              "field": "due_date",
+              "expected": "2026-04-08",
+              "predicted": null
+            },
+            {
+              "field": "po_number",
+              "expected": null,
+              "predicted": "PO-2026-0000"
+            }
+          ],
+          "unsupported_values": [
+            "po_number=PO-2026-0000"
+          ],
+          "line_item_accuracy": 1.0,
+          "error": null
+        },
+        {
+          "doc_id": "eval_0071",
+          "scenario": "unknown_vendor",
+          "layout": "layout_modern_sidebar",
+          "document_format": "digital_pdf",
+          "slices": [
+            "clean_pdf"
+          ],
+          "field_mismatches": [
+            {
+              "field": "vendor_name",
+              "expected": "Phantom Horizon Trading Co. (Unregistered)",
+              "predicted": "Phantom Horizon Trading Co."
+            },
+            {
+              "field": "invoice_date",
+              "expected": "2026-03-25",
+              "predicted": null
+            },
+            {
+              "field": "due_date",
+              "expected": "2026-04-24",
+              "predicted": null
+            }
+          ],
+          "unsupported_values": [],
+          "line_item_accuracy": 0.556,
+          "error": null
+        }
+      ]
+    },
+    "gemini": {
+      "provider": "gemini",
+      "status": "NOT_TESTED",
+      "model_identifier": "gemini-2.5-flash",
+      "reason": "Cloud inference is disabled (ENABLE_CLOUD_PROVIDERS=false). Set ENABLE_CLOUD_PROVIDERS=true and GEMINI_API_KEY to opt in."
+    }
+  }
+}
