@@ -1,6 +1,6 @@
 # Invoice Intelligence AI (`invoice-intelligence-ai`)
 
-[![CI](https://github.com/Edyzero/InvoiceAI-/actions/workflows/ci.yml/badge.svg)](https://github.com/Edyzero/InvoiceAI-/actions/workflows/ci.yml)
+[![CI](https://github.com/Edyzero/invoice-intelligence-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/Edyzero/invoice-intelligence-ai/actions/workflows/ci.yml)
 ![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.168-009688?logo=fastapi&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-Bounded%20Workflow-0F172A)
