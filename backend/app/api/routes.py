@@ -8,7 +8,17 @@ import json
 from pathlib import Path
 from typing import Any
 
-from fastapi import APIRouter, Depends, File, Form, Header, HTTPException, Query, Request, UploadFile
+from fastapi import (
+    APIRouter,
+    Depends,
+    File,
+    Form,
+    Header,
+    HTTPException,
+    Query,
+    Request,
+    UploadFile,
+)
 from fastapi.responses import FileResponse, JSONResponse, StreamingResponse
 from sqlalchemy import asc, desc, func, or_, select
 from sqlalchemy.orm import Session
@@ -20,7 +30,14 @@ from app.core.security import (
     sanitize_csv_cell,
     sanitize_filename,
 )
-from app.db.models import AuditEvent, Document, DocumentPage, PurchaseOrder, UploadJob, Vendor
+from app.db.models import (
+    AuditEvent,
+    Document,
+    DocumentPage,
+    PurchaseOrder,
+    UploadJob,
+    Vendor,
+)
 from app.db.session import get_db
 from app.providers.base import ProviderUnavailableError
 from app.providers.registry import list_provider_statuses
