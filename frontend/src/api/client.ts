@@ -28,7 +28,7 @@ async function requestJson<T>(path: string, init?: RequestInit): Promise<T> {
       const body = await res.json();
       if (body?.detail) detail = typeof body.detail === "string" ? body.detail : JSON.stringify(body.detail);
     } catch {
-      // ignore json parse error
+      // Keep the HTTP status when the response is empty or is not JSON.
     }
     throw new Error(detail);
   }

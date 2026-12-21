@@ -1,7 +1,7 @@
-"""Stage 3: Deterministic Python Decimal validation, PO reconciliation, and duplicate detection.
+"""Validate invoice amounts, reconcile purchase orders and detect duplicates.
 
-The language model NEVER performs authoritative financial calculations or approval decisions.
-All arithmetic uses Decimal with ROUND_HALF_UP quantization.
+Monetary checks use Decimal with half-up rounding. The workflow keeps
+recommendations separate from human approval.
 """
 
 from __future__ import annotations
@@ -67,7 +67,7 @@ def parse_iso_date(value: str | None) -> date | None:
         return date.fromisoformat(raw[:10])
     except ValueError:
         pass
-    # Handle MM/DD/YYYY or DD/MM/YYYY fallback if ISO not found
+    # Also accept year-first dates with slashes or single-digit months and days.
     m = re.match(r"^(\d{4})[/-](\d{1,2})[/-](\d{1,2})$", raw)
     if m:
         try:
@@ -603,7 +603,7 @@ def check_duplicate_invoices(
             )
         )
 
-    # 2. Semantic duplicate: same normalized invoice number + vendor name (excluding exact matches already listed)
+    # Skip exact matches. For equal invoice numbers, compare vendor names only when both are present.
     exact_ids = {d.id for d in exact_docs}
     if extracted.invoice_number:
         norm_inv = extracted.invoice_number.strip().upper()

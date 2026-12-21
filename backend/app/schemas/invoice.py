@@ -19,7 +19,7 @@ def _normalize_money_token(v: Any) -> str | None:
     cleaned = re.sub(r"^(?:USD|EUR|GBP|CAD|AUD|CHF|JPY|\$|€|£)\s*", "", s, flags=re.IGNORECASE)
     cleaned = cleaned.replace("$", "").replace(",", "").strip()
     if cleaned.startswith("-") and cleaned[1:].replace(".", "", 1).isdigit():
-        # Discounts may be printed as -$78.91; keep positive numeric string unless negative total
+        # Preserve the sign here. Only the discount validator converts negatives to magnitudes.
         return cleaned
     return cleaned or None
 
@@ -49,10 +49,10 @@ class LineItemExtracted(BaseModel):
 
 
 class ExtractedInvoiceSchema(BaseModel):
-    """Schema-constrained structured invoice payload returned by extraction providers.
+    """Invoice fields proposed by an extraction provider.
 
-    All fields are nullable; providers MUST return null for missing or unsupported
-    values and NEVER invent missing information.
+    Use null for missing scalar values and an empty list when no line items
+    can be read. Leave unsupported values unset instead of guessing.
     """
 
     invoice_number: str | None = Field(default=None, description="Invoice identifier or number, or null if absent")

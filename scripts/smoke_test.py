@@ -1,4 +1,4 @@
-"""Application startup smoke test verifying migrations, seeding, health, and sample processing."""
+"""Check startup, seeded records, authenticated health access and sample processing."""
 
 from __future__ import annotations
 

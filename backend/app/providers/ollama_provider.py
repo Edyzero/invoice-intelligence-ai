@@ -1,8 +1,4 @@
-"""Local Ollama text-based extraction provider (processes extracted PDF/OCR text only).
-
-Explicitly labeled as a text-only LLM provider — never represented as a vision model.
-Uses Ollama /api/chat structured JSON Schema output with temperature=0.
-"""
+"""Send PDF or OCR text to Ollama /api/chat with a JSON schema and temperature zero."""
 
 from __future__ import annotations
 
@@ -24,9 +20,8 @@ from app.providers.base import (
 )
 from app.schemas.invoice import ExtractedInvoiceSchema, ProviderStatusResponse
 
-# Flattened GBNF-friendly JSON Schema for Ollama structured outputs:
-# Pydantic v2 emits `anyOf` + `"default": null` without `required`, which causes
-# smaller GBNF-constrained local models to drop keys or default fields to null.
+# Require every key but allow null for missing scalar values. With optional keys,
+# the local model sometimes omitted most fields from its response.
 OLLAMA_EXTRACTION_JSON_SCHEMA: dict[str, Any] = {
     "type": "object",
     "required": [

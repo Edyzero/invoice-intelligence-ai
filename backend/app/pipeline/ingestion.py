@@ -110,7 +110,7 @@ def is_tesseract_available(settings: Settings | None = None) -> bool:
 def _ocr_single_image(img: Image.Image) -> tuple[str, list[dict[str, Any]], float]:
     """Run Tesseract OCR on a PIL image and return (text, normalized word boxes, mean confidence)."""
     gray = ImageOps.grayscale(img)
-    # Gentle autocontrast improves degraded/low-contrast scans without destroying clean scans
+    # Increase contrast before OCR to make faint characters easier to distinguish.
     enhanced = ImageOps.autocontrast(gray, cutoff=1)
     w, h = enhanced.size
     data = pytesseract.image_to_data(
@@ -170,9 +170,9 @@ def _score_ocr_orientation(text: str, conf: float) -> float:
 
 
 def _ocr_with_orientation_normalization(img: Image.Image) -> tuple[Image.Image, int, str, list[dict[str, Any]], float]:
-    """Detect rotated scans (90/180/270) and normalize upright before returning OCR results."""
+    """Return the best rotation tried, scored by OCR confidence and invoice keywords."""
     w, h = img.size
-    # If image is landscape (wider than tall), 90 or 270 deg rotation is very likely for letter invoices
+    # Try quarter turns first for wide images because the sample invoices are portrait.
     candidates = [90, 270, 0, 180] if w > h * 1.1 else [0, 90, 270, 180]
 
     best_tuple: tuple[float, Image.Image, int, str, list[dict[str, Any]], float] | None = None

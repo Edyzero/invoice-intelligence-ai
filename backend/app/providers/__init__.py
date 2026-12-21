@@ -1,1 +1,1 @@
-"""Extraction provider interface and implementations (Deterministic, Ollama, Gemini, Fixture)."""
+"""Invoice extraction adapters for rules, Ollama, hybrid fallback, Gemini and test fixtures."""

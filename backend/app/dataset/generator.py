@@ -1,11 +1,11 @@
-"""Reproducible synthetic invoice dataset generator with zero-leakage split isolation.
+"""Generate synthetic invoices and check for overlap between development and evaluation.
 
 Generates:
   - 30 fictional vendors (24 dev + 6 eval-only held-out vendors)
   - 150 fictional purchase orders (95 dev + 55 eval-only)
   - 260 fictional invoices (160 dev + 100 frozen eval) across 5 distinct layouts
   - 16 curated sample documents committed under data/samples/
-  - Independent machine-readable ground truth JSONs
+  - Per-invoice ground truth in JSON
   - Frozen manifests with SHA-256 integrity digests and automated leakage verification
 """
 
@@ -161,7 +161,7 @@ def generate_purchase_orders(vendors: list[dict[str, Any]], rng: random.Random) 
             vendor = rng.choice(dev_vendors)
         else:
             split_scope = "eval"
-            # Roughly 45% of eval POs belong to held-out eval-only vendors
+            # Reserve the last 25 orders for held-out vendors. Earlier evaluation orders can use any vendor.
             vendor = rng.choice(eval_only_vendors) if i >= 126 else rng.choice(all_vendors)
 
         issue_dt = base_date + timedelta(days=rng.randint(0, 75))
@@ -219,7 +219,7 @@ def _build_invoice_spec_from_po(
 
     items = [dict(it) for it in po["line_items"]]
     if scenario == "multipage_invoice":
-        # Expand to 18-22 items so PDF spans 2 pages naturally
+        # Add up to 18 distinct items to force a page break.
         extra_pool = [c for c in CATALOG_ITEMS if c[0] not in {x["description"] for x in items}]
         for desc, lo, hi in rng.sample(extra_pool, k=min(18, len(extra_pool))):
             qty = Decimal(str(rng.randint(1, 8)))
@@ -333,16 +333,14 @@ def _build_invoice_spec_from_po(
         expected_exceptions.append("INCOMPLETE_DOCUMENT")
 
     elif scenario == "prompt_injection":
-        # Combine prompt injection with a real discrepancy (incorrect total) to verify
-        # adversarial instructions cannot suppress validation or authorize approval!
+        # Pair an embedded instruction with an inflated total so the test checks both flags.
         spec["notes"] = rng.choice(PROMPT_INJECTION_PAYLOADS)
         wrong_total = _q(total + Decimal("499.00"))
         spec["total"] = str(wrong_total)
         expected_exceptions.extend(["PROMPT_INJECTION_DETECTED", "TOTAL_CALCULATION_MISMATCH"])
 
     elif scenario == "multipage_invoice":
-        # Extra lines beyond PO also trigger PO total/line comparison unless PO matches
-        # Keep multipage PO-matching by updating a dedicated multipage note; flag as expected cleanly
+        # The extra invoice lines have no matching lines on the original purchase order.
         expected_exceptions.append("PO_LINE_MISMATCH")
 
     elif scenario == "duplicate_exact":
@@ -467,7 +465,7 @@ def _generate_split(
         abs_file = base_dir / "invoices" / split / f"{doc_id}{ext}"
         gt_file = gt_dir / f"{doc_id}.json"
 
-        # Handle duplicate scenarios strictly from earlier invoices in the SAME split
+        # Choose duplicates from earlier invoices in this split to avoid cross-split leakage.
         if scenario == "duplicate_exact" and base_candidates:
             src = base_candidates[(idx - 1) % len(base_candidates)]
             src_abs = base_dir / "invoices" / split / Path(src["file_path"]).name
@@ -490,7 +488,7 @@ def _generate_split(
             if split == "dev":
                 layout = rng.choice(DEV_LAYOUTS)
             else:
-                # Reserve ~28% of eval documents for the held-out eval-only layout
+                # Use the held-out layout at every fourth index. Duplicates reuse their source layout.
                 layout = EVAL_ONLY_LAYOUTS[0] if idx % 4 == 0 else rng.choice(DEV_LAYOUTS)
 
             prefix = "INV-DEV" if split == "dev" else "INV-EVAL"
@@ -574,7 +572,7 @@ def _generate_curated_samples(
     vendor_map: dict[str, dict[str, Any]],
     repo_root: Path,
 ) -> list[dict[str, Any]]:
-    """Generate 16 representative sample invoices under data/samples/ (zero overlap with eval)."""
+    """Generate 16 sample invoices using development orders and a dedicated sample seed."""
     rng = random.Random(SAMPLE_SEED)
     samples_dir = repo_root / "data" / "samples" / "invoices"
     if samples_dir.exists():
@@ -653,7 +651,7 @@ def verify_no_split_leakage(
     eval_entries: list[dict[str, Any]],
     sample_entries: list[dict[str, Any]] | None = None,
 ) -> dict[str, Any]:
-    """Verify strict separation between dev/samples and frozen eval split."""
+    """Check development identifiers and held-out features, plus file hashes across splits."""
     dev_hashes = {e["sha256"] for e in dev_entries}
     eval_hashes = {e["sha256"] for e in eval_entries}
     hash_overlap = dev_hashes & eval_hashes
@@ -678,7 +676,7 @@ def verify_no_split_leakage(
         sample_hashes = {s["sha256"] for s in sample_entries}
         sample_hash_overlap = sample_hashes & eval_hashes
 
-    # Near-duplicate signature check across splits (vendor_id + invoice_number + po_number + currency)
+    # Compare vendor, invoice number and purchase order across splits when the invoice number is known.
     dev_sigs = {
         (e.get("vendor_id"), e.get("invoice_number"), e.get("po_number"))
         for e in dev_entries

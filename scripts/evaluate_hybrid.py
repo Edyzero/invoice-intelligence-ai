@@ -1,4 +1,4 @@
-"""Recreate both policies on the full frozen eval set without replacing the v1 reports."""
+"""Compare both policies on re-rendered evaluation cases and preserve the original v1 reports."""
 
 from __future__ import annotations
 

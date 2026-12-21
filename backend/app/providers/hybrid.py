@@ -1,4 +1,4 @@
-"""Rules first. The optional local extractor can supply missing, grounded amounts only."""
+"""Fill missing amounts only when the local model proposes a value found in the document."""
 
 from __future__ import annotations
 
@@ -48,7 +48,7 @@ class HybridProvider(ExtractionProvider):
             return result
 
         proposal = self.local.extract(ingested, timeout_s=timeout_s)
-        # Accept only exact two-decimal monetary tokens in the same document.
+        # A printed amount can still belong to the wrong field.
         # The existing PO and arithmetic checks still decide the recommendation.
         amounts = set(
             re.findall(r"(?<![\d.,-])(?:\d{1,3}(?:,\d{3})+|\d+)\.\d{2}(?![\d.,])", ingested.full_text)

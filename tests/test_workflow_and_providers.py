@@ -34,7 +34,7 @@ def test_clean_invoice_workflow_never_auto_approves(
     assert ing is not None
     assert state["extraction_succeeded"] is True
     assert state["final_status"] == "READY_FOR_APPROVAL"
-    assert state["final_status"] != "APPROVED"  # AI must NEVER auto-approve!
+    assert state["final_status"] != "APPROVED"  # A clean workflow result still requires a reviewer.
     nodes = [step["node"] for step in state["trace"]]
     assert nodes == [
         "INGEST",

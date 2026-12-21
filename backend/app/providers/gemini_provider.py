@@ -1,9 +1,4 @@
-"""Optional Google Gemini multimodal extraction provider using the official google-genai SDK.
-
-Cloud inference is strictly opt-in: requires BOTH ENABLE_CLOUD_PROVIDERS=true
-and a non-empty GEMINI_API_KEY, plus explicit user selection of the 'gemini' provider.
-Documents are NEVER silently sent to an external API.
-"""
+"""Gemini multimodal extraction requires cloud opt-in, an API key and provider selection."""
 
 from __future__ import annotations
 

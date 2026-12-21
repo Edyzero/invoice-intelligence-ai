@@ -171,7 +171,7 @@ def process_uploaded_document(
     """Ingest, extract, validate, reconcile, and persist a newly uploaded invoice document."""
     cfg = settings or get_settings()
 
-    # Validate requested provider availability upfront (never silently switch to cloud!)
+    # Fail early if the requested provider is unavailable. Do not substitute another provider.
     if provider_override is None:
         resolve_provider(provider_name, cfg)
 
@@ -389,7 +389,7 @@ def apply_field_corrections(
         raw_document_text=reconstructed.full_text,
         db=db,
         settings=cfg,
-        ocr_confidence=None,  # Human has now manually verified OCR values
+        ocr_confidence=None,  # The original OCR confidence does not describe edited values.
     )
     po_match, po_exc = match_purchase_order(extracted=req.extracted_data, db=db, settings=cfg)
     dups, dup_exc = check_duplicate_invoices(

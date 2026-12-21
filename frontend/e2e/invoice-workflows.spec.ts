@@ -12,7 +12,7 @@ test.describe("Invoice Intelligence AI End-to-End Workflows", () => {
     await page.goto("/");
     await expect(page.getByRole("heading", { name: "Operations Dashboard" })).toBeVisible();
 
-    // Navigate to Document Upload and process Clean Matching Invoice sample
+    // Upload the PDF to exercise the queue. The built-in sample shortcut runs synchronously.
     await page.getByRole("link", { name: "Document Upload", exact: true }).click();
     await expect(page.getByRole("heading", { name: "Document Upload", exact: true })).toBeVisible();
 
@@ -22,7 +22,7 @@ test.describe("Invoice Intelligence AI End-to-End Workflows", () => {
     await expect(page).toHaveURL(/\/review\//);
     await expect(page.locator("#field-invoice_number")).toHaveValue("INV-SMP-0001");
 
-    // Approve simulated processing
+    // Approval and staging should produce separate audit events.
     await page.getByRole("button", { name: "Approve (Simulated)" }).click();
     await expect(page.getByText(/Simulated invoice processing approved/)).toBeVisible();
 

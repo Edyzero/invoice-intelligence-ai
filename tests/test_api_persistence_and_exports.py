@@ -94,7 +94,7 @@ def test_full_api_lifecycle_review_and_exports(api_client: TestClient) -> None:
     event_types = {e["event_type"] for e in audit["items"]}
     assert {"DOCUMENT_PROCESSED", "FIELDS_CORRECTED", "REVIEW_APPROVED", "REVIEW_REJECTED"} <= event_types
 
-    # 9. Safe CSV export neutralizes formula injection in review notes!
+    # 9. Verify that CSV exports escape formula prefixes in review notes.
     csv_res = api_client.get("/api/v1/exports/csv?status=ALL")
     assert csv_res.status_code == 200
     assert "'=CMD|" in csv_res.text

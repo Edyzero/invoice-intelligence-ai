@@ -1,8 +1,4 @@
-"""Approved read-only lookup tools for the invoice inspection workflow.
-
-Security invariant: NO tool in this module can approve invoices, execute payments,
-modify purchase orders, or bypass deterministic validation rules.
-"""
+"""Read-only lookups for invoice review. Approval and staging are separate API actions."""
 
 from __future__ import annotations
 

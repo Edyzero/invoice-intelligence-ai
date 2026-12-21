@@ -1,7 +1,7 @@
-"""Deterministic offline OCR + rules extraction baseline.
+"""Extract fields from PDF or OCR text with local rules.
 
-Uses general B2B invoice patterns on extracted PDF/OCR text without relying on
-any language model. Immune to prompt injection and always available offline.
+Misleading labels can still match a pattern. The workflow checks extracted
+values and flags instruction-like text separately.
 """
 
 from __future__ import annotations

@@ -1,7 +1,4 @@
-"""Explicitly labeled fixture provider for deterministic automated testing ONLY.
-
-Never used for AI evaluation benchmarks or reported as real model performance.
-"""
+"""Return deterministic test fixtures. Exclude this provider from model benchmarks."""
 
 from __future__ import annotations
 

@@ -550,7 +550,7 @@ def _render_international_vat(c: canvas.Canvas, spec: dict[str, Any]) -> None:
 
 
 def _render_minimal_executive(c: canvas.Canvas, spec: dict[str, Any]) -> None:
-    """HELD-OUT EVALUATION-ONLY LAYOUT — visually distinct structure and labels."""
+    """Render the held-out layout with a summary ribbon and alternative field labels."""
     width, height = LETTER
     currency = spec["currency"] or "USD"
     items = spec["line_items"]
@@ -755,7 +755,7 @@ def render_invoice_artifact(
     doc.close()
 
     if document_format == "scanned_pdf":
-        # Embed raster images back into a PDF with ZERO text layer so OCR is required
+        # Embed page images without a text layer so extraction requires OCR.
         out_pdf = pymupdf.open()
         for img in images:
             img_buf = io.BytesIO()

@@ -1,4 +1,4 @@
-"""Explicit roles for the single-workspace pilot. Empty configuration never grants access."""
+"""Enforce pilot roles. Demo modes grant admin access when INVOICE_USERS is unset."""
 
 from __future__ import annotations
 

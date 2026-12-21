@@ -45,7 +45,7 @@ def _find_field_evidence(
     if not target_tokens and not money_forms:
         return None
 
-    # For money fields, prefer scanning from the last page backwards (totals live at bottom/last page)
+    # Search the last page first for amounts because invoices often end with a summary.
     pages_order = list(reversed(ingested.pages)) if is_money else list(ingested.pages)
 
     for page in pages_order:
@@ -54,7 +54,7 @@ def _find_field_evidence(
             continue
 
         if is_money:
-            # Scan bottom-up so total matches the summary block rather than a matching line item
+            # Prefer later occurrences when an amount appears in both a line item and the summary.
             for wb in reversed(wboxes):
                 nt = _norm_token(wb["text"])
                 if nt in money_forms or any(nt.endswith(mf) and len(mf) >= 4 for mf in money_forms):
@@ -67,11 +67,11 @@ def _find_field_evidence(
                         confidence=float(wb.get("conf", 0.9)),
                     )
         else:
-            # Multi-token contiguous match
+            # Compare non-monetary fields against consecutive OCR words.
             seq_len = len(target_tokens)
             norm_words = [_norm_token(wb["text"]) for wb in wboxes]
             for i in range(len(norm_words)):
-                # Exact single-token match
+                # A single token may also appear inside a larger OCR word.
                 if seq_len == 1 and (norm_words[i] == target_tokens[0] or target_tokens[0] in norm_words[i]):
                     return FieldEvidence(
                         field=field_name,
@@ -81,7 +81,7 @@ def _find_field_evidence(
                         bbox=wboxes[i]["bbox"],
                         confidence=float(wboxes[i].get("conf", 0.95)),
                     )
-                # Multi-token sequence match (allowing slight OCR punctuation differences)
+                # Allow partial matches for longer tokens and tolerate some missing words.
                 if seq_len > 1 and i + seq_len <= len(norm_words):
                     window = norm_words[i : i + seq_len]
                     matches = sum(1 for a, b in zip(window, target_tokens, strict=False) if a == b or (len(b) >= 4 and b in a))

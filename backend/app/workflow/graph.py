@@ -403,7 +403,7 @@ def build_invoice_workflow(
         elif state.get("needs_human_review"):
             status = "NEEDS_HUMAN_REVIEW"
         else:
-            # Even zero-exception invoices require explicit human sign-off — never auto-approved!
+            # Approval requires a separate human review action.
             status = "READY_FOR_APPROVAL"
 
         return {
