@@ -13,7 +13,7 @@ Thank you for your interest in contributing to **Invoice Intelligence AI** (`inv
    uv run mypy app
    uv run pytest -m "not integration_llm" --cov=app
    ```
-3. **Frontend setup (Node 20+)**:
+3. **Frontend setup (Node 20.19+)**:
    ```bash
    cd frontend
    npm ci

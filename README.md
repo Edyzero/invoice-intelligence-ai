@@ -81,7 +81,7 @@ flowchart LR
 
 ## Run it
 
-You need Python 3.12 with [uv](https://docs.astral.sh/uv/) and Node.js 20 or later. No API key is required. [Tesseract](https://github.com/tesseract-ocr/tesseract) is needed only for scans and photos, and [Ollama](https://ollama.com/) with `llama3.2` only for the local model.
+You need Python 3.12 with [uv](https://docs.astral.sh/uv/) and Node.js 20.19 or later. No API key is required. [Tesseract](https://github.com/tesseract-ocr/tesseract) is needed only for scans and photos, and [Ollama](https://ollama.com/) with `llama3.2` only for the local model.
 
 **macOS and Linux**
 
