@@ -153,4 +153,4 @@ The local demo runs with unrestricted access by default. The [simulated pilot](d
 
 I built this with AI coding assistance. Benchmark figures come from the committed evaluation scripts and reports.
 
-[MIT License](LICENSE) · [Contributing](CONTRIBUTING.md) · [More of my work](https://edyzero.github.io/)
+[MIT License](LICENSE) · [Contributing](CONTRIBUTING.md) · [More of my work](https://edyzero.com/)
